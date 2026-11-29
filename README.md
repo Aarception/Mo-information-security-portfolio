@@ -32,7 +32,7 @@ Waa Marxalad Waxaan kugu Aaminay, Hadaad Maroojisay
 
 If I were to surround you with myrrh and frankincense
 
-Wealth and richs, feathers,  fine silk, and great abundance
+Wealth and riches, feathers,  fine silk, and great abundance
 
 If I were to hold you in such high, rare, and genuine regard
 
@@ -42,9 +42,9 @@ If I were to celebrate you with songs, laughter, pure joy
 
 If I were to walk this path, finding delight in every step
 
-If I were to present something of immmense, precious value
+If I were to present something of immense, precious value
 
-Know that I have placed a gen in your care, hold this trust
+Know that I have placed a gem in your care, hold this trust
 
 You cannot assert a claim, whether as a right, even in power
 
