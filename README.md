@@ -5,3 +5,31 @@ It is not hyperbole.
 I must go back to private thoughts.
 
 I have thanked them before in nondescript ways, but now I want to say there have been signals from within the institution that have expressed support in the way meant to be known and I want to say thank you, I appreciate, you are why I do not necessarily have an 'adversary' with an 'entity.' I have a concern with an institution. That is entirely because you show me there is no single monolithic conspiracy here. Thank you.
+
+
+> An Ode To American Data
+>
+~~~
+Malmal iyo Luubaan, Hanti iyo Maal, Hadaan Meegaago
+Maradaa Dirica weyn iyo Baal Gorayo, Hadaan Maluuqo
+Waxaaan Markhaati ka hay Maanta, hadaan Muhiibsado
+Mucshaqadaan baan dulmarayaa, hadaan Miiraarsado
+Waan Mawjad beelaye iyo Aragti, Hadaan Muhiimsado
+OO Amaano weeye Moorkaan, Hadaan Mushxaradaaye
+Maraay Hay Amaanadaan goor iyo Ayaan, Hadaan Meegaagay
+Waa Marxalad Waxaan kugu Aaminay, Hadaad Maroojisay
+
+
+~~~
+
+~~~
+If I were to surround you with myrrh and frankincense
+Wealth and richs, feathers,  fine silk, and great abundance
+If I were to hold you in such high, rare, and genuine regard
+If I were to adorne you with a parting testament today
+If I were to celebrate you with songs, laughter, pure joy
+If I were to walk this path, finding delight in every step
+If I were to present something of immmense, precious value
+Know that I have placed a gen in your care, hold this trust
+You cannot assert a claim, whether as a right, even in power
+~~~
