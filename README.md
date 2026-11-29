@@ -16,7 +16,7 @@ Wiz is the entity that I have identified as "code slipping" references directly 
 
 Wiz is also the subsidiary of the institution that I found had "banned" my email, something privately relayed to the institution as far back as September, including sharing that I thought the peculiarity could be because the institution was trying to limit the surface liability, which now is more remarkably prescient than I believed.
 
-In Canada, there was a purpose served by the routing. The only difference between particular subsidiary and the rest of the institution is the jurisdiction located, so what explains why this one subsidiary has taken to adversarial registering itself on the radar of my governance inquiry as opposed to other institutions.
+In Canada, there was a purpose served by the routing. The only difference between particular subsidiary and the rest of the institution is the jurisdiction located, so what explains why this one subsidiary has taken to adversarially registering itself on the radar of my governance inquiry as opposed to other segments of the  institution, including the security wing?
 
 We were talking dignity and procedure. After tonight, we are talking a 100 million dollar lawsuit if my private data has been utilized in such a way for a governance inquiry. That is not a systems issue. That is a different kind of law.
 
