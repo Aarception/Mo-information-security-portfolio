@@ -1,4 +1,4 @@
-Ladies and Gentleman we have entered a transitional period, what comes out of this turbulence is either one of the greatest, within industry redemption secreta or one of the most controverserial, ugly legal engagementsb which brings unforceable consequences for American digital, commercial, and civic relations.
+Ladies and Gentleman we have entered a transitional period where what comes out of this turbulence is either one of the greatest, within industry-within redemption notes or one of the most controverserial, publically ugly legal engagements which brings unforseeable consequences for American digital, commercial, and civic relations.
 
 It is not hyperbole.
 
