@@ -4,7 +4,7 @@ I have started to delete my data with the institution.
 
 I have been trying to delete my Data from G. Photos for over an hour. Why an hour? Because conveniently "delete all" is nowhere to be seen, a recurrence that I have stunningly come across consistently. 
 
-So because delete all is nowhere to be found, and batch delete is made so difficult without the ability to organize by years or something of that nature, I have spent over an hour trying to delete my data without even covering half of it. 
+So because delete all is nowhere to be found, and batch delete is made so difficult without the ability to organize by years or something of that nature, I have spent over an hour trying to delete my data without even covering half of it. I video recorded the process given the extraordinary displacement of labor pushed client-side.
 
 An observation: I don't recall utilizing G. Photos, so why does G. Photos, a specific, unique application of its own right, have data I no longer even have or remember, but which might have been part of my phone gallery from years ago? It may be that, absent clarification, data boundaries have long been bleeding.
 
