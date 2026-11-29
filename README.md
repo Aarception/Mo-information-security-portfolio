@@ -1,26 +1,5 @@
-# Canada May Not Be The Only Loophole
+And the algorithim has to will him, the Big Guy, my way.
 
-I have started to delete my data with the institution. 
-
-I have been trying to delete my Data from G. Photos for over an hour. Why an hour? Because conveniently "delete all" is nowhere to be seen, a recurrence that I have stunningly come across consistently. 
-
-So because delete all is nowhere to be found, and batch delete is made so difficult without the ability to organize by years or something of that nature, I have spent over an hour trying to delete my data without even covering half of it. I video recorded the process given the extraordinary displacement of labor pushed client-side.
-
-An observation: I don't recall utilizing G. Photos, so why does G. Photos, a specific, unique application of its own right, have data I no longer even have or remember, but which might have been part of my phone gallery from years ago? It may be that, absent clarification, data boundaries have long been bleeding.
-
-Secondly, the specific recurring issue of Wiz intersecting with my governance inquiry seems to now make sense. 
-
-Wiz is the subsidiary of the institution that I found in the dom of my gmail, my other else's [Will not be named].
-
-Wiz is the entity that I have identified as "code slipping" references directly lifted from my private data under the control of the institution.
-
-Wiz is also the subsidiary of the institution that I found had "banned" my email, something privately relayed to the institution as far back as September, including sharing that I thought the peculiarity could be because the institution was trying to limit the surface liability, which now is more remarkably prescient than I believed.
-
-In Canada, there was a purpose served by the routing. The only difference between particular subsidiary and the rest of the institution is the jurisdiction located, so what explains why this one subsidiary has taken to adversarially registering itself on the radar of my governance inquiry as opposed to other segments of the  institution, including the security wing?
-
-We were talking dignity and procedure. After tonight, we are talking a 100 million dollar lawsuit if my private data has been utilized in such a way for a governance inquiry. That is not a systems issue. That is a different kind of law.
-
-How could the institution be so irresponsible? My God.
 # Post Script
 
 My paternal grandfather was something of a drake in his younger days. He had a wild reputation.
