@@ -14,8 +14,6 @@ Wiz is the subsidiary of the institution that I found in the dom of my gmail, my
 
 Wiz is the entity that I have identified as "code slipping" references directly lifted from my private data under the control of the institution.
 
-Wiz is the entity that I have not named but suspected may be the source of the "semaphores" of the career portal.
-
 Wiz is also the subsidiary of the institution that I found had "banned" my email, something privately relayed to the institution as far back as September, including sharing that I thought the peculiarity could be because the institution was trying to limit the surface liability, which now is more remarkably prescient than I believed.
 
 In Canada, there was a purpose served by the routing. The only difference between particular subsidiary and the rest of the institution is the jurisdiction located, so what explains why this one subsidiary has taken to adversarial registering itself on the radar of my governance inquiry as opposed to other institutions.
