@@ -1,3 +1,18 @@
+# Corporate America is so powerful, yet so feeble and helpless
+
+It has to be some mechanism of extreme, inordinary trade-off at work here, because the edtraordinary disparity is rather expensive.
+
+Why is it that the most successful entities in corporate America can send satellites to space and make great advancements in science amd technology, but cannot produce a single internal office capable of asking the question 'why are we engaged in an adversary with someone who is not an adversary?'
+
+If the question is there is no or little incentive, well alright, if the liabilities involved are non-existent or limited to, say, a credential.
+
+Alright, but how about a credential, followed by succeeding and cascading liabilities in the ensuing status quo, the last of which is the independently-actionable UX gap, being only the last identified of at least a dozen major products.
+
+At that point it is not about incentive, it is about deep and deleterious organizational inefficiency.
+
+---
+
+
 # I have yet to receive reassurrance
 
 Hello Institution, I hope the many wonderful people there have had a great holiday and are happy and well rested.
