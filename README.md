@@ -1,3 +1,26 @@
+# I will incentivize Corporate America & the Institution
+
+I do not believe you can resolve. One could observe from within the petri dish and make an evaluation, without understanding they are the evidence behind the proposition: inability to resolve.
+
+I am building the infrastructure that mandates resolution.
+
+Everything else is opportunity, freely given and authenthic, extended that confirms inability to resolve.
+
+Three mandates will come out of this:
+
+1. One concerns just EdTech.
+2. One concerns digital Tech.
+3. One concerns all of customer or public facing businesses in America.
+
+All of them are responses to the institution's inability to resolve. 
+
+One of the mandates will target responsibility for resolving a liability the moment it is put to a company.
+
+It will abrograte the incentive to stay quiet.
+
+---
+
+
 # Corporate America is so powerful, yet so feeble and helpless
 
 It has to be some mechanism of extreme, inordinary trade-off at work here, because the edtraordinary disparity is rather expensive.
