@@ -73,4 +73,4 @@ You cannot assert a claim, whether as a right, even in power
 
 Google, I am going to sue you. I am going to sue you with everything I have got. You have 7 layers of industry and wealth and I have 7 layers of law and civilization.
 
-If you do not give me reassurance as to the integrity of my data under your control, because of a governance inquiry to which I had a right and jurisdiction.
+If you do not give me reassurance as to the integrity of my data under your control since July 22, and in particular, after the Board notice, because of a governance inquiry to which I had a right and jurisdiction.
