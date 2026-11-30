@@ -91,3 +91,5 @@ Google, I am going to sue you. I am going to sue you with everything I have got.
 If you do not give me reassurance as to the integrity of my data under your control since July 22,* and in particular, after the Board notice, because of a governance inquiry to which I had a right and jurisdiction.
 
 ##### * After disclosing my thoughts regarding the July 13 event, e.g. that it was strategic and relevant, not independent and disparate.
+
+##### Note: I keep coming back to "I will sue you" not because of indecision or threat, but because I ***don't*** want to sue the institution. It's referencing, therefore, is a marker of deep, and extraordinary impact or measure of reservation regarding a breach of trust.
