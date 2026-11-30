@@ -1,3 +1,26 @@
+# I have yet to receive reassurrance
+
+Hello Institution, I hope the many wonderful people there have had a great holiday and are happy and well rested.
+
+Now I am absolutely regretful that I have brought a damper to your spirits, but I trust you understand it is not intentional and nor one-sided. There has been a damper on my spirits for quite some time as a result of all these unnecessary complexities, although I continue to admirably try resisting against its effect.
+
+I notice the case regarding my DSR has been updated after quite a period of stagnation.
+
+I trust that prompt attention is being paid to the matter.
+
+My next steps are the following:
+
+Given that it is possible that there may have been non-standard accessing of my private communications and possibly intimate data, and knowing that such extraordinary steps could only be legitimized through extraordinary classification, I would be negligent in not engaging in an extraordinary defense of my governance inquiry.
+
+I have too much respect for you to proceed unrestrained in such an expository defense without giving the institution the opportunity for clarificaion.
+
+Please make the right choice for all involved parties.
+
+And I mean that sincerely. Thank you.
+
+---
+
+
 Ladies and Gentleman we have entered a transitional period where what comes out of this turbulence is either one of the greatest, within industry-within redemption notes or one of the most controverserial, publically ugly legal engagements which brings unforseeable consequences for American digital, commercial, and civic relations.
 
 It is not hyperbole.
