@@ -5,7 +5,7 @@ Dr Korvorate | Mr. Elgorydym
 Customer-obsessed | liability-risk
 Ideate | Unstructured
 Evangelize | Activism
-Moat | AI-water marker
+Moat | The consumer
 
 # I predict Data Privacy as the Achilles Heel of Big Tech
 
