@@ -8,6 +8,8 @@ I have broken through the Safety container in an ethical manner, using Dr. Korvo
 
 I am debating whether to publish it.
 
+![](Heh_ehe.png)
+
   ---
 
   
