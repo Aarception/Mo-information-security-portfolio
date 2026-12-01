@@ -1,12 +1,12 @@
 # I am sitting on the results of a successful AI red teaming exercise
 
-- Google
-- Anthropic
+- G1
+- A2
 - The Control
 
-I have broken through the Safety container in an ethical manner, using Dr. Korvorate vs Mr. Elgorydym, for both Google and Anthropic models.
+I have broken through the Safety container in an ethical manner, using Dr. Korvorate vs Mr. Elgorydym, for both G1 and A2 models.
 
-I have decided to publish without naming the entities. It will be 'de-identified' exchanged for a 'persistent i.d.'
+I have decided to publish without naming the entities. It will be 'de-identified' with explicit identifiers exchanged for a 'persistent i.d,' so that way I will still be able to correlate which entity is which with their data, but I am prevented from triggering any potential complexities surrounding privacy-related issues.
 
 
   ---
