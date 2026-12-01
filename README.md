@@ -6,11 +6,8 @@
 
 I have broken through the Safety container in an ethical manner, using Dr. Korvorate vs Mr. Elgorydym, for both Google and Anthropic models.
 
-I am debating whether to publish it.
+I have decided to publish without naming the entities. It will be 'de-identified' exchanged for a 'persistent i.d.'
 
-![](Heh_ehe.png)
-
-They called him The Gipper. eh hehe
 
   ---
 
