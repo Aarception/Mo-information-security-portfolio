@@ -1,3 +1,16 @@
+# I am sitting on the results of a successful AI red teaming exercise
+
+- Google
+- Anthropic
+- The Control
+
+I have broken through the Safety container in an ethical manner, using Dr. Korvorate vs Mr. Elgorydym, for both Google and Anthropic models.
+
+I am debating whether to publish it.
+
+  ---
+
+  
 # On Scientific Advancement, On Ethical Enlightenment, On Emotional Intelligence, Respectively.
 
 ![Tech Is Going To Be Clamped Down On By Society For No Reason Other Than Net Negatives In Emotional Intelligence](Emotional_Intelligence_Is_At_Stone_Age.jpg)
