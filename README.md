@@ -1,3 +1,16 @@
+# An Update regarding a previously named subsidiary
+
+Following confirmation, I would produce an update to previous observations about Wiz.
+
+1. My email successfully processed which provides an update superseding previous observations.
+2. There are signals that the organization is prioritizing organizational focus on areas that are relevant.
+
+
+Because there is no option to withdraw, that option cannot be exercised, but the fact that the processing was successful verifies the results.
+
+I trust there will be no more need to reference or engage the subsidiary apart from the institution given this conclusion.
+
+
 # I will incentivize Corporate America & the Institution
 
 I do not believe you can resolve. One could observe from within the petri dish and make an evaluation, without understanding they are the evidence behind the proposition: inability to resolve.
