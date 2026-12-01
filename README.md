@@ -10,6 +10,8 @@ I am debating whether to publish it.
 
 ![](Heh_ehe.png)
 
+They called him The Gipper. eh hehe
+
   ---
 
   
