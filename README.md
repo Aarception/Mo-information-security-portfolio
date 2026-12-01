@@ -31,7 +31,7 @@ I trust there will be no more need to reference or engage the subsidiary apart f
 
 Let's be nice to each other, this is not personal.
 
-##### * I have since officially requested a withdraw given the3 prior decision regarding non-affiliation arising from loss of confidence in the expectation of data stewardship.
+##### * I have since officially requested a withdrawal given the prior decision regarding non-affiliation with the institution arising from loss of confidence in the expectation of data stewardship.
 
 
 # I will incentivize Corporate America & the Institution
