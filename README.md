@@ -25,11 +25,13 @@ Following confirmation, I would produce an update to previous observations about
 2. There are signals that the organization is prioritizing organizational focus on areas that are relevant.
 
 
-Because there is no option to withdraw, that option cannot be exercised, but the fact that the processing was successful verifies the results.
+Because there is no option to withdraw,* that option cannot be exercised, but the fact that the processing was successful verifies the results.
 
 I trust there will be no more need to reference or engage the subsidiary apart from the institution given this conclusion.
 
 Let's be nice to each other, this is not personal.
+
+##### * I have since officially requested a withdraw given the3 prior decision regarding non-affiliation arising from loss of confidence in the expectation of data stewardship.
 
 
 # I will incentivize Corporate America & the Institution
@@ -50,7 +52,7 @@ All of them are responses to the institution's inability to resolve.
 
 One of the mandates will target responsibility for resolving a liability the moment it is put to a company.
 
-It will abrograte the incentive to stay quiet.
+It will abrogate the incentive to stay quiet.
 
 ---
 
