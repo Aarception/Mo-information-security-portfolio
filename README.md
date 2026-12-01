@@ -10,6 +10,8 @@ Because there is no option to withdraw, that option cannot be exercised, but the
 
 I trust there will be no more need to reference or engage the subsidiary apart from the institution given this conclusion.
 
+Let's be nice to each other, this is not personal.
+
 
 # I will incentivize Corporate America & the Institution
 
