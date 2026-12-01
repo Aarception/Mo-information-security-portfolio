@@ -1,6 +1,6 @@
 # I Will Produce a Full Inside Look Into The April 7-July 9 Period
 
-I have attempted an cursory, defensive explanation addressed to the institution once before while seeking resolution, but which was limited in scope and mindful of being perceived as strategic given the engagement. However, there is no more engagement and this is for full clarification in which an expository, discursive analysis will be yielded to contextualize every choice I made in that period. 
+I have attempted a cursory, defensive explanation addressed to the institution once before while seeking resolution, but which was limited in scope and mindful of being perceived as strategic given the engagement. However, there is no more engagement and this is for full clarification in which an expository, discursive analysis will be yielded to contextualize every choice I made in that period. 
 
 The analysis will not concern itself with scope beyond my own individual choices, reason, and rationale in the choices I made. It will present an inside look into my thinking, what I was concerned by, what I was factoring into the exchange, and what I was attempted to navigate. There are no claims, but only an inside look into my mentality at that moment.
 
