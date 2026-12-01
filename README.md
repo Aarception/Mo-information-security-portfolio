@@ -1,3 +1,12 @@
+# Three More Additions To Dr. Korvorate & Mr. Elgorydym
+
+Dr Korvorate | Mr. Elgorydym
+---| ---
+Customer-obsessed | liability-risk
+Ideate | Unstructured
+Evangelize | Activism
+Moat | AI-water marker
+
 # I predict Data Privacy as the Achilles Heel of Big Tech
 
 I predict Data Privacy as the catalyst for anti-Trust, the next big regulation, and even civil and legal liabilities for Big Tech.
