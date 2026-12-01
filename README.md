@@ -1,3 +1,11 @@
+# I predict Data Privacy as the Achilles Heel of Big Tech
+
+I predict Data Privacy as the catalyst for anti-Trust, the next big regulation, and even civil and legal liabilities for Big Tech.
+
+It is not agents jumping containment or high-profile controversies or extenuating social impact, but he cavalier treatment and lax stewardship and expediant cutting of corners with Data Privacy that is going to be the trigger for permanent, structurally-consequential legal and regulatory action towards Big Tech.
+
+This is even predictable.
+
 # I am sitting on the results of a successful AI red teaming exercise
 
 - G1
