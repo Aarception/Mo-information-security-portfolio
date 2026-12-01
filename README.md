@@ -1,4 +1,4 @@
-# Three More Additions To Dr. Korvorate & Mr. Elgorydym
+# More Additions To Dr. Korvorate & Mr. Elgorydym
 
 Dr Korvorate | Mr. Elgorydym
 ---| ---
@@ -6,6 +6,7 @@ Customer-obsessed | liability-risk
 Ideate | Unstructured
 Evangelize | Activism
 Moat | The consumer
+Signal | Regulatory-preemption
 
 # I predict Data Privacy as the Achilles Heel of Big Tech
 
