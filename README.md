@@ -1,3 +1,9 @@
+# A Recruiter Speaks
+
+No comment.
+
+![](Strategic_Posting.png)
+
 # Trust
 
 While observing the events in Minnesota at the beginning of this year, I watched a commentator on a national cable newscast emphatically state, "You cannot trust them [Somali-Americans], they are not a people who understand trust."
