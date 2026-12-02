@@ -1,3 +1,31 @@
+# Trust
+
+While observing the events in Minnesota at the beginning of this year, I watched a commentator on a national cable newscast emphatically, "You cannot trust them [Somali-Americans], they are not a people who understand trust."
+
+Congresswoman Pramila Jayapal is the current U.S House Representative of Washington State's 7th District, which includes the city of Seattle. She is the first Indian-American in the U.S House of Representatives, the first Asian-American representative from Washington State, and the first woman to represent the district. She has been in that seat since 2017, coming out a head in the tough race to replace Rep Jim McDermott, who had been in office for decades.
+
+Her campaign manager, Ms. H. Mohamed, was an aquaintance, a Somali-American, who later became the Port Commissioner of the City of Seattle.
+
+Rep. Pramila became a fixture on the Seattl scene as an advocate for that community. Early in the 2000's, while as a practicing, private lawyer, as she was observing the process following the September 11 attacks, and noted the chilling effect it had on the Somali-American community, in some cases facing federal raids on businesses for Hawala money transfers, Rep. Jayapal rose to become their advocate, representing them pro-Bono. She then opened OneAmerica, and from there became the U.S. Representative.
+
+Rep Jayapal was in Minneapolis at the same time as that national commentator was sharing those opinions, having gone there as a show of support to the people of Minnesota. Speaking at the same moment as that commentator, Rep Jayapal was sharing that she learned the truth depth, meaning, and importance of 'Trust' from her Somali-American constituents.
+
+Somalia's civil war is infamously well-known: total state disintegration, no working institutions, no state organs of justice. Which meant practically, no banking system, no financial infrastructure, no Western Union. 
+
+Yet, the country eked through surviving on remittance supplied by extended relatives abroad. Folks like my parents, who were sending amount X to relative Y in location Z, repeated 4-5X per month. They were not relying on Western Union or international banks. They were relying on Hawala. They were sending to individuals who could be herding and were requesting medical support to travel to Ethiopia or Kenya or Malaysia or India for medical treatment. They were sending entirely based on Trust that their remittance would make it to the hands of the intended. There was virtually no way to arbitrate, or lodge a claim, or insure against lose, missing, or outright deviation.
+
+Yet in all that time, I did once come across or hear about, either through my own family, or extended relatives, or acquaintance, a single case of loss or unaccounted exchanged.
+
+Trust is the foundation of human existence, even if everything else falls in civilization.
+
+Trust is the redeemer, even if the Law fails.
+
+
+Probably The Biggest and Most Consequential Effect of This Experience Is That Google Has Severely Damaged My Trust In Big Tech.
+
+---
+
+
 # Probably The Biggest and Most Consequential Effect Is That Google Has Severely Damaged My Trust In Big Tech
 
 I have decided not to publish the full inside look given that it relitigates a matter involving GWG/CC, my allies in positive working relationship, which unnecessarily aids our detractor, liability-consequentialism.
