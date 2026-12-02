@@ -1,3 +1,7 @@
+# The Response Informs Me Parley Has Been Rejected
+
+I pay recognition.
+
 # I think The Time Has Come For A Parley
 
 ###### ![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/Parley.png)  Julius Caesar and Divico parley after the battle at the Saône. Karl Jauslin.
