@@ -8,7 +8,7 @@ Her campaign manager, Ms. H. Mohamed, was an aquaintance, a Somali-American, who
 
 Rep. Pramila became a fixture on the Seattle scene as an advocate for that community. Early in the 2000's, while as a practicing, private lawyer, as she was observing the process following the September 11 attacks, and noted the chilling effect it had on the Somali-American community, in some cases facing federal raids on businesses for Hawala money transfers, Rep. Jayapal rose to become their advocate, representing them pro-Bono. She then opened OneAmerica, and from there became the U.S. Representative.
 
-Rep Jayapal was in Minneapolis at the same time as that national commentator was sharing those opinions, having gone there as a show of support to the people of Minnesota. Speaking at the same moment as that commentator, Rep Jayapal was sharing that she learned the truth depth, meaning, and importance of 'Trust' from her Somali-American constituents.
+Rep Jayapal was in Minneapolis at the same time as that national commentator was sharing that opinion, having gone there as a show of support to the people of Minnesota. Speaking at the same moment as that commentator, Rep Jayapal was sharing that she learned the truth depth, meaning, and importance of 'Trust' from her Somali-American constituents.
 
 Somalia's civil war is infamously well-known: total state disintegration, no working institutions, no state organs of justice. Which meant practically, no banking system, no financial infrastructure, no Western Union. 
 
