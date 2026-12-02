@@ -12,9 +12,13 @@ Rep Jayapal was in Minneapolis at the same time as that national commentator was
 
 Somalia's civil war is infamously well-known: total state disintegration, no working institutions, no state organs of justice. Which meant practically, no banking system, no financial infrastructure, no Western Union. 
 
-Yet, the country eked through surviving on remittance supplied by extended relatives abroad. Folks like my parents, who were sending amount X to relative Y in location Z, repeated 4-5X per month. They were not relying on Western Union or international banks. They were relying on Hawala. They were sending to individuals who could be herding and were requesting medical support to travel to Ethiopia or Kenya or Malaysia or India for medical treatment. They were sending entirely based on Trust that their remittance would make it to the hands of the intended. There was virtually no way to arbitrate, or lodge a claim, or insure against lose, missing, or outright deviation.
+Yet, the country eked through surviving on remittance supplied by extended relatives abroad. Folks like my parents, who were sending amount X to relative Y in location Z, repeated 4-5X per month. 
 
-Yet in all that time, I did once come across or hear about, either through my own family, or extended relatives, or acquaintance, a single case of loss or unaccounted exchanged.
+They were not relying on Western Union or international banks. They were relying on Hawala. They were sending to individuals who could be herding and were requesting medical support to travel to Ethiopia or Kenya or Malaysia or India for medical treatment. 
+
+They were sending entirely based on Trust that their remittance would make it to the hands of the intended. There was virtually no way to arbitrate, or lodge a claim, or insure against lose, missing, or outright deviation.
+
+Yet in all that time, I did not once come across or hear about, either through my own family, nor extended relatives, neither acquaintances or elsewhere, a single case of loss or unaccounted exchange.
 
 Trust is the foundation of human existence, even if everything else falls in civilization.
 
