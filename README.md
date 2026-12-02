@@ -6,6 +6,8 @@ I think time has come for a parley.
 
 This is Good for Capital, and is Good for the Social Good.
 
+Disclaimer: The image is a favorite for its aesthetic quality. That is the purpose to its presentation.
+
 ---
 
 ## A Recruiter Speaks
