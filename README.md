@@ -1,6 +1,6 @@
 # Trust
 
-While observing the events in Minnesota at the beginning of this year, I watched a commentator on a national cable newscast emphatically, "You cannot trust them [Somali-Americans], they are not a people who understand trust."
+While observing the events in Minnesota at the beginning of this year, I watched a commentator on a national cable newscast emphatically state, "You cannot trust them [Somali-Americans], they are not a people who understand trust."
 
 Congresswoman Pramila Jayapal is the current U.S House Representative of Washington State's 7th District, which includes the city of Seattle. She is the first Indian-American in the U.S House of Representatives, the first Asian-American representative from Washington State, and the first woman to represent the district. She has been in that seat since 2017, coming out a head in the tough race to replace Rep Jim McDermott, who had been in office for decades.
 
