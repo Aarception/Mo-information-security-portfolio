@@ -1,3 +1,10 @@
+# Probably The Biggest and Most Consequential Effect Is That Google Has Severely Damaged My Trust In Big Tech
+
+I have decided not to publish the full inside look given that it relitigates a matter involving GWG/CC, my allies in positive working relationship, which unnecessarily aids our detractor, liability-consequentialism.
+
+On the matter of Trust. I will expand sufficiently on that.
+
+
 # I Will Produce a Full Inside Look Into The April 7-July 9 Period
 
 I have attempted a cursory, defensive explanation addressed to the institution once before while seeking resolution, but which was limited in scope and mindful of being perceived as strategic given the engagement. However, there is no more engagement and this is for full clarification in which an expository, discursive analysis will be yielded to contextualize every choice I made in that period. 
