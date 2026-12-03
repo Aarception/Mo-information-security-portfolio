@@ -1,3 +1,13 @@
+# I will no longer be sharing publicly.
+
+Since engagement has terminated, it is likely this is headed for external adjudication and a reliance on the law to resolve. 
+
+Because that is a recognition that I am officially engaged in an adversary now, it means it is time to concentrate on how to achieve the resolution that would have prevented this entire issue to begin with, as well as would address all the other consequential issues that have been discovered in the process of seeking resolution.
+
+I will be using a system that has never been connected to the internet as the foundation of my operations. 
+
+Given that this is official notice, I probably do not need to advise the institution about its choices.
+
 # The Response Informs Me Parley Has Been Rejected
 
 I pay recognition.
