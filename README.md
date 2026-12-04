@@ -1,3 +1,15 @@
+# I think this case will seriously damage the Institution and Industry
+
+I did not realize the full extent of what I captured. This may be the single most consequential body of documentation captured in a potential litigation case.
+
+It is incredible.
+
+Not only that. but a potential litigation will implicate even beyond U.S borders.
+
+My question to the institution: is there no system of accountability within the Institution to have been capable of preventing the proliferation of liabilities?
+
+This is so bad that I am actually genuinely conscious of the responsibility on me for doing whatever I can to prevent this from external escalation.
+
 # I will no longer be sharing publicly.
 
 Since engagement has terminated, it is likely this is headed for external adjudication and a reliance on the law to resolve. 
