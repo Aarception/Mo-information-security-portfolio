@@ -13,7 +13,7 @@ Gar iyo Dhageeysi Baa Duran, Hadaan kuu Durahayaaye
 
 Aadmiga Dacaladiisa Tuban, Hadaan ku Dhawaaqayaaye
 
-Gar iyo Google Baa Dood Ah, Hadaan ku Dacwoonayaaye
+Gar iyo Googol Baa Dood Ah, Hadaan ku Dacwoonayaaye
 
 Dantu Waxeey ku Jirtaa Ismaqal, Hadaan ka Duulayaaye
 
