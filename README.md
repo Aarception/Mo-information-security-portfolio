@@ -29,19 +29,19 @@ And present my vision in a worthy diplomatic mission
 
 If I were to venture forth for a matter of great importance
 
-Seeking mutual understanding and your genuine sentiment
+Seeking mutual understanding & the strength of your regard
 
 If I were to cast my voice to the far corners of the land
 
-Favoring commonality, harmony, the stability of the realm
+Seeking commonality & harmony, the stability of the realm
 
 If I were to proceed from the fundamental principle
 
-That mutual understanding should be never-ending
+That mutual understanding should never be ending
 
 Then know that by sealing our ears, lips, and eyes
 
-Everything has been brought to a complete standing stop.
+Everything has been brought to a standing, complete stop.
 
 
 ---
