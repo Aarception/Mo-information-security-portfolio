@@ -22,6 +22,12 @@ I have tried my best to resolve this amicably with confidentiality and understan
 
 It is past the point to pretend we cannot see what is infront of us.
 
+I have no doubt that any adjudication of this matter will set precedent.
+
+This is not a typical case.
+
+It is unusual to the extent we are talking watershed case law.
+
 I am always open to private dialogue and understanding.
 
 ---
