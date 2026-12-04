@@ -1,3 +1,12 @@
+# To the institution: I am not going to apply
+
+I am not going to apply, but this is an extremely important issue of concern to you and which I feel a sense responsibility, given the nature of what it concerns, to be open to dialogue and communication as preventative measures to externalization.
+
+Once again, I give assurances of confidentiality and tact, as well as reasonability.
+
+I am open to dialogue.
+
+
 # I think this case will seriously damage the Institution and Industry
 
 I did not realize the full extent of what I captured. This may be the single most consequential body of documentation captured in a potential litigation case with the industry.
