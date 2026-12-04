@@ -1,7 +1,7 @@
 ## Waa Ergo Ku Socoto Gar iyo Googol 
 ## A Mission For Dialogue & Restoration 
 
-
+---
 
 Dulucda nuxurkeediyo Gogol, hadaan ku Dulheehaabo
 
@@ -35,11 +35,11 @@ If I were to cast my voice to the far corners of the land
 
 Seeking commonality & harmony, the stability of the realm
 
-If I were to proceed from the fundamental principle
+If I were to proceed from the premise of a fundamental principle
 
-That mutual understanding should never be ending
+If I were to argue that mutual understanding should be never-ending
 
-Then know that by sealing our ears, lips, and eyes
+Then know that by sealing off, and closing the eyes, ears, & lips
 
 Everything has been brought to a standing, complete stop.
 
