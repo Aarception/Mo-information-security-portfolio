@@ -1,4 +1,4 @@
-I think it is pretty obvious that I am too restorative to pursue coercion and punishment, especially when there is so much at stake.
+I think it is pretty obvious that I am too restorative to pursue coercion and punishment for something I don't see as intentionally directed, especially when there is so much at stake.
 
 And that is the greatest evidence that could be given for whether I am an adversary.
 
