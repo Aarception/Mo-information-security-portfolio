@@ -1,3 +1,29 @@
+I want o be clear about what I am offering.
+
+I have thousands of pages of documentation that concern multiple departments of the institution.
+
+The last documentation is the security graph which has been permanently obfuscated in gmail, but which I recorded active in my google drive and another endpoint just last night.
+
+These documents concern two foreign jurisdictions. Two major issues of industry concern, workforce and security.
+
+These documehts concern the ATS, equal opportunity, the stability of industry planning.
+
+They concern the ability to engage in education, health, and social services oriented business.
+
+They concern governance, consumer protection, treatment.
+
+I would be negligent in not clearly stating what this concerns.
+
+To not engage, if it were my responsibility, would be an impossibility.
+
+I have tried my best to resolve this amicably with confidentiality and understanding.
+
+It is past the point to pretend we cannot see what is infront of us.
+
+I am always open to private dialogue and understanding.
+
+---
+
 I think it is pretty obvious that I am too restorative to pursue coercion and punishment for something I don't see as intentionally directed, especially when there is so much at stake.
 
 And that is the greatest evidence that could be given for whether I am an adversary.
