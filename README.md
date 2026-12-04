@@ -1,3 +1,16 @@
+I think it is pretty obvious that I am too restorative to pursue coercion and punishment, especially when there is so much at stake.
+
+And that is the greatest evidence that could be given for whether I am an adversary.
+
+An adversary would look at this week as the single-most favorable opportunity for launching external escalation.
+
+Yet it makes me sympathize for the state of American commerce.
+
+It is time to rise to the occasion I say to the institution.
+
+
+---
+
 ## Waa Ergo Ku Socoto Gar iyo Googol 
 ## A Mission For Dialogue & Restoration 
 
