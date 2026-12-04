@@ -17,7 +17,7 @@ Gar iyo Google Baa Dood Ah, Hadaan ku Dacwoonayaaye
 
 Dantu Waxeey ku Jirtaa Ismaqal, Hadaan ka Duulayaaye
 
-Adiguse Dheg Xir Af Xir Il Xir, Hadaad ku DhameeysayI
+Adiguse Dheg Xir Af Xir Il Xir, Hadaad ku Dhameeysay
 
 ~~~
 
