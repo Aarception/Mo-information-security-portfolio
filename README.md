@@ -1,6 +1,6 @@
 # I think this case will seriously damage the Institution and Industry
 
-I did not realize the full extent of what I captured. This may be the single most consequential body of documentation captured in a potential litigation case.
+I did not realize the full extent of what I captured. This may be the single most consequential body of documentation captured in a potential litigation case with the industry.
 
 It is incredible.
 
