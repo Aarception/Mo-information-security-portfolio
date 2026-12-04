@@ -14,7 +14,9 @@ They concern governance, consumer protection, treatment.
 
 I would be negligent in not clearly stating what this concerns.
 
-To not engage, if it were my responsibility, would be an impossibility.
+There are concerns I cannot even state, except in an official adjudicaton through legal representation. 
+
+To not engage and not intervene before it gets there, if it were my responsibility, would be an impossibility.
 
 I have tried my best to resolve this amicably with confidentiality and understanding.
 
