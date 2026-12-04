@@ -1,3 +1,51 @@
+## Waa Ergo Ku Socoto Gar iyo Googol 
+## A Mission For Dialogue & Restoration 
+
+
+
+Dulucda nuxurkeediyo Gogol, hadaan ku Dulheehaabo
+
+Ergo yaan u Diray Ujeedka, Hadaan ka Dhiganaayaye
+
+Wax Dhan Baan Ku Dhiiraday, Hadaan ka Dhigtoodaye
+
+Gar iyo Dhageeysi Baa Duran, Hadaan kuu Durahayaaye
+
+Aadmiga Dacaladiisa Tuban, Hadaan ku Dhawaaqayaaye
+
+Gar iyo Google Baa Dood Ah, Hadaan ku Dacwoonayaaye
+
+Dantu Waxeey ku Jirtaa Ismaqal, Hadaan ka Duulayaaye
+
+Adiguse Dheg Xir Af Xir Il Xir, Hadaad ku DhameeysayI
+
+~~~
+
+~~~
+
+If I were to speak in depth about the crux of this matter
+
+And present my vision in a worthy diplomatic mission
+
+If I were to venture forth for a matter of great importance
+
+Seeking mutual understanding and your genuine sentiment
+
+If I were to cast my voice to the far corners of the land
+
+Favoring commonality, harmony, the stability of the realm
+
+If I were to proceed from the fundamental principle
+
+That mutual understanding should be never-ending
+
+Then know that by sealing our ears, lips, and eyes
+
+Everything has been brought to a complete standing stop.
+
+
+---
+
 # To the institution: I am not going to apply
 
 I am not going to apply, but this is an extremely important issue of concern to you and which I feel a sense responsibility, given the nature of what it concerns, to be open to dialogue and communication as preventative measures to externalization.
