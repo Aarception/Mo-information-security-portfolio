@@ -16,4 +16,4 @@ And one who engages in book burning should be controlled from being a steward ov
 
 What you have done is Censorship and I have a grievance with Censorship.
 
-Shame on you.
+Given that by now, any action taken regarding my account and data would most likely need to have legal and management approval, I am left to infer the meaning of this erasure.
