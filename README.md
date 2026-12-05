@@ -4,9 +4,7 @@ I did not have a grievance before. I did not have it when I felt induced. I did 
 
 But I have a grievance now if after all this time, after everything put to the institution, my data is subject to arbitrary treatment, moderating, and erasure.
 
-And what was erased?
-
-Legitimate, relevant discussions of safety vs security.
+And what was erased but legitimate, relevant discussions about safety vs security.
 
 The irony is the very behavior exhibited is proof of the legitimacy of the issue.
 
