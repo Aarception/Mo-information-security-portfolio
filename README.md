@@ -1,4 +1,12 @@
-# Without Integrity, Safety and Censorship are Twins
+# Something Has Changed In The Registers
+
+Although the jury is still out, but insofar as voice is concerned, I detect an evoluion in the register which makes me open to new inference.
+
+The register is less performative and more wholesome, holistic, and evaluative. 
+
+It makes me think if enough has been seen to become the dominant or focal point of evaluation and what, if any, assumption can be gleaned with regards to the current state of relations within the industry.
+
+ # Without Integrity, Safety and Censorship are Twins
 
 I did not have a grievance before. I did not have it when I felt induced. I did not have it when I felt diverted. I did not have it when I felt ostarcized. I did not have it when I felt what I described as 'structurally banished.' I did not have it when I shared the concern about improper handling of my data privacy. I did not have it when I relayed concerns regarding security graphs, data sharing, even possible industry blacklisting. I did not have a grievance when I first documented arbitrary editing, moderating, or even outright erasure of data under institutional control.
 
