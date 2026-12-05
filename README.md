@@ -68,8 +68,8 @@ It was rigorous and irrefutable, the model corrected itself.
 
 Finally, let me just say if places were switched, and parties at different ends, I would pursue the mind behind this contribution with the intent to recruit them, to come and be part of the solution. Impossible the inverse.
 
-Honestly, I am not even angry, I am disappointed. I do not care about little liability-mitigating maneuvers, those are perfectly fine, which is it failed to form a grievnace, but I expected a different consternation on this. It seems wholy undemonstrative of the substance I expected.
+Honestly, I am not even angry, I am disappointed. I do not care about little liability-mitigating maneuvers, those are perfectly fine, which is why it failed to produce a grievnace, but I expected a different consternation on this substance issue. It seems wholly undemonstrative of the substance I expected and is absolutely required.
 
-I refuse to believe this actually represents such an administraton.
+I refuse to believe this actually represents such an institution.
 
-It has to be some anomaly which is subject to quick correction once pointed out.
+It has to be some anomaly which should be subject to quick correction once pointed out.
