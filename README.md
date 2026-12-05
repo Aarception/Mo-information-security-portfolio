@@ -65,3 +65,5 @@ For clarity, this is from the erased data in question:
 ~~~
 
 It was rigorous and irrefutable, the model corrected itself.
+
+Finally, let me just say if places were switched, and parties at different ends, I would pursue the mind behind this contribution with the intent to recruit them, to come and be part of the solution. Impossible the inverse.
