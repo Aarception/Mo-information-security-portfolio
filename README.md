@@ -63,3 +63,5 @@ For clarity, this is from the erased data in question:
       The platform is the object under test               The user is the object under test
       (System must conform to the standard)               (User must conform to the policy)
 ~~~
+
+It was rigorous and irrefutable, the model corrected itself.
