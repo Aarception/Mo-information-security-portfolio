@@ -17,3 +17,12 @@ What was done is Censorship and anyone who enjoys, honors, and strives to protec
 Given that by now, any action taken regarding my account and data would most likely need to have legal and management approval, I am left to infer the meaning of this erasure.
 
 What is unfortunate is this erasure was taken against all of society and the industry.
+
+Given the fact that this is an issue of relevant concern to parties beyond this matter, I make the following, reasonable request:
+
+
+  - I request that my conversation in AI studio that was erased this week be returned in place.
+  - The institution does not have to address it, or justify it, or account for it.
+  - I do not require recognition let alone anything more.
+
+I will  drop the matter.
