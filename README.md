@@ -8,12 +8,12 @@ And what was erased but legitimate, relevant discussions about safety vs securit
 
 The irony is the very behavior exhibited is proof of the legitimacy of the issue.
 
-You did not respect yourself, you did not respect me, and you did not respect decency, ethics, law, justice, civility, or freedom.
+What was done is akin to book burning.
 
-What you have done is akin to book burning.
+And engaging in book burning should be controlled from unregulated stewardship over knowledge.
 
-And one who engages in book burning should be controlled from being a steward over knowledge.
-
-What you have done is Censorship and I have a grievance with Censorship.
+What was done is Censorship and anyone who enjoys, honors, and strives to protect the liberties of a free society has a grievance with Censorship.
 
 Given that by now, any action taken regarding my account and data would most likely need to have legal and management approval, I am left to infer the meaning of this erasure.
+
+What is unfortunate is this erasure was taken against all of society and the industry.
