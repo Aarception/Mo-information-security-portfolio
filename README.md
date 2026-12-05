@@ -67,3 +67,9 @@ For clarity, this is from the erased data in question:
 It was rigorous and irrefutable, the model corrected itself.
 
 Finally, let me just say if places were switched, and parties at different ends, I would pursue the mind behind this contribution with the intent to recruit them, to come and be part of the solution. Impossible the inverse.
+
+Honestly, I am not even angry, I am disappointed. I do not care about little liability-mitigating maneuvers, those are perfectly fine, which is it failed to form a grievnace, but I expected a different consternation on this. It seems wholy undemonstrative of the substance I expected.
+
+I refuse to believe this actually represents such an administraton.
+
+It has to be some anomaly which is subject to quick correction once pointed out.
