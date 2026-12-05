@@ -15,3 +15,5 @@ What you have done is akin to book burning.
 And one who engages in book burning should be controlled from being a steward over knowledge.
 
 What you have done is Censorship and I have a grievance with Censorship.
+
+Shame on you.
