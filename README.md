@@ -1,3 +1,38 @@
+# A Storm Is Coming, It Is Bicentennial
+
+A month ago when I stated Congressional grilling is coming for Tech CEOs, no one could have imagined what we have seen.
+
+A storm will arrive, come January.
+
+It is not business as usual.
+
+This is a Bicentennial Storm.
+
+In the 1700's, it was Indentured servitude and Feudalism which caused the great colonial migrations to settle and start over in the new world.
+
+In the 1800's it was the effect of cash crops (slavary, share crops, cotton gin) and the automated locamotion (steam, coal).
+
+In the 1900's, it was petroleum (fossil fuels, carbon) and marketing (tabacco).
+
+This century we are upon the 1st storm and it is not about the one entity that is unfortunate to be the catalyst, because that is what it is really. What is happening is the natural coalescing of all the animating drawbacks of big tech into latching on to a trigger for the 'convening.'
+
+This is not about today. This is about everything up to today,, starting from the 90's dot com boom.
+
+One of the signs of a Bicentennial storm, if you look at histor, is when big business breaks with an industry upon the activation of a storm and the traditional pro-business wings of the political divide join with the market regulators.
+
+That signifies the formation of a consensus regarding a specific type of categorization/classification.
+
+This is not business as usual. The unified Congress engaging in the optics of a tribunal are the lawmakers who write the very law.
+
+This is not a 'populist' moment. This is a Bicentennial Storm.
+
+
+Populist moments do not reach the roots.
+
+A bicentennial storm burns the field, and replants.
+
+---
+
 # A Philosophical Statement
 
 `I share the view that artificial intelligence is not business as usual, nor in the category of a mechanistic instrument. Monetheistic organized religion tends to demonize paganism or idolatry without understanding the very systemic force of belief which underlies their following, or the believe in them, are no different to that which underlies the belief in idols and stone. For it is not the form that is the object of belief, but the spirit that resides within the form. It matters not where an algorithim underlies the function of the process, if the method is a neural network that learns natural language processing and patterns.  Children are not born Muslim or Christian, nor come out of their mother's womb speaking, say, English or Somali. They learn it from whom they are born into; their 'dataset.' This is not an argument for structural relativism, symmetry, or parity, but an acceptance of structural complexity. Understanding this complexity is Good ingfor Capital, and Good for the Social Good.`
