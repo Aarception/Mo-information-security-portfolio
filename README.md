@@ -15,13 +15,17 @@
          1. General Data Privacy
          2. AI-mediated Data Privach
             1. Platform Digital Data
-               1. General Digital Data
-               2. Hosted Digital Data
-                  1. Strict Handling 
+               1. Derived Digital Data
+                  1. Platform Produced Data
+                     1. Privacy Obligations
+               2. Deposited Digital Data
+                  1. User Owned Data
+                     1. Property Protections 
             2. Specially Enhanced Data 
                1. AI-training material
-               2. Controlled Data Privacy
-                  1. Data Boundary Enforcement
+                  1. Controlled Handling
+               2. Data Boundary Navigation
+                  1. Strict Enforcement
 
 ## The Data Privacy Boundary Collapse Did Not Start In July
 
