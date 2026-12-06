@@ -17,10 +17,10 @@
             1. Platform Digital Data
                1. Derived Digital Data
                   1. Platform Produced Data
-                     1. Privacy Obligations
+                     1. Hosting Privacy Obligations
                2. Deposited Digital Data
                   1. User Owned Data
-                     1. Property Protections 
+                     1. Hosted Property Protections 
             2. Specially Enhanced Data 
                1. AI-training material
                   1. Controlled Handling
