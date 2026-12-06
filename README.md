@@ -8,13 +8,13 @@ It is not business as usual.
 
 This is a Bicentennial Storm.
 
-In the 1700's, it was Indentured servitude and Feudalism which caused the great colonial migrations to settle and start over in the new world.
+In the 1700's, it was Indentured servitude and Feudalism which caused the great colonial migrations to settle and start over in the new world. It led to democracy, representative governance.
 
-In the 1800's it was the effect of cash crops (slavary, share crops, cotton gin) and the automated locamotion (steam, coal).
+In the 1800's it was the effect of cash crops (slavary, share crops, cotton gin) and the automated locamotion (steam, coal). It led to emancipation and codification of citizen, antitrust.
 
-In the 1900's, it was petroleum (fossil fuels, carbon) and marketing (tabacco).
+In the 1900's, it was petroleum (fossil fuels, carbon) and marketing (tabacco). It led to regulation, liability, consumer protection, environmental laws.
 
-This century we are upon the 1st storm and it is not about the one entity that is unfortunate to be the catalyst, because that is what it is really. What is happening is the natural coalescing of all the animating drawbacks of big tech into latching on to a trigger for the 'convening.'
+This century we are upon the 1st storm and it is not about the one entity that is unfortunate to be the catalyst, because that is what it is really. What is happening is the natural coalescing of all the animating drawbacks of big tech, latching on to a trigger for the 'convening.'
 
 This is not about today. This is about everything up to today,, starting from the 90's dot com boom.
 
