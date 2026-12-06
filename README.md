@@ -2,8 +2,6 @@
 
 It existed before April 8.
 
-Water Stewardship, Principal Virologist, "resource allocation".
-
 This brings up a rather profound and sobering question regarding optimization as designed in the planning and preparation in place for responding to what was expected.
 
 It is profoundly sobering to the extent it makes me deeply contemplative about the magnitude of my achievement.
