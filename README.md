@@ -6,7 +6,7 @@
       1. Specially Regulated Data
          1. Health
          2. Financial
-      2. General Data Privacy6        
+      2. General Data Privacy     
 2. Threshold Reached
    1. Legacy Regulated Data
       1. Health
