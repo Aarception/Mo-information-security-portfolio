@@ -15,8 +15,9 @@
          1. General Data Privacy
          2. AI-mediated Data Privach
             1. Platform Digital Data
-               1. General Data Privacy
+               1. General Digital Data
                2. Hosted Digital Data
+                  1. Strict Handling 
             2. Specially Enhanced Data 
                1. AI-training material
                2. Controlled Data Privacy
