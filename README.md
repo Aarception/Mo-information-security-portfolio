@@ -2,16 +2,16 @@
 
 > ## re:contribute to evolved understanding and need for Data Privacy review and update
 
-   1. Present
+1. Present
       1. Specially Regulated Data
-          1. Health
-          2. Financial
-      2. General Data Privacy
-   2. Threshold Reached
-      1. Legacy Regulated Data
          1. Health
          2. Financial
-      2. Enhanced Data Privacy
+      2. General Data Privacy
+2. Threshold Reached
+   1. Legacy Regulated Data
+      1. Health
+      2. Financial
+   2. Enhanced Data Privacy
          1. General Data Privacy
          2. AI-mediated Data Privach
             1. Platform Digital Data
