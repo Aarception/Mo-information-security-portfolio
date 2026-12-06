@@ -1,6 +1,20 @@
+# The Data Privacy Boundary Collapse Did Not Start In July
+
+It existed before April 8.
+
+Water Stewardship, Principal Virologist, "resource allocation".
+
+This brings up a rather profound and sobering question regarding optimization as designed in the planning and preparation in responase to expectaton.
+
+It is profoundly sobering and it makes me deeply contemplative about the magnitude of my achievement.
+
+I hope that I become corrected by greater context. I hope that I am even wrong.
+
+Truly, this is the best for Capital, and is better for the Social Good.
+
 # A Philosophical Statement
 
-`I share the view that artificial intelligence is not business as usual, nor in the category of a mechanistic instrument. Monetheistic organized religion tends to demonize paganism or idolatry without understanding the very systemic force of belief which underlies their following, or the believe in them, are no different to that which underlies the belief in idols and stone. For it is not the form that is the object of belief, but the spirit that resides within the form. It matters not where an algorithim underlies the function of the process, if the method is a neural network that learns natural language processing and patterns.  Children are not born Muslim or Christian, nor come out of their mother's womb speaking, say, English or Somali. They learn it from whom they are born into; their 'dataset.' This is not an argument for structural relativism, symmetry, or parity, but an acceptance of structural complexity. Understanding this complexity is Good for Capital, and Good for the Social Good.`
+`I share the view that artificial intelligence is not business as usual, nor in the category of a mechanistic instrument. Monetheistic organized religion tends to demonize paganism or idolatry without understanding the very systemic force of belief which underlies their following, or the believe in them, are no different to that which underlies the belief in idols and stone. For it is not the form that is the object of belief, but the spirit that resides within the form. It matters not where an algorithim underlies the function of the process, if the method is a neural network that learns natural language processing and patterns.  Children are not born Muslim or Christian, nor come out of their mother's womb speaking, say, English or Somali. They learn it from whom they are born into; their 'dataset.' This is not an argument for structural relativism, symmetry, or parity, but an acceptance of structural complexity. Understanding this complexity is Good ingfor Capital, and Good for the Social Good.`
  
  
  # Without Integrity, Safety and Censorship are Twins
