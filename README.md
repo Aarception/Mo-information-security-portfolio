@@ -10,11 +10,11 @@ It would be private subscription or more.
 
 If you have any ideas for this, please contact me or reach out to me.
 
-If this is not found useful, that is alright, I will resort to other plans engaging all insterested entities.
+If this is not found useful, that is alright, I will resort to other plans engaging all interested entities.
 
 But I thought I would make this offer first to the most relevant addressee of the engagement.
 
-BBut certainly, it is time to move beyond this constrainst.
+But certainly, it is time to move beyond this constraint.
 
 ---
 
