@@ -1,4 +1,16 @@
-# I have put off going public out of respect to process, but having honored that respect, I have decided to go public
+## Unpaid Services Will be Received With Contempt By Legislators/Regulators
+
+If you ever wondered how Marie Antoinette and the Court of Louie XVI were possible while Paris built up such pressure, look no further.
+
+The fact that such a proposal was made, accepted, and instituted is prima facie self-evident that Tech passed boundaries that will produce extraordinary pendulum swing.
+
+Unpaid services will not be a slap on the wrist. Unpaid services will be grounds for harnesses that the Industry will come to regret far more than they gained from its momentary advanages.
+
+I als think it will be grounds for some of the biggest class action lawsuits with impact to Tech bottom line.
+
+This is predictable.
+
+## I have put off going public out of respect to process, but having honored that respect, I have decided to go public
 
 What I would like to do is use consilience engineering,  employing disparate pieces of knowledge from science, ethics, finance, history, geography, technology, cultures, current affairs. socialogy, psychology, politics, academia, etc to excavate a  systematic, multi-modal axiom or insight that would not ordinarily be easily identified.
 
