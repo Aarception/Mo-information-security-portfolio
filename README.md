@@ -1,3 +1,24 @@
+# I have put off going public out of respect to process, but having honored that respect, I have decided to go public
+
+What I would like to do is use consilience engineering,  employing disparate pieces of knowledge from science, ethics, finance, history, geography, technology, cultures, current affairs. socialogy, psychology, politics, academia, etc to excavate a  systematic, multi-modal axiom or insight that would not ordinarily be easily identified.
+
+I would like to produce that for industry, in the hopes it might be found relevant helping steer during this unfolding turbulent period.
+
+I will research and produce one such interdisciplinary advisory per week, suited to exective reading, mindful of cognitive load. The purpose is insight not the optics of research.
+
+It would be private subscription or more.
+
+If you have any ideas for this, please contact me or reach out to me.
+
+If this is not found useful, that is alright, I will resort to other plans engaging all insterested entities.
+
+But I thought I would make this offer first to the most relevant addressee of the engagement.
+
+BBut certainly, it is time to move beyond this constrainst.
+
+---
+
+
 # A Storm Is Coming, It Is Bicentennial
 
 A month ago when I stated Congressional grilling is coming for Tech CEOs, no one could have imagined what we have seen.
