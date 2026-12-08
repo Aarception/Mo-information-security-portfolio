@@ -1,4 +1,18 @@
- # Microsoft is Sophisticated or Clever
+# I think the Industry has identified me as the model 'it' for that unicorn HITL which has been quite elusive
+
+They are not trying to hire me, because, rather ironically, I have been designated a liability by liability-consequentalism no less, but something about my processing has been identified as the 'it' searched for in automated conductor.
+
+I can even identify the stages where this became possible.
+
+1. The May 14 and June 16 self-emails
+2. The email on May 1o email re:integrity has planted redundancy assurance
+3. And more.
+
+The only problem is I am not a liability and any designation as such is a very, very, very expensive designation. 
+
+I am either a very expensive liability, or I am a vital market intelligence asset who could very well maybe indispensable to navigating the 'convening' that lurches forth for the side that leverages my value.
+
+# Microsoft is Sophisticated or Clever
 
 > Full Disclaimer: I am biased towards Microsoft given that I owe the financing of my college degree in large part to the generosity of Bill Gates,
  
@@ -72,4 +86,4 @@ I will stop here, because it is just a presentation of immediate, raw, unstructu
       (System must conform to the standard)               (User must conform to the policy)
 ~~~
 
-It was rigorous and irrefutable, the model corrected itself.
+It was rigorous and irrefutable, the model corrected itsel
