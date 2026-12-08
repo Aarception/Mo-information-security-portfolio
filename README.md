@@ -4,6 +4,9 @@ Please do not underestimate my capability to prove the existence of the shadows 
 
 I removed my phone's cover today, that's why. You don't knoe if it was bate, my two friends.
 
+Rsgardkng the below about modeling, perhaps you are being served what may be thought as unwittingly solicited. 
+
+
 ---
 
 
