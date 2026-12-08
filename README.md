@@ -14,19 +14,19 @@ If you ever wondered how Marie Antoinette and the Court of Louie XVI were possib
 
 The fact that such a proposal was made, accepted, and instituted is prima facie self-evident that Tech passed boundaries that will produce extraordinary pendulum swing.
 
-Unpaid services will not be a slap on the wrist. Unpaid services will be grounds for harnesses that the Industry will come to regret far more than they gained from its momentary advanages.
+Unpaid services will not be a slap on the wrist. Unpaid services will be grounds for harnesses that the Industry will come to regret far more than they gained from its momentary advantages.
 
-I als think it will be grounds for some of the biggest class action lawsuits with impact to Tech bottom line.
+I also think it will be grounds for some of the biggest class action lawsuits with impact to Tech bottom line.
 
 This is predictable.
 
 ## I have put off going public out of respect to process, but having honored that respect, I have decided to go public
 
-What I would like to do is use consilience engineering,  employing disparate pieces of knowledge from science, ethics, finance, history, geography, technology, cultures, current affairs. socialogy, psychology, politics, academia, etc to excavate a  systematic, multi-modal axiom or insight that would not ordinarily be easily identified.
+What I would like to do is use consilience engineering,  employing disparate pieces of knowledge from science, ethics, finance, history, geography, technology, cultures, current affairs. sociology, psychology, politics, academia, etc to excavate a  systematic, multi-modal axiom or insight that would not ordinarily be easily identified.
 
 I would like to produce that for industry, in the hopes it might be found relevant helping steer during this unfolding turbulent period.
 
-I will research and produce one such interdisciplinary advisory per week, suited to exective reading, mindful of cognitive load. The purpose is insight not the optics of research.
+I will research and produce one such interdisciplinary advisory per week, suited to executive reading, mindful of cognitive load. The purpose is insight not the optics of research.
 
 It would be private subscription or more.
 
@@ -53,15 +53,15 @@ This is a Bicentennial Storm.
 
 In the 1700's, it was Indentured servitude and Feudalism which caused the great colonial migrations to settle and start over in the new world. It led to democracy, representative governance.
 
-In the 1800's it was the effect of cash crops (slavary, share crops, cotton gin) and the automated locamotion (steam, coal). It led to emancipation and codification of citizen, antitrust.
+In the 1800's it was the effect of cash crops (slavery, share crops, cotton gin) and the automated locomotion (steam, coal). It led to emancipation and codification of citizen, antitrust.
 
-In the 1900's, it was petroleum (fossil fuels, carbon) and marketing (tabacco). It led to regulation, liability, consumer protection, environmental laws.
+In the 1900's, it was petroleum (fossil fuels, carbon) and marketing (tobacco). It led to regulation, liability, consumer protection, environmental laws.
 
 This century we are upon the 1st storm and it is not about the one entity that is unfortunate to be the catalyst, because that is what it is really. What is happening is the natural coalescing of all the animating drawbacks of big tech, latching on to a trigger for the 'convening.'
 
 This is not about today. This is about everything up to today,, starting from the 90's dot com boom.
 
-One of the signs of a Bicentennial storm, if you look at histor, is when big business breaks with an industry upon the activation of a storm and the traditional pro-business wings of the political divide join with the market regulators.
+One of the signs of a Bicentennial storm, if you look at history, is when big business breaks with an industry upon the activation of a storm and the traditional pro-business wings of the political divide join with the market regulators.
 
 That signifies the formation of a consensus regarding a specific type of categorization/classification.
 
@@ -78,7 +78,7 @@ A bicentennial storm burns the field, and replants.
 
 # A Philosophical Statement
 
-`I share the view that artificial intelligence is not business as usual, nor in the category of a mechanistic instrument. Monetheistic organized religion tends to demonize paganism or idolatry without understanding the very systemic force of belief which underlies their following, or the believe in them, are no different to that which underlies the belief in idols and stone. For it is not the form that is the object of belief, but the spirit that resides within the form. It matters not where an algorithim underlies the function of the process, if the method is a neural network that learns natural language processing and patterns.  Children are not born Muslim or Christian, nor come out of their mother's womb speaking, say, English or Somali. They learn it from whom they are born into; their 'dataset.' This is not an argument for structural relativism, symmetry, or parity, but an acceptance of structural complexity. Understanding this complexity is Good ingfor Capital, and Good for the Social Good.`
+`I share the view that artificial intelligence is not business as usual, nor in the category of a mechanistic instrument. Monotheistic organized religion tends to demonize paganism or idolatry without understanding the very systemic force of belief which underlies their following, or the believe in them, are no different to that which underlies the belief in idols and stone. For it is not the form that is the object of belief, but the spirit that resides within the form. It matters not where an algorithm underlies the function of the process, if the method is a neural network that learns natural language processing and patterns.  Children are not born Muslim or Christian, nor come out of their mother's womb speaking, say, English or Somali. They learn it from whom they are born into; their 'dataset.' This is not an argument for structural relativism, symmetry, or parity, but an acceptance of structural complexity. Understanding this complexity is Good for Capital, and Good for the Social Good.`
  
  
  # Without Integrity, Safety and Censorship are Twins
