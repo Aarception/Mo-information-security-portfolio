@@ -1,3 +1,34 @@
+ # Microsoft is Sophisticated or Clever
+
+> Full Disclaimer: I am biased towards Microsoft given that I owe the financing of my college degree in large part due to the generosity of Bill Gates,
+ 
+  Having recently seen the Great Bill Gates call for AI regulation, I have now just finished read Chief Nadella's note essentially announcing Microsoft's legislative priorities for AI Regulation.
+
+ Two things have immediately stood out to me:
+
+ 1. Place legal limits on the development and use of the most dangerous AI capabilities.
+ 2. ***Adopt safety regulation, including government evaluations, for advanced frontier models.***
+ 3. Mobilize the broader tech ecosystem to prevent AI misuse, ***including by requiring that cloud service providers know the customers who are accessing AI models.***
+ 4. Build societal resilience and effective response capabilities for AI incidents.
+ 5. Strengthen international collaboration
+
+Very obviously I have commented at length regarding #2 which establishes that I have a very complex position on 2 which would be a challenge to that position as is, however number 3 is interesting because, without stepping on Microsoft's toes, it seems clever to me and here is why Microsoft could become annoyed by such a position.
+
+Number 3 is interesting for being either a curveball or a layup. It seems unusual position to take given that it immediately calls into question unnecessary and complicating intersection of privacy laws and even with the more foundational antagonist that is surveillance.
+
+And so typically, that would then lead to a very divisive and possibly counter=productive distraction about surveillance and foundational principles of privacy...which then activates the negative space for me, i.e. what purpose does that fill?
+
+Perhaps to draw the focus of contention away from the actual target...which is number 2?
+
+The Ethiopian courtly culture has a concept called Sem ena Werk, Wax and Gold. The practice is to speak very indirectly, which requires elaborate rhetorical tools for stating the intent without saying it. Wax is yellow and golden, often the wrapping of the small, golden, nugget. 
+
+I will stop here, because it is just a presentation of immediate, raw, unstructured thoughts which brings up my questions than anything.
+
+---
+
+---
+
+
 # A Philosophical Statement
 
 `I share the view that artificial intelligence is not business as usual, nor in the category of a mechanistic instrument. Monotheistic organized religion tends to demonize paganism or idolatry without understanding the very systemic force of belief which underlies their following, or the believe in them, are no different to that which underlies the belief in idols and stone. For it is not the form that is the object of belief, but the spirit that resides within the form. It matters not where an algorithm underlies the function of the process, if the method is a neural network that learns natural language processing and patterns.  Children are not born Muslim or Christian, nor come out of their mother's womb speaking, say, English or Somali. They learn it from whom they are born into; their 'dataset.' This is not an argument for structural relativism, symmetry, or parity, but an acceptance of structural complexity. Understanding this complexity is Good for Capital, and Good for the Social Good.`
