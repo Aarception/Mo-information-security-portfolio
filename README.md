@@ -10,7 +10,9 @@ I can even identify the stages where this became possible.
 
 The only problem is I am not a liability and any designation as such is a very, very, very expensive designation. 
 
-I am either a very expensive liability, or I am a vital market intelligence asset who could very well maybe indispensable to navigating the 'convening' that lurches forth for the side that leverages my value.
+I am either a very expensive liability, or I am a vital market intelligence asset who could very well may even be indispensable to navigating the 'convening' that lurches forth for the side that leverages my value.
+
+
 
 # Microsoft is Sophisticated or Clever
 
