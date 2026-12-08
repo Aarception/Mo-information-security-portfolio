@@ -1,3 +1,12 @@
+YYou know I am a very unusual guy with this negative space thing. If there is still confusion about that. the salience to the negative space superpower is not necessarily the ability to see things missed by others, but rather to produce it, to make it visible, to make it existing.
+
+Please do not underestimate my capability to prove the existence of the shadows precisely relied upon for plausible deniability. 
+
+I removed my phone's cover today, that's why. You don't knoe if it was bate, my two friends.
+
+---
+
+
 # I think the Industry has identified me as the model 'it' for that unicorn HITL which has been quite elusive
 
 They are not trying to hire me, because, rather ironically, I have been designated a liability by liability-consequentalism no less, but something about my processing has been identified as the 'it' searched for in automated conductor.
@@ -24,7 +33,7 @@ I am either a very expensive liability, or I am a vital market intelligence asse
 
  1. Place legal limits on the development and use of the most dangerous AI capabilities.
  2. ***Adopt safety regulation, including government evaluations, for advanced frontier models.***
- 3. Mobilize the broader tech ecosystem to prevent AI misuse, ***including by requiring that cloud service providers know the customers who are accessing AI models.***
+ 3. Mobilize the broader tech e6tcosystem to prevent AI misuse, ***including by requiring that cloud service providers know the customers who are accessing AI models.***
  4. Build societal resilience and effective response capabilities for AI incidents.
  5. Strengthen international collaboration
 
