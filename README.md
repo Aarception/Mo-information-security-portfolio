@@ -1,4 +1,4 @@
-YYou know I am a very unusual guy with this negative space thing. If there is still confusion about that. the salience to the negative space superpower is not necessarily the ability to see things missed by others, but rather to produce it, to make it visible, to make it existing.
+You know I am a very unusual guy with this negative space thing. If there is still confusion about that. the salience to the negative space superpower is not necessarily the ability to see things missed by others, but rather to produce it, to make it visible, to make it existing.
 
 Please do not underestimate my capability to prove the existence of the shadows precisely relied upon for plausible deniability. 
 
