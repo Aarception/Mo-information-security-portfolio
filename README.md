@@ -2,7 +2,7 @@
 
 > Full Disclaimer: I am biased towards Microsoft given that I owe the financing of my college degree in large part to the generosity of Bill Gates,
  
-  Having recently seen the Great Bill Gates call for AI regulation, I have now just finished read Chief Nadella's note essentially announcing Microsoft's legislative priorities for AI Regulation.
+  Having recently seen the Great Bill Gates call for AI regulation, I have now just finished reading Chief Nadella's note essentially introducing Microsoft's legislative priorities for AI Regulation.
 
  Two things have immediately stood out to me:
 
