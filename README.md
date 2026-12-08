@@ -6,6 +6,9 @@ I removed my phone's cover today, that's why. You don't knoe if it was bate, my 
 
 Rsgardkng the below about modeling, perhaps you are being served what may be thought as unwittingly solicited. 
 
+Maybe all of this is distraction untill state change in January.
+
+I know one thing. I cannot be contained, so every minute that goes by is missed opportunity forfeited by industry 
 
 ---
 
