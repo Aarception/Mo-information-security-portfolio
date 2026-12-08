@@ -20,9 +20,9 @@ And so typically, that would then lead to a very divisive and possibly counter=p
 
 Perhaps to draw the focus of contention away from the actual target...which is number 2?
 
-The Ethiopian courtly culture has a concept called Sem ena Werk, Wax and Gold. The practice is to speak very indirectly, which requires elaborate rhetorical tools for stating the intent without saying it. Wax is yellow and golden, often the wrapping of the small, golden, nugget. 
+The Ethiopian courtly culture has a concept called Sem ena Werk, Wax and Gold. The practice is to speak very indirectly, which requires elaborate rhetorical tools for stating the intent without saying it. The wax shines and is the cover, often the wrapping of the small, golden, nugget. 
 
-I will stop here, because it is just a presentation of immediate, raw, unstructured thoughts which brings up my questions than anything.
+I will stop here, because it is just a presentation of immediate, raw, unstructured thoughts which brings up more questions than anything.
 
 ---
 
