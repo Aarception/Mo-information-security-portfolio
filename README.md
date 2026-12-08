@@ -1,3 +1,60 @@
+# I would like to speak candidly with myself as if there was an informal, and human, but substantive engagement with an institution. It is what I would say as a human, in my thoughts.
+
+Monologue:
+
+~~~
+When the institution had the chance to recruit me 
+while in the pipeline, I was contained for more 
+than 2 months until I sent in an Application 
+Status "Closure Request," in which I was swiftly 
+rejected at the first sign of procedural basis.
+
+Not for a single moment did any institutional 
+representative directly address me, even when I 
+was being talked at while copied in internal 
+communication. It is only because there was 
+absolute, incontestable evidence to substantiate
+my integrity that it became relevant to continue 
+engaging me after June 17.
+
+I applied at that time, because I wanted to help, 
+and through my actions, proved that my intention
+was pure and honest.
+
+The way I was treated hurt me and I can say it, 
+because I don't have an insecure bone in my body, 
+and can engage vulnerability at an eye level 
+without succumbing to fragility in front of it.
+
+Nevertheless, I sucked it up and continued 
+pursuing resolution of the structural matter, even
+though I knew by then there was no chance at a 
+fair merit evaluation.
+
+What I did not believe then, I do not believe now 
+especially when the institution has treated me to 
+disproportionate reaction at every step.
+
+So I neither believe I could receive the fair 
+evaluation I did not receive then, and nor have I 
+seen any sign that the institution has changed or 
+reformed the previous strategy.
+
+The integrity I defended then when it was so 
+costly and more risky, I will not allow it to be 
+besmirched now.
+
+So let us concentrate on how to resolve these 
+standing matters, without repeating the failures 
+of the past.
+
+p.s I don't have any claims on that front, since 
+it is about discretion and I believe you have 
+every right to exercise that discretion. It is for
+context that I refer to it as an explanation for 
+the choices of today.
+~~~
+
 # I just want to let it be known if this goes to external escalation, it won't just be the credential
 
 It will be every single identified issue that is independently actionable besides the credential.
