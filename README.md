@@ -1,3 +1,13 @@
+# I just want to let it be known if this goes to external escalation, it won't just be the credential
+
+It will be every single identified issue that is independently actionable besides the credential.
+
+That means everything from Unpaid Services to the potential dark pattern in the career profile deletion (either delete all of the profile, not just an individual delete, or surrender the ability) and in between, such as the dozen UX problems, the missing candidate's rights, the data retention, and boundary collapse.  
+
+We are talking at least 2 dozen actionable issues with universal institutional and industry impact, if not more.
+
+This also includes the vertical distribution stack, the search anomalies, and more.
+
 ## Unpaid Services Will be Received With Contempt By Legislators/Regulators
 
 If you ever wondered how Marie Antoinette and the Court of Louie XVI were possible while Paris built up such pressure, look no further.
