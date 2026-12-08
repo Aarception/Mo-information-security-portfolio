@@ -46,7 +46,7 @@ besmirched now.
 
 So let us concentrate on how to resolve these 
 standing matters, without repeating the failures 
-of the past.
+or strategies of the past.
 
 p.s I don't have any claims on that front, since 
 it is about discretion and I believe you have 
