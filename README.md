@@ -6,7 +6,7 @@ Rule #1: Politics is Partisan, Business is Not.
 
 This could be any administration in office of any party.
 
-Nothing meaningful or worthwhile or expects basic level of longevity should ever be tagged with one side of the political aisle. 
+Nothing meaningful or worthwhile or expects basic level of longevity should ever be tagged with only one side of the political aisle. 
 
 # When Did Opportunity Prospecting Become So Adversarial?
 
