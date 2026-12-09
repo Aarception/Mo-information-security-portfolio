@@ -19,7 +19,7 @@ The observations previously made concerned the inability to have an opportunity 
 
 Now I understand what is going on and it seems to be a fractal representation of the original inquiry that brought the institution and I together; namely diffusing liability, but why is this the chosen golden mechanism when it is literally a liability-trigger?
 
-There seems to be a cut your nose to spite your face in the current chosen understanding of liability-mitigation across the industry when I would not be surprised to find it was incubated in a very different period than we are heading in to, so perhaps Big Tech should have a larger conversation about the inefficiency in liability-mitigation.
+There seems to be a cut your nose to spite your face in the current chosen understanding of liability-mitigation across the industry, which would not be surprising to find it was incubated in a very different period than we are heading in to, so perhaps Big Tech should have a larger conversation about the inefficiency in liability-mitigation.
 
 This is a natural process as industries transition from new to becoming...stress tested.
 
