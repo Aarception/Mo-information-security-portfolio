@@ -4,14 +4,18 @@ Honestly, as a person with integrity, and who believes "even a smile is charity,
 
 I have noticed the universal nature of this phenomenon's manifestation.
 
-The observations previously made concerned the inability to have an opportunity to withdraw, but recently you cannot even find your application, because the institution one applies to is not even hosting the application.
+The observations previously made concerned the inability to have an opportunity to withdraw, but recently you cannot even find your application, because"
 
-So there is no email with a link to your application.
-You cannot locate it with the entity you applied to, because you were referred to a third party.
-You cannot locate it with the third party, even when one follows the process as directed at the time of the application submission.
-Namely, by making an account with the same email, all the submitted applications will be reflected in your account.
-However, there are no applications reflected.
-So you cannot find your application. 
+1. The institution one applies to and the host of the application are disparate.
+2. So there is no email containing link to your application.
+3. You cannot locate it with the entity you applied to
+   1. because you were referred to a third party.
+5. You cannot locate it with the third party
+   1. Even when one follows the process as directed at the time of the application submission.
+      1. Namely, by making an account thereafter with the same email
+         1. Then all the submitted applications will be reflected in your account.
+7. However, there are no reflected applications
+   1. So there is no visible possibility to find your application. 
 
 Now I understand what is going on and it seems to be a fractal representation of the original inquiry that brought the institution and I together; namely diffusing liability, but why is this the chosen golden mechanism when it is literally a liability-trigger?
 
