@@ -1,3 +1,13 @@
+# https://uk.finance.yahoo.com/news/trump-ai-task-force-sets-023139828.html
+
+Tech is the youngest industry and the only industry that does stuff like this, do you know that?
+
+Rule #1: Politics is Partisan, Business is Not.
+
+This could be any administration in office of any party.
+
+Nothing meaningful or worthwhile or expects basic level of longevity should ever be tagged with one side of the political aisle. 
+
 # When Did Opportunity Prospecting Become So Adversarial?
 
 Honestly, as a person with integrity, and who believes "even a smile is charity," I am concerned by what I have seen recently regarding the complex utility served by the opportunity prospecting portal. When did it become so strategic and possibly even an important, offensive, liability-mitigating asset? 
