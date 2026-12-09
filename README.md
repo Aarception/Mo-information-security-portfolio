@@ -15,7 +15,10 @@ The observations previously made concerned the inability to have an opportunity 
       1. Namely, by making an account thereafter with the same email
          1. Then all the submitted applications will be reflected in your account.
 7. However, there are no reflected applications
-   1. So there is no visible possibility to find your application. 
+   1. So there is no visible possibility to find your application.
+8. In some other cases, there are no disparate hosts
+   1. You just cannot find any visible sign that you ever applied
+      1. Let alone can even ascertain where to look as directionality is nonexistent.
 
 Now I understand what is going on and it seems to be a fractal representation of the original inquiry that brought the institution and I together; namely diffusing liability, but why is this the chosen golden mechanism when it is literally a liability-trigger?
 
@@ -25,7 +28,7 @@ This is a natural process as industries transition from new to becoming...stress
 
 You only need to look at the early and latter day advertisement of a number of industries to realize, there is quite a bit of pruning from a novel new popular industry to...societally credentialed.
 
-In some other cases, there are no 3rd parties, you just cannot find, let lone can even ascertain where to look.
+
 
 This is a serious institutional risk and I do not understand why risk departments exist if they are not producing or being allowed to produce.
 
