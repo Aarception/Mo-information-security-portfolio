@@ -1,6 +1,6 @@
 # When Did Opportunity Prospecting Become So Adversarial?
 
-Honestly, as a person with integrity, and who believes "even a smile is charity," I am concerned by what I have seen recently regarding the complex utility served by the opportunity prospecting portal. When did it become so strategic and possibly even an important. offensive liability-mitigating asset? 
+Honestly, as a person with integrity, and who believes "even a smile is charity," I am concerned by what I have seen recently regarding the complex utility served by the opportunity prospecting portal. When did it become so strategic and possibly even an important, offensive, liability-mitigating asset? 
 
 I have noticed the universal nature of this phenomenon's manifestation.
 
