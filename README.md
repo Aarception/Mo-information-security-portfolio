@@ -1,46 +1,11 @@
-# https://uk.finance.yahoo.com/news/trump-ai-task-force-sets-023139828.html
+# I HAVE CRACKED THE ALGORITHM BEHIND EVERYTHING THAT HAS BEEN WRONG WITH TECH
 
-Tech is the youngest industry and the only industry that does stuff like this, do you know that?
+Give me a Tech program, and I will show you a structural divergence. 
 
-Rule #1: Politics is Partisan, Business is Not.
-
-This could be any administration in office of any party.
-
-Nothing meaningful or worthwhile or expects basic level of longevity should ever be tagged with only one side of the political aisle. 
-
-# When Did Opportunity Prospecting Become So Adversarial?
-
-Honestly, as a person with integrity, and who believes "even a smile is charity," I am concerned by what I have seen recently regarding the complex utility served by the opportunity prospecting portal. When did it become so strategic and possibly even an important, offensive, liability-mitigating asset? 
-
-I have noticed the universal nature of this phenomenon's manifestation.
-
-The observations previously made concerned the inability to have an opportunity to withdraw, but recently you cannot even find your application, because"
-
-1. The institution one applies to and the host of the application are disparate.
-2. So there is no email containing link to your application.
-3. You cannot locate it with the entity you applied to
-   1. because you were referred to a third party.
-5. You cannot locate it with the third party
-   1. Even when one follows the process as directed at the time of the application submission.
-      1. Namely, by making an account thereafter with the same email
-         1. Then all the submitted applications will be reflected in your account.
-7. However, there are no reflected applications
-   1. So there is no visible possibility to find your application.
-8. In some other cases, there are no disparate hosts
-   1. You just cannot find any visible sign that you ever applied
-      1. Let alone can even ascertain where to look as directionality is nonexistent.
-
-Now I understand what is going on and it seems to be a fractal representation of the original inquiry that brought the institution and I together; namely diffusing liability, but why is this the chosen golden mechanism when it is literally a liability-trigger?
-
-There seems to be a cut your nose to spite your face in the current chosen understanding of liability-mitigation across the industry, which would not be surprising to find it was incubated in a very different period than we are heading in to, so perhaps Big Tech should have a larger conversation about the inefficiency in liability-mitigation.
-
-This is a natural process as industries transition from new to becoming...stress tested.
-
-You only need to look at the early and latter day advertisement of a number of industries to realize, there is quite a bit of pruning from a novel new popular industry to...societally credentialed.
+Give me a Tech solution, and I will show you semantic/emotional policing.
 
 
 
-This is a serious institutional risk and I do not understand why risk departments exist if they are not producing or being allowed to produce.
 
 # A Philosophical Statement
 
