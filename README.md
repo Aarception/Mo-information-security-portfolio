@@ -1,3 +1,5 @@
+> The following is explicitly anti-implicatory: With the greatest level of respect, an extraordinarily capable model can never be unaligned if it is programmed to the CIA triad, so that could never be the basis of an insider risk classification.
+
 # If a submission of mine lands on a regulator's desk
 
 I swear – on the sun and the moon – that regulatory officer and office whose desk is met by a submission of mine will, as internet slang goes, become "red pilled."
