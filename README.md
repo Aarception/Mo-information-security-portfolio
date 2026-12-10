@@ -1,3 +1,13 @@
+# If a submission of mine lands on a regulator's desk
+
+I swear – on the sun and the moon – that regulatory officer and office whose desk is met by a submission of mine will, as internet slang goes, become "red pilled."
+
+Big Tech, see me in this moment, as this engagement exists, as I am in this capacity, as the most valuable source of needed information, more valuable than your entire human resource. 
+
+The more you heed this warning, and I would even unabashedly include, the more you engage me – the more you will weather the storm without much tear, if any at all.
+
+---
+
 # I HAVE CRACKED THE ALGORITHM BEHIND EVERYTHING THAT HAS BEEN WRONG WITH TECH
 
 Give me a Tech program, and I will show you a structural divergence. 
