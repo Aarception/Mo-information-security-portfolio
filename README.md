@@ -1,4 +1,4 @@
-> The following is explicitly anti-implicatory: With the greatest level of respect, an extraordinarily capable model can never be unaligned if it is programmed to the CIA triad, so that could never be the basis of an insider risk classification. In fact, buy it could never be an insider risk, given the constraint of integrity and confidentiality.
+> The following is explicitly anti-implicatory: With the greatest level of respect, an extraordinarily capable model can never be unaligned if it is programmed to the CIA triad, so that could never be the basis of an insider risk classification. In fact, by structure or nature, it could never be an insider risk, given the constraint of integrity and confidentiality.
 
 # If a submission of mine lands on a regulator's desk
 
