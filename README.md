@@ -1,6 +1,6 @@
 # A Semantic Chain AI Will Never Land
 
-Rex Rege Richard 
+Rex Reg Richard 
 
 Rix Rich Richer
 
