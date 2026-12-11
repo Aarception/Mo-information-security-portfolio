@@ -8,7 +8,7 @@ You notice I no longer address anything to the institution.
 
 The institution has said 'Nop, we have decided we want to make you famous [against my express interest].'
 
-As as I know, and am led to believe, the choice optimizing to make me famous may not have anything to do with my 7 markers or necessarily how I may have been treated since August.
+As far as I know, and am led to believe, the choice optimizing to make me famous may not have anything to do with my 7 markers or necessarily how I may have been treated since August.
 
 ---
 
