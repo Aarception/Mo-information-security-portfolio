@@ -2,7 +2,7 @@
 
 I have had hundreds of pieces of my timestamped, pre-AI writing anlyzed and I can tell you that I am....well I will not say given the aforementioned utility designation —
 
-HOWEVER, even as it is, when I have used AI to engage in writing, almost always it was to make my writing less complex or, for that matter, less complicated.
+HOWEVER, even as it is, when I have used AI to engage in writing, almost always it was to make my writing less complex or, for that matter, less complicated. This is not about quality, is about signature.
 
 My writing is my actual fingerprint. It will always point back.
 
