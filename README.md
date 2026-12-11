@@ -1,4 +1,4 @@
-# A Serious Thought: Maybe Tech's Structural Divergence Probable Has To Do With The Rate of Gray Haired vs Non-Gray Haired Executive Leadership?
+# A Serious Thought: Maybe Tech's  Potential Structural Divergence Problem May Possibly Have Something To Do With The Rate of Gray Haired vs Non-Gray Haired Executive Leadership?
 
 Alexander The Great was quite young at the command of his armies, but very clearly he was an extreme historical exception.
 
