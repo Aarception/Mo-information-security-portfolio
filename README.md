@@ -22,7 +22,7 @@ I have been to lawless Somalia and there in the center of 'statelessness,' where
 
 This is not about the capability of correct or effective leadership, this is about the capacity for correct, accurate, effective, and right leadership.
 
-It is actually a very interesting research exploring a company's governance, compliance, regulatory history, etc controlled for this constraint about executive leadership.
+It is actually a very interesting research question to explore a company's governance, compliance, regulatory history, etc controlled for this constraint about executive leadership.
 
 ---
 
