@@ -8,19 +8,19 @@ One of them was Ptolemy of Egypt, whose line descended Cleopatra.
 
 Today, Alexanderia, Egypt is the largest city on the Mediterranean coast.
 
-Although, declared by Alexander, Ptolemy built it and invested in it as the learning emporioum of the world at the time.
+Although declared by Alexander, Ptolemy built and invested in it as the learning emporioum of the world.
 
 The Library of Alexandria and the Lighthouse are two (2) of the seven (7) wonders of the world.
 
 Imagine that.
 
-That is truly legacy.
+That is truly a legacy.
 
-Also imagine, if he had not been as mature or wiser and engaged in the countless irrelevant border skirmishes upon Alexander's death, valuing the seizure of one pocket of vanity possession, unremarkable, irrelevant, and inconsequential.
+Also imagine if he had not been as mature or wiser and engaged in the countless irrelevant border skirmishes upon Alexander's death, valuing the seizure of one pocket of vanity possession, unremarkable, irrelevant, and inconsequential, what would have become of the fascinating effect he has had on history.
 
 I have been to lawless Somalia and there in the center of 'statelessness,' where nature reverts to nature, all the order was enforced by the Gray-Haired and all the threats they were working tirelessly to protect from impacting that order were the Non-Gray-Haired.
 
-This is not about the capability of correct or effective leadership, this is about the capacity of correct, accurate, effective, and right leadership.
+This is not about the capability of correct or effective leadership, this is about the capacity for correct, accurate, effective, and right leadership.
 
 It is actually a very interesting research exploring a company's governance, compliance, regulatory history, etc controlled for this constraint about executive leadership.
 
