@@ -16,7 +16,7 @@ Imagine that.
 
 That is truly a legacy.
 
-Also imagine if he had not been as mature or wiser and engaged in the countless irrelevant border skirmishes upon Alexander's death, valuing the seizure of one pocket of vanity possession, unremarkable, irrelevant, and inconsequential, what would have become of the fascinating effect he has had on history.
+Also imagine if he had not been as mature or wiser and engaged in the countless irrelevant border skirmishes upon Alexander's death, valuing the seizure of one more pocket of vanity possession, unremarkable, irrelevant, and inconsequential, what would have become of the fascinating effect he has had on history.
 
 I have been to lawless Somalia and there in the center of 'statelessness,' where nature reverts to nature, all the order was enforced by the Gray-Haired and all the threats they were working tirelessly to protect from impacting that order were the Non-Gray-Haired.
 
