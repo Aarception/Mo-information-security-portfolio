@@ -1,3 +1,31 @@
+A Serious Thought: Maybe Tech's Structural Divergence Probable Has To Do With The Rate of Gray Haired vs Non-Gray Haired Executive Leadership?
+
+Alexander The Great was quite young at the command of his armies, but very clearly he was an extreme historical exception.
+
+Upon capturing the known regions of the world then, what he did is just as telling. He picked his elders as the heads of the provinces incorporated by his onslaught.
+
+One of them was Ptolemy of Egypt, whose line descended Cleopatra.
+
+Today, Alexanderia, Egypt is the largest city on the Mediterranean coast.
+
+Although, declared by Alexander, Ptolemy built it and invested in it as the learning emporioum of the world at the time.
+
+The Library of Alexandria and the Lighthouse are two (2) of the seven (7) wonders of the world.
+
+Imagine that.
+
+That is truly legacy.
+
+Also imagine, if he had not been as mature or wiser and engaged in the countless irrelevant border skirmishes upon Alexander's death, valuing the seizure of one pocket of vanity possession, unremarkable, irrelevant, and inconsequential.
+
+I have been to lawless Somalia and there in the center of 'statelessness,' where nature reverts to nature, all the order was enforced by the Gray-Haired and all the threats they were working tirelessly to protect from impacting that order were the Non-Gray-Haired.
+
+This is not about the capability of correct or effective leadership, this is about the capacity of correct, accurate, effective, and right leadership.
+
+It is actually a very interesting research exploring a company's governance, compliance, regulatory history, etc controlled for this constraint about executive leadership.
+
+---
+
 # It is surreal to realistically think I am going to become famous in '27
 
 I do not want to.
