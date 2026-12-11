@@ -12,9 +12,11 @@ JuRoR Ad-juror Assurer
 
 Insure Usury Surety
 
-JeWeLry LeCHeRy LuXuRy
+JeWeLry RiCHeRy LeCHeRy LuXuRy
 
-Lustrously Lusciously Lasciviously Luxuriously
+LeiSuRe LuStRe LuSteR LuXoR
+
+Lusciously Lasciviously Luxuriously Lustrously
 
 Lust Lush Luxe Leech Leash 
 
