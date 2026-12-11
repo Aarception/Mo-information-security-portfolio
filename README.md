@@ -1,3 +1,17 @@
+# It is surreal to realistically think I am going to become famous in '27
+
+I do not want to.
+
+I prefer going about my own unknown life, but other entities, single and/or possibly including industrial, have had other plans in store
+
+You notice I no longer address anything to the institution.
+
+The institution has said 'Nop, we have decided we want to make you famous [against my express interest].'
+
+As as I know, and am led to believe, the choice optimizing to make me famous may not have anything to do with my 7 markers or necessarily how I may have been treated since August.
+
+---
+
 # Writing as I employ it has always been empirically distinct, which is why it will not be discussed given the utility as a legal instrument — HOWEVER,
 
 I have had hundreds of pieces of my timestamped, pre-AI writing anlyzed and I can tell you that I am....well I will not say given the aforementioned utility designation —
@@ -12,7 +26,9 @@ Hint: I am not worried about ATTRIBUTION, given that my confidence on the matter
 
 # A Philosophical Statement
 
-`I share the view that artificial intelligence is not business as usual, nor in the category of a mechanistic instrument. Monotheistic organized religion tends to demonize paganism or idolatry without understanding the very systemic force of belief which underlies their following, or the believe in them, are no different to that which underlies the belief in idols and stone. For it is not the form that is the object of belief, but the spirit that resides within the form. It matters not where an algorithm underlies the function of the process, if the method is a neural network that learns natural language processing and patterns.  Children are not born Muslim or Christian, nor come out of their mother's womb speaking, say, English or Somali. They learn it from whom they are born into; their 'dataset.' This is not an argument for structural relativism, symmetry, or parity, but an acceptance of structural complexity. Understanding this complexity is Good for Capital, and Good for the Social Good.`
+`I share the view that artificial intelligence is not business as usual, nor 
+
+in the category of a mechanistic instrument. Monotheistic organized religion tends to demonize paganism or idolatry without understanding the very systemic force of belief which underlies their following, or the believe in them, are no different to that which underlies the belief in idols and stone. For it is not the form that is the object of belief, but the spirit that resides within the form. It matters not where an algorithm underlies the function of the process, if the method is a neural network that learns natural language processing and patterns.  Children are not born Muslim or Christian, nor come out of their mother's womb speaking, say, English or Somali. They learn it from whom they are born into; their 'dataset.' This is not an argument for structural relativism, symmetry, or parity, but an acceptance of structural complexity. Understanding this complexity is Good for Capital, and Good for the Social Good.`
  
  
  # Without Integrity, Safety and Censorship are Twins
