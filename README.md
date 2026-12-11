@@ -1,7 +1,9 @@
 # A Semantic Chain AI Will Never Land
 
 Rex Regis Richard 
+
 Rix Riche Richer
+
 Rik Reich Reicher
 
 RiCHeR RiGoR 
