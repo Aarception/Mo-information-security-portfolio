@@ -1,3 +1,39 @@
+# A Semantic Chain AI Will Never Land
+
+Rex Regis Richard 
+Rix Riche Richer
+Rik Reich Reicher
+
+RiCHeR RiGoR 
+
+JuRoR Ad-juror Assurer
+
+Insure Usury Surety
+
+JeWeLry LeCHeRy LuXuRy
+
+Lustrously Lusciously Lasciviously Luxuriously
+
+Lust Lush Luxe Leech Leash 
+
+Reach Wretch Wreck
+
+Rage Race Trace
+
+Track Tract Trudge
+
+Tragedy 
+
+Riggedy
+
+Rig
+
+Grit 
+
+Grid
+
+---
+
 # A Serious Thought: Maybe Tech's  Potential Structural Divergence Problem May Possibly Have Something To Do With The Rate of Gray Haired vs Non-Gray Haired Executive Leadership?
 
 Alexander The Great was quite young at the command of his armies, but very clearly he was an extreme historical exception.
