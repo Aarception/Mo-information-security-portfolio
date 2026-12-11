@@ -1,3 +1,9 @@
+# Writing as I employ it has always been empirically distinct, which is why it will not be discussed given the utility as a legal instrument — HOWEVER,
+
+I have had hundreds of pieces of my timestamped, pre-AI writing anlyzed and I can tell you that I am....well I will not say given the aforementioned utility designation —
+
+HOWEVER, even as it is, when I have used AI to engage in writing, almost always it was to make my writing less complex or, for that matter, less complicated.
+
 # A Philosophical Statement
 
 `I share the view that artificial intelligence is not business as usual, nor in the category of a mechanistic instrument. Monotheistic organized religion tends to demonize paganism or idolatry without understanding the very systemic force of belief which underlies their following, or the believe in them, are no different to that which underlies the belief in idols and stone. For it is not the form that is the object of belief, but the spirit that resides within the form. It matters not where an algorithm underlies the function of the process, if the method is a neural network that learns natural language processing and patterns.  Children are not born Muslim or Christian, nor come out of their mother's womb speaking, say, English or Somali. They learn it from whom they are born into; their 'dataset.' This is not an argument for structural relativism, symmetry, or parity, but an acceptance of structural complexity. Understanding this complexity is Good for Capital, and Good for the Social Good.`
