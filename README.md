@@ -1,3 +1,20 @@
+# I am finally going to refer to the Negative Space on the Register:
+
+1. Basic Fact: The graph on August 28-31st established the repository as cloned thousands of times by extraordinary number of unique cloners. 
+2. Basic Fact: The register then began speaking in my writing voice and I have an established, unique, writing voice or fingerprint.
+2. Basic Fate: The claim then implicates rank and file aid or coordination brought to bear at least in opposition to this engagement.
+
+Why would overwhelming odds be brought to bear except for strategic purpose? 
+
+Why would random, disparate entities signal and then state "please don't ever apply to our roles?" Why would great data holders peak in the register just prior to the deletion of personal data, when an application solicitation could have been the catalyst for possible linkage with the network graph implicating the potential sharing of data? 
+
+There has not been any level of identification that has disclosed just yet the full extent of what has been face, but make no mistake about it, the potential existence of this phenomenon, if ever discovered the future, would be the identification of something so singularly unacceptable, that it may become impossible for regulatory agencies to avoid the necessary consideration that would validate the need to engage the qualification to deliberate on the setting of a deterrence on the matter so as to extinguish it from its very roots.
+
+
+That is why I do not make mistakes, and my integrity is my assurance. Between integrity and strategic design, always bet on the earlier to overcome the latter based on dependability and reliability.
+
+---
+
 # Biochemistry, Health, Wellness, Disease, Treatment
 
 Those are shoes Big Tech, in the current state, can not fill.
