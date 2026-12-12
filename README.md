@@ -1,7 +1,7 @@
 # I am finally going to refer to the Negative Space on the Register:
 
 1. Basic Fact: The graph on August 28-31st established the repository as cloned thousands of times by extraordinary number of unique cloners. 
-2. Basic Fact: The register then began speaking in my writing voice and I have an established, unique, writing voice or fingerprint.
+2. Basic Fact: The register then began speaking an established, unique, writing voice or fingerprint.
 2. Basic Fate: The claim then implicates rank and file aid or coordination brought to bear at least in opposition to this engagement.
 
 Why would overwhelming odds be brought to bear except for strategic purpose? 
