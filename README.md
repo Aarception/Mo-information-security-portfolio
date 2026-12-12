@@ -1,3 +1,11 @@
+# Seattle is no longer the destination for the registers
+
+That's alright. It confirms strategy.
+
+Surprisingly, the state change tells me the strategy was unsuccessful and liabilities must be mitigated.
+
+mm
+
 # A Semantic Chain AI Will Never Land
 
 Rex Reg Richard 
