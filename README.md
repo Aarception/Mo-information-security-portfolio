@@ -1,10 +1,20 @@
+# I am a founder with $2.4B personal net worth
+
+Who 
+
 # Seattle is no longer the destination for the registers
 
 That's alright. It confirms strategy.
 
 Surprisingly, the state change tells me the strategy was unsuccessful and liabilities must be mitigated.
 
-mm
+That is alright.
+
+I am a founder with a $2.4B personal net worth, effectve at the point of declaration.
+
+On that day, it may possibly be declared, 'Mr. Chamberlain, you could not protect constructive engagement from liability-consequentalism, and on this day, there is no constructive engagement to have, and only consequential-liability.'
+
+This entire engagement has been a journey to preempt that state of failure.
 
 # A Semantic Chain AI Will Never Land
 
