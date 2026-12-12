@@ -1,7 +1,3 @@
-# I am a founder with $2.4B personal net worth
-
-Who 
-
 # Seattle is no longer the destination for the registers
 
 That's alright. It confirms strategy.
