@@ -1,4 +1,29 @@
-# Seattle is no longer the destination for the registers
+# Biochemistry, Health, Wellness, Disease, Treatment
+
+Those are shoes Big Tech, in the current state, can not fill.
+
+Beware of tempatation.
+
+Medicine is the earliest and longest "regulated" practice in human history for a reason. 
+
+It is the same reason that produced the Hippocratic 
+Humans do not play 'containment' with Health.
+
+I have engaged on a credential, in which the institution has refused to engage even after establishing beyond a reasonable doubt that there is an interest of responsibility implicated which necessitates the institution's accountability.
+
+How can an optimization for responsibility-avoidance even wade into such existential matters.
+
+Can a restaurant disclaim food handling responsibiliies? 
+
+Can Health Tech disclaim health integrity responsibilitiea?
+
+To join the health service industry, institute, prioritize, and incentivize the required integrity standards.
+
+
+---
+
+
+#Seattle is no longer the destination for the registers
 
 That's alright. It confirms strategy.
 
