@@ -8,7 +8,7 @@ That is alright.
 
 I am a founder with a $2.4B personal net worth, effectve at the point of declaration.
 
-On that day, it may possibly be declared, 'Mr. Chamberlain, you could not protect constructive engagement from liability-consequentalism, and on this day, there is no constructive engagement to have, and only consequential-liability.'
+On that day, it may possibly be declared, 'Mr. Chamberlain, you could not protect constructive engagement from liability-consequentalism when there was a choice, and on this day, there is no constructive engagement to have, and only consequential-liability.'
 
 This entire engagement has been a journey to preempt that state of failure.
 
