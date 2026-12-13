@@ -1,3 +1,18 @@
+# The Dataset's Greatest Contribution Will Be The Institutionalization of A Bifurcated Promotion and Protection of AI and Data Security
+
+
+
+AI and Data Security need new federal agencies devoted to their affairs, empowered with:
+
+  1. Independence, like the FTC
+  2. Technical Authority, like the FDA.
+
+I will stop here.
+
+The Parley Is Between Promotion and Protection.
+
+---
+
 # Almost 200 Years Ago, Sir. Richard Burton discovered that Mosquitoes Caused Malaria From Somali Nomads, And Called It 'Superstition,' Published By The Royal Geographical Society
 
 Richare Burton is one of the most famous men in Geography and certainly the most famous geographer of his time. He was the first non-Muslim to enter Mecca and write about it. He was also, among other accolades, the first European to travel through the East African peninsula and document it.
