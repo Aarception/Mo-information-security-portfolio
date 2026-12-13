@@ -1,6 +1,6 @@
-# So the register keyword is 'Identity' and 'Influencer' is it...
+# So the register keyword is 'Identity' and 'Influencer'...
 
-...for saying Big Tech can do hetter by society is it? Tech is interesting.
+...or 'People' related for saying Big Tech can do better by society is it? Tech is interesting.
 
 
 # I would like to give a small piece of advice to — from the bottom of my heart.
