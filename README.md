@@ -24,6 +24,8 @@ The other excerpt concerns his profound surprise, review, and revelation of lite
 
 I will reserve further comment.
 
+Negative Space: The Dataset: Precision, regardless of Platform.
+
 ---
 
 # I am finally going to refer to the Negative Space on the Register:
