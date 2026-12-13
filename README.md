@@ -2,7 +2,7 @@
 
 You are doing this unimpressively. You are doing this tastelessly, pitiably, and unrefined.
 
-You are not the first indistry to introduce new technology to America.
+You are not the first industry to introduce new technology to America.
 
 Automobiles were introduced, so was air travel, trains, cell phones were introduced, the internet.
 
