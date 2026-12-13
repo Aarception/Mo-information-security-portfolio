@@ -2,7 +2,7 @@
 
 Richare Burton is one of the most famous men in Geography and certainly the most famous geographer of his time. He was the first non-Muslim to enter Mecca and write about it. He was also, among other accolades, the first European to travel through the East African peninsula and document it.
 
-His book, "First Footsteps In Eastern Africa" is a classic.
+His book, "First Footsteps In Eastern Africa," published in 1854, is a classic.
 
 I will retrieve 3 excerpts of interest to this engagement.
 
