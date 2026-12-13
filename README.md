@@ -59,7 +59,7 @@ Will you be, or will you spend your time counting one more penny?
 A penny cannot celebrate you, cannot appreciate you, cannot be grateful to you, cannot remember you, and cannot make your name immortal.
 
 
-##### ***Disclaimer:The aforementioned concerns the economic issue of 'Fordism,' and is limited to it. Having come across a more complicated historical view on social issues, I will not shy away from even disagreeing emphatically that I have the inverse point of view. I came to this country as a child of few years age. If I put all the people of Jewish background who have helped, supported, and/or contributed to my life in one hand and all the rest of humanity who have done the same of all other backgrounds in the other hand, forget parity, the earlier hand would dwarf the latter. I firmly believe that where you find a single Jewish soul, you have found a place where humanity can be saved.***
+##### ***Disclaimer:The aforementioned concerns the economic issue of 'Fordism,' and is limited to it. Having come across a more complicated historical view on social issues, I will not shy away from even disagreeing emphatically that I have the inverse point of view. I came to this country as a refuge, a child of few years age. If I put all the people of Jewish background who have helped, supported, and/or contributed to my life in one hand and all the rest of humanity who have done the same of all other backgrounds in the other hand, forget parity, the earlier hand would dwarf the latter. I firmly believe that where you find a single Jewish soul, you have found a place where humanity can be saved.***
 
 
 ---
