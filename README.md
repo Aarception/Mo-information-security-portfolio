@@ -1,3 +1,8 @@
+# So the register keyword is 'Identity' and 'Influencer' is it...
+
+...for saying Big Tech can do hetter by society is it? Tech is interesting.
+
+
 # I would like to give a small piece of advice to — from the bottom of my heart.
 
 You are doing this unimpressively. You are doing this tastelessly, pitiably, and unrefined.
