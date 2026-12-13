@@ -15,7 +15,7 @@ I wonder what effect there would be on the institution's decision-making if it h
 
 It is not the first time. I have imagined that scenerio at least three times before, which stand as the columns in any external escalation.
 
-I am no greenhorn, I have no provincialism, and I am even, by nature, experience, and nurturez highly specialized for signal intelligence and processing.
+I am no greenhorn, I am under no provincialism, and I am even, by nature, experience, and nurturez highly specialized for signal intelligence and processing.
 
 I have built something singularly capable, not just of impacting, but triggering the greatest American regulatory movement in recent memory.
 
