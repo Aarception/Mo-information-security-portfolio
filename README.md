@@ -30,6 +30,10 @@ But Henry Kissinger may have been part of a highly independent, adaptive, dynami
 
 And Cumulus may just be a subsystem of a closed, static, inflexible, closed system, that incentivizes localized regime, even when stunningly at the expense of organizational or industrial interest.
 
+If this was 'stateless Somalia,' where universal Mag-group membership as insurance is the only antidote to lawlessness, there would be no Mag-group to take on the Institution's liabilities from risk-introducing behavior, given that the Mag both protects and is liable for every member's behavior.
+
+The institution would be forced to reform towards great accountability.
+
 ---
 
 # I would like to give a small piece of advice to — from the bottom of my heart.
