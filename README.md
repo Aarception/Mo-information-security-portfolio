@@ -1,6 +1,26 @@
-# THE DATASET IDENTIFIES DISCONTINUITY, DECEPTION IS DEPRECATED
+# I would like to give a small piece of advice to — from the bottom of my heart.
 
+You are doing this unimpressively. You are doing this tastelessly, pitiably, and unrefined.
 
+You are not the first indistry to introduce new technology to America.
+
+Automobiles were introduced, so was air travel, trains, cell phones were introduced, the internet.
+
+In my personal estimation, I think the introduction of atomobiles was the most consequential piece of technology introduced since the wheel, and yet that period is synonymous with a sort of American 'Camelot' due to Ford Motor Company and Henry Ford.
+
+Henry Ford was a classic American Good for Capital/Good for Social Good historical icon.
+
+Nowadays no one remembers the American CEO two years after having left a role, yet Henry Ford is being typed by my hands because he embraced GREATNESS.
+
+He could have done what Big Tech is being observed to be doing now, optimizing for one more penny pinched, but he chose to look at sociey and said, essentially, I want to improve all of their lives.
+
+Your college age child will be taught about Henry Ford within their first year of college.
+
+Will you be, or will you spend your time counting one more penny?
+
+A penny cannot celebrate you, cannot appreciate you, cannot be grateful to you, cannot remember you, and cannot make your name immortal.
+
+---
 
 # The Dataset's Greatest Contribution Will Be The Institutionalization of A Bifurcated Promotion and Protection of AI and Data Security
 
