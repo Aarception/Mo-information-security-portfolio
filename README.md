@@ -10,7 +10,9 @@ I will retrieve 3 excerpts of interest to this engagement.
 
 In his Royal Geographical Society-published account, he writes that the Somali belief that mosquito bites are the source of a deadly fever is 'superstition', and explains it away: "the superstition probably arises from the fact that mosquitoes and fevers become formidable about the same time."
 
-They were correct. We now know that Mosquito is the source of Malaria, and their bite is the source of transmission.
+They were correct. He was wrong.
+
+We now know that the Mosquito is the source of Malaria, and that their bite is the method of transmission.
 
 Sir Richard Burton had institutional backing, and royal credentialing, he dismissed that knowledge, albeit not intentionally, saying they mistook correlation for causation and that their 'superstitution' could be explained by temporal 'coincidence' (seasonal). 
 
