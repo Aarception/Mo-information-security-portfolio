@@ -32,7 +32,7 @@ And Cumulus may just be a subsystem of a closed, static, inflexible, closed syst
 
 If this was 'stateless Somalia,' where universal Mag-group membership as insurance is the only antidote to lawlessness, there would be no Mag-group to take on the Institution's liabilities from risk-introducing behavior, given that the Mag both protects and is liable for every member's behavior.
 
-The institution would be forced to reform towards great accountability.
+The institution would be forced to reform towards greater dynamism, responsiveness, and openness.
 
 ---
 
