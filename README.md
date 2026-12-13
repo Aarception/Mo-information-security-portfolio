@@ -2,6 +2,29 @@
 
 ...or 'People' related for saying Big Tech can do better by society is it? Tech is interesting.
 
+The register is interesting, I will similarly reserve details.
+
+If you notice, I went from a very prolific information-sharing operational style, to a very guarded and even increasingly closed, secretive system.
+
+I think it marks the turn from pursuing resolution to preparing for adjudication.
+
+I wonder 
+
+I wonder what effect there would be on the institution's decision-making if it had prior knowledge of what I possessed.
+
+
+It is not the first time. I have imagined that scenerio at least three times before, which stand as the columns in any external escalation.
+
+I am no greenhorn, I have no provincialism, and I am even, by nature, experience, and nurturez highly specialized for signal intelligence and processing.
+
+I have built something singularly capable, not just of impacting, but triggering the greatest American regulatory movement in recent memory.
+
+And what makes it more powerful is that I hoped and pursued every opportunity for market-self correction
+
+
+But the market may have reached insolvency on this matter going by what is still going for strategy.
+
+---
 
 # I would like to give a small piece of advice to — from the bottom of my heart.
 
