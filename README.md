@@ -28,7 +28,7 @@ You know I do not want to refer to her, because that would be intolerably unfair
 
 But Henry Kissinger may have been part of a highly independent, adaptive, dynamic, open and self-correcting system that incentivizes outcome — the United States government.
 
-And Cumulus may just be a subsystem of a closed, static, inflexible, closed system, that incentivizes localized regime, even when stunningly organizational or industrial interest.
+And Cumulus may just be a subsystem of a closed, static, inflexible, closed system, that incentivizes localized regime, even when stunningly at the expense of organizational or industrial interest.
 
 ---
 
