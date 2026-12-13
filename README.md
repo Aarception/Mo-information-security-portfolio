@@ -24,7 +24,7 @@ The other excerpt concerns his profound surprise, review, and revelation of lite
 
 I will reserve further comment.
 
-Negative Space: The Dataset: Precision, regardless of Platform.
+Negative Space: The Dataset is Precision, regardless of Platform.
 
 ---
 
