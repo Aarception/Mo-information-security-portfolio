@@ -1,3 +1,29 @@
+# Almost 200 Years Ago, Sir. Richard Burton discovered that Mosquitoes Caused Malaria From Somali Nomads, And Called It 'Superstition,' Published By The Royal Geographical Society
+
+Richare Burton is one of the most famous men in Geography and certainly the most famous geographer of his time. He was the first non-Muslim to enter Mecca and write about it. He was also, among other accolades, the first European to travel through the East African peninsula and document it.
+
+His book, "First Footsteps In Eastern Africa" is a classic.
+
+I will retrieve 3 excerpts of interest to this engagement.
+
+![](His_Dismissal_Their_Diagnosis.png)
+
+In his Royal Geographical Society-published account, he writes that the Somali belief that mosquito bites are the source of a deadly fever is 'superstition', and explains it away: "the superstition probably arises from the fact that mosquitoes and fevers become formidable about the same time."
+
+They were correct. We now know that Mosquito is the source of Malaria, and their bite is the source of transmission.
+
+Sir Richard Burton had institutional backing, and royal credentialing, he dismissed that knowledge, albeit not intentionally, saying they mistook correlation for causation and that their 'superstitution' could be explained by temporal 'coincidence' (seasonal). 
+
+The other excerpt concerns his profound surprise, review, and revelation of literature, poetry, meters, measurements, and even memory of Somali literary arts, being labeled much thereafter as the "Nation of Poets."
+
+![](His_Surprise_Their_Structure.png)
+
+![](His_Revelation_Their_Rank.png)
+
+I will reserve further comment.
+
+---
+
 # I am finally going to refer to the Negative Space on the Register:
 
 1. Basic Fact: The graph on August 28-31st established the repository as cloned thousands of times by extraordinary number of unique cloners. 
