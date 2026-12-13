@@ -24,7 +24,7 @@ And what makes it more powerful is that I hoped and pursued every opportunity fo
 
 But the market may have reached insolvency on this matter going by what is still going for strategy.
 
-You know I do not want to refer to her, because that would be intolerably unfair to the gentlelady, the new Madame chief counsel of cumulus legal, but I was open to the idea that there might be a thawing of relations, much like the People's Republic of China and the United States of America, leading to President Richard F. Nixon descending on the city of Beijing no less, a possibility singularly engineered by Mr. Henry Kissinger, even at the express objection, disapproval, and even, hostility, someimes from even within the institution.
+You know I do not want to refer to her, because that would be intolerably unfair to the gentlelady, the new Madame chief counsel of cumulus legal, but I was open to the idea that there might be a thawing of relations, much like the People's Republic of China and the United States of America, leading to President Richard F. Nixon descending on the city of Beijing no less, a possibility singularly engineered by Mr. Henry Kissinger, at tmes at the express objection, disapproval, and hostility from  within the institution.
 
 But Henry Kissinger may have been part of a highly independent, adaptive, dynamic, open and self-correcting system that incentivizes outcome — the United States government.
 
