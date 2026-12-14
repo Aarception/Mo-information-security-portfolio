@@ -1,4 +1,4 @@
-# Bicentennial Storm Is Coming, Institutional-Level Government Reform compared to post-Watergate Prepared Behind Closed Bipartisan Doors
+# Institutional-Level Government Reform compared to post-Watergate Prepared Behind Closed Bipartisan Doors
 
 
 > # Disclaimer: No Comment.
