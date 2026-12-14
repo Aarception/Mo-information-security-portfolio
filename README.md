@@ -1,3 +1,236 @@
+# Bicentennial Storm Is Coming, Institutional-Level Government Reform compared to post-Watergate Prepared Behind Closed Bipartisan Doors
+
+
+> # Disclaimer: No Comment.
+
+~~~
+A Bipartisan Team of Senators Has Been Privately 
+Plotting a Government Overhaul 
+
+Months before Sens. Maggie Hassan and James 
+Lankford knew who would be leading the Senate’s 
+government affairs committee, they were holding 
+private meetings about how to overhaul Congress 
+and the executive branch.
+
+The previously unreported meetings, attended by 
+technocrats and think tankers, are part of the 
+senators’ preparations to introduce a sweeping 
+government reform agenda in the new Congress — a 
+once-sleepy policy area that was thrust into the 
+national spotlight with President Donald Trump’s 
+DOGE push.
+
+When Democrats take the Senate majority next year,
+Hassan is in line to chair the Homeland Security 
+and Governmental Affairs Committee, and Lankford 
+is expected to serve as the committee’s 
+highest-ranking Republican.
+~~~
+***Together, they have been assembling policies to
+reshape the government’s civil service, establish 
+a government-wide anti-fraud system and reorganize
+parts of Congress and the executive branch, 
+according to a copy of a draft executive summary 
+of their agenda obtained by The Washington Sun.***
+~~~
+“When you think about the way the average American
+experiences the federal government, there’s just a
+ton of frustration,” Hassan told The Sun of why 
+the pair is pursuing this effort. “When we 
+authorize new programs in Congress, it often takes
+a really long time before our constituents can see
+the results.”
+
+When Trump took office, some members of Congress 
+established a DOGE Caucus, which Lankford was a 
+part of, in an effort to support the purported 
+government-efficiency aims of the Elon Musk-led 
+White House team. But that caucus, which included 
+one Democrat, fizzled out quickly.
+
+DOGE and the administration largely left Congress 
+out of their efforts. And Musk’s slash-and-burn 
+approach left lawmakers in the dark about funding 
+changes in their own districts, frustrating many 
+in the process.
+~~~
+
+## Hassan and Lankford’s efforts are the first attempt at a wide-ranging government reform effort from Congress in decades; Hassan said the last  real attempt was in the late 1970s after the Watergate scandal.
+
+~~~
+“There was a reason that some Americans liked the 
+idea of DOGE,” she said.
+
+“The execution in my view was expensive, wasteful 
+and terrible, but that doesn’t mean the 
+frustration Americans have with the way the 
+government works isn’t real, and that we shouldn’t
+come together in a nonpartisan, bipartisan way to 
+change it,” she said, emphasizing the partisan 
+nature of DOGE as opposed to her and Lankford’s 
+project.
+~~~
+
+## “That’s a really good way to put that,” Lankford said in a joint interview with Hassan, noting that their goal is to “increase efficiency,” not reduce the size of the government workforce.
+
+~~~
+
+“We do believe legislation matters, not just 
+executive action,” he noted.
+
+
+The senators’ efforts are still in early stages, 
+but the breadth of potential reforms the duo is 
+considering is vast.
+~~~
+
+***The meetings to source ideas, which were not open 
+to the public, focused on government operations, 
+government technology and data, the federal 
+workforce, and the relationship between Congress 
+and the executive branch, according to 
+conversations with those who attended and a copy 
+of a 40-page October staff synthesis of the 
+roundtables that’s been circulated for feedback 
+and was also obtained by The Sun. (The document 
+includes a disclaimer that it doesn’t represent 
+the recommendations of any senator or committee 
+and doesn’t include an author other than “staff.”)***
+
+
+## Those who attended the meetings said they proposed institutional-level changes. 
+
+~~~
+Hassan and Lankford’s draft agenda includes a
+point on strengthening and modernizing the
+government’s career civil service, and another
+on giving Congress’ real-time insight into
+executive branch spending.
+~~~
+
+## The lawmakers are also interested in “realigning” institutions like the Government Accountability Office 
+
+~~~
+and Congressional Research Service to 
+bolster Congress’ ability to write laws and 
+oversee their implementation, according to the 
+summary of the draft agenda.
+~~~
+***The idea, per the synthesis of the roundtable 
+discussions, is to beef up nonpartisan staff with 
+expertise in policy, legal issues and oversight by
+establishing a staffing model with similar 
+compensation and capability as that of the 
+executive branch, which has a cadre of nonpartisan
+staff who work alongside political appointees.***
+
+## The executive summary also says that lawmakers should strengthen the independence of agency watchdogs, 
+
+~~~
+many of which have been transformed by 
+the Trump administration, and affirm the role of 
+GAO “as a legislative branch institution.” The GAO
+has repeatedly found the Trump administration in 
+violation of congressional statutes, but has yet 
+to exercise its legal powers to sue the executive 
+branch.
+
+The Trump administration has nominated a top White
+House aide, Eric Ueland, to head the watchdog 
+agency — a pick that has faced pushback from 
+Democrats and some Republicans. Democrats have 
+questioned Ueland’s impartiality and said that 
+Senate Republicans bypassed what’s meant to be a 
+bipartisan process to allow the White House to 
+move its preferred candidate. Lankford, who raised
+concerns about that process, has said he would 
+vote for Ueland.
+
+Some of the other efforts are aimed at cutting 
+through red tape and bureaucracy
+~~~
+
+## ***“There are rules upon rules that result in too many people empowered to say no and no one incentivized to say yes when working to solve a problem,” the executive summary says.***
+~~~
+Congress recently succeeded in making changes to 
+long-standing laws in its historic permitting 
+reform package — an effort also aimed at cutting 
+red tape — and the fallout around DOGE has 
+increased the salience of addressing government 
+functions. Lankford and Hassan also have a history
+of legislating together, and both have fashioned 
+themselves as willing to work across the aisle. 
+Lankford negotiated the 2024 immigration 
+compromise that Republicans ultimately turned on.
+
+But the Trump administration’s changes to the 
+federal bureaucracy have raised the political 
+stakes of such policy. Many in government, 
+including the powerful federal workers unions, may
+be uneasy with sweeping bureaucratic changes after
+DOGE. Such wide-reaching policy proposals also run
+the risk of igniting turf wars in Congress and the
+executive branch as Hassan and Lankford float 
+substantial shifts in power.
+
+“It’s not a matter of [the issues] being partisan,
+it’s a matter of them changing status quo,” 
+Lankford told The Sun. “The only thing harder than
+a partisan vote is changing status quo.”
+
+It’s also unclear whether the White House would 
+back any of the senators’ potential reforms.
+
+“They’re going to have ideas,” Lankford said of 
+the Office of Management and Budget, which is 
+currently headed by Russ Vought, one of the 
+masterminds behind the Trump administration’s 
+sweeping budget cuts and workforce changes.
+
+He and Hassan haven’t looped OMB into the process 
+at this point, Lankford said, because they’re 
+still “getting our ducks in a row.”
+~~~
+
+***But they are considering a push to “refocus OMB” 
+and “integrate” government-wide management 
+functions that are currently spread among the 
+Office of Personnel Management, General Services 
+Administration and elsewhere into a “central 
+management office,” according to the executive 
+summary. Such a move would fundamentally reshape 
+OMB itself.***
+~~~
+Hassan said there’s been “a real interest” among 
+Democrats to enact government reform.
+
+“I think there is a realization within my caucus, 
+in what was just a change election, that people 
+want a government that can respond to them and 
+deliver in real time,” she said, though it’s an 
+open question whether Democrats will prioritize 
+government reform under a Trump presidency.
+
+Distrust of the current White House will likely be
+on full display in oversight hearings next 
+Congress. Such a reform effort will be competing 
+for limited resources and airtime with Democrats’ 
+oversight agenda.
+~~~
+
+***For now, the senators’ staff seem to be starting 
+by building out the vision of what an effective 
+government would look like, as opposed to what 
+would be most politically practical, two people 
+familiar with the effort told The Sun. They were 
+granted anonymity to speak candidly.***
+
+
+> # NO COMMENT.
+
+---
+
 # So the register keyword is 'Identity' and 'Influencer'...
 
 ...or 'People' related for saying Big Tech can do better by society is it? Tech is interesting.
