@@ -3,7 +3,7 @@
 
 > ### “There are rules upon rules that result in too many people empowered to say no and no one incentivized to say yes when working to solve a problem,” the executive summary says.
 
-The above, but the Institution, for EdTech, for Digital Commerce, for all of consumer-facing business in America.
+The above, but for the Institution, for EdTech, for Digital Commerce, for all of consumer-facing business in America.
 
 I don't know why it has never been done before nor even if something about the nature of my inquiry caused it specfically to emerge, but that is what I plan to resolve.
 
