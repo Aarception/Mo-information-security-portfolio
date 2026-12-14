@@ -1,3 +1,7 @@
+> I have just realized I graduated from this entire operation: the registers, potential industry machinations, whether the institution ever talks to me or not, all the strategic design over ambition...all of it is now noise. Last month, I broke containment, today I became a Peer.
+
+---
+
 # This Is The Subject of My Regulatory Submission & Compliance Mandate
 
 
