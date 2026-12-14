@@ -28,6 +28,8 @@ It was restricting constructive engagement to plausibly-deny having knowledge.
 
 If that is the impediment. then the real resolution is incentivizing  constructive engagement by mandating what establishes 'knowledge' and when the that 'knowledge' is established.
 
+And this applies to everyone, every industry, even individual consumer.
+
 
 The Romans called it 'ORDO!'
 
