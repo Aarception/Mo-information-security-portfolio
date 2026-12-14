@@ -2,6 +2,14 @@
 
 ---
 
+# The Zeitgeist Stand-off of This Era
+
+![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/The_3Ps_Paradox.png)
+
+No Comment.
+
+---
+
 # This Is The Subject of My Regulatory Submission & Compliance Mandate
 
 
