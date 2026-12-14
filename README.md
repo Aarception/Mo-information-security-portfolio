@@ -7,9 +7,9 @@ The above, but for the Institution, for EdTech, for Digital Commerce, for all of
 
 I don't know why it has never been done before nor even if something about the nature of my inquiry caused it specfically to emerge, but that is what I plan to resolve.
 
-So the institution has optimized correctly, which is how the problem of that optimization was able to emerge.
+The institution has optimized correctly, which is how the problem of that optimization was able to emerge.
 
-So the Institution in denying resolution to an individual, inadvertently both provided universal resolution to everyone.
+So in denying resolution to an individual, the Institution inadvertently provided universal resolution to everyone else.
 
 
 The Romans called it 'ORDO!'
