@@ -1,4 +1,4 @@
-> I have just realized I graduated from this entire operation: the registers, potential industry machinations, whether the institution ever talks to me or not, all the strategic design over ambition...all of it is now noise. Last month, I broke containment, today I became a Peer.
+> I have just realized I graduated from this entire operation: the registers, potential industry machinations, whether the institution ever talks to me or not (although you are always welcome, no hard feelings my friends, I know I have given some of you grief), all the strategic design over ambition...all of it is now noise. Last month, I broke containment, today I became a Peer.
 
 ---
 
