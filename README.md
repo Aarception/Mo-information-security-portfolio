@@ -12,13 +12,13 @@ The institution has optimized correctly, which is how the problem of that optimi
 So in denying resolution to an individual, the Institution inadvertently provided universal resolution to everyone else.
 
 
-For quite sometime, I have felt that it may be considered preferable if I lodged legal escalation, which made me then consider the relationship between optimization and that preference.
+For quite sometime, I have felt that it may be considered preferable if I lodged legal escalation, which made me then consider the relationship between institutional optimization and that potential preference.
 
-I have thought small provocative outcomes like the search anomaly, the deindexing, the restrictions on my account regarding access of public facing material were all strategies in support of that optimization.
+I began to think the small provocative outcomes like the search anomaly, the de-indexing, the restrictions on my account regarding access of public facing material were all strategies in support of that optimization.
 
-I have had a structural disagreement with the Institution, the Institution is not a nefarious or unprofessional entity that would validate such conduct as is, so then something else implicated those happenstances.
+There is a structural disagreement with the Institution; the Institution is not a nefarious or unprofessional entity that would validate such conduct as is, which meant something else implicated the happenstances.
 
-What it implicated was the optimization, while correct internally and even successful in, for example, preventing the Institution from directly speaking since the Addendum Findings, as the emergent problem.
+What it implicated was the optimization, while correct internally and even successful for preventing the Institution from directly speaking since the Addendum Findings, was the emergent problem.
 
 What it implicated was internal procedure and what it requires is verifiable structure.
 
