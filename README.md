@@ -153,7 +153,7 @@ Some of the other efforts are aimed at cutting
 through red tape and bureaucracy
 ~~~
 
-## ***“There are rules upon rules that result in too many people empowered to say no and no one incentivized to say yes when working to solve a problem,” the executive summary says.***
+# ***“There are rules upon rules that result in too many people empowered to say no and no one incentivized to say yes when working to solve a problem,” the executive summary says.***
 ~~~
 Congress recently succeeded in making changes to 
 long-standing laws in its historic permitting 
