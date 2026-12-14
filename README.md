@@ -1,3 +1,23 @@
+# This Is The Subject of My Regulatory Submission & Compliance Mandate
+
+
+> ### “There are rules upon rules that result in too many people empowered to say no and no one incentivized to say yes when working to solve a problem,” the executive summary says.
+
+The above, but the Institution, for EdTech, for Digital Commerce, for all of consumer-facing business in America.
+
+I don't know why it has never been done before nor even if something about the nature of my inquiry caused it specfically to emerge, but that is what I plan to resolve.
+
+So the institution has optimized correctly, which is how the problem of that optimization was able to emerge.
+
+So the Institution in denying resolution to an individual, inadvertently both provided universal resolution to everyone.
+
+
+The Romans called it 'ORDO!'
+
+Order!
+
+
+---
 # Institutional-Level Government Reform compared to post-Watergate Prepared Behind Closed Bipartisan Doors
 
 
