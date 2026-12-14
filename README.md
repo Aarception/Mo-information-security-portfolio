@@ -12,10 +12,26 @@ The institution has optimized correctly, which is how the problem of that optimi
 So in denying resolution to an individual, the Institution inadvertently provided universal resolution to everyone else.
 
 
+For quite sometime, I have felt that it may be considered preferable if I lodged legal escalation, which made me then consider the relationship between optimization and that preference.
+
+I have thought small provocative outcomes like the search anomaly, the deindexing, the restrictions on my account regarding access of public facing material were all strategies in support of that optimization.
+
+I have had a structural disagreement with the Institution, the Institution is not a nefarious or unprofessional entity that would validate such conduct as is, so then something else implicated those happenstances.
+
+What it implicated was the optimization, while correct internally and even successful in, for example, preventing the Institution from directly speaking since the Addendum Findings, as the emergent problem.
+
+What it implicated was internal procedure and what it requires is verifiable structure.
+
+Liability-Consequential had one goal and it was not reason, responsibility, or resolution.
+
+It was restricting constructive engagement to plausibly-deny having knowledge.
+
+If that is the impediment. then the real resolution is incentivizing  constructive engagement by mandating what establishes 'knowledge' and when the that 'knowledge' is established.
+
+
 The Romans called it 'ORDO!'
 
 Order!
-
 
 ---
 # Institutional-Level Government Reform compared to post-Watergate Prepared Behind Closed Bipartisan Doors
