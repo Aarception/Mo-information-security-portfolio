@@ -3,6 +3,8 @@
 
 > # Disclaimer: No Comment.
 
+![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/The_First_Institutional_Level_Government_Reform_Since_Watergate.jpg)
+
 ~~~
 A Bipartisan Team of Senators Has Been Privately 
 Plotting a Government Overhaul 
