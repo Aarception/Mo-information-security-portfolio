@@ -22,7 +22,7 @@ What it implicated was the optimization, while correct internally and even succe
 
 What it implicated was internal procedure and what it requires is verifiable structure.
 
-Liability-Consequential had one goal and it was not reason, responsibility, or resolution.
+Liability-Consequentialism had one goal and it was not reason, responsibility, or resolution.
 
 It was restricting constructive engagement to plausibly-deny having knowledge.
 
