@@ -4,21 +4,17 @@
 
 # Control of AI policy will be seized by governments across the West in a Coordinated Maneuver
 
-AI Labs and issues regarding ai developments will come under the managememt of new Departments/Ministries of Technology.
+AI Labs and issues regarding ai developments will come under the management of new Departments/Ministries of Technology.
 
 Congress is keeping mum at @ 1946, but really the outcome will be 1974 and the Reorganization Act.
 
 There will be independent,  separate ai regulatory commissions where Western governments will become the 'HITL' to ai development.
 
-AI will also be the trgger for the next most meaningful anti-trust and delinking perverse incentivization will be the rubric.
+The United States Gvernment will be the dominant partner in a private-public partnership which makes AI related issues legally contentious.
 
-The United States Gvernment will be the dominant partner in a private-public partnership which makes AI related issues criminally liable.
+My prediction: there will be military-grade auditing of every AI development from inception to the moment of enactment, so AI labs should be guaranteeing the provenance of documentation at the military-grade level
 
-The Industry and Big Tech treated this too cavalierly.
-
-My prediction: there will be military-grade auditing of every concerning ai from inception effective that moment, so AI labs should be guaranteeing the provenance of documentation at the military-grade level, rather than civil claims liability-consequential-level.
-
-Also, AI will be declared by law to be adjacent to Nuclear threat so do not plan for an of the current possible arguments; they will be irrelevant in the face of national security designation.
+Also, AI will be declared by law to be Nuclear threat-adjacent and national security designation.
 
 ---
 
