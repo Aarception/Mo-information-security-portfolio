@@ -18,7 +18,7 @@ The Industry and Big Tech treated this too cavalierly.
 
 My prediction: there will be military-grade auditing of every concerning ai from inception effective that moment, so AI labs should be guaranteeing the provenance of documentation at the military-grade level, rather than civil claims liability-consequential-level.
 
-Also, AI will be declared by law to be adjacent to Nuclear threat so do not plan for an of the current possible arguments; they will be irrelevant in the face of national security threat.
+Also, AI will be declared by law to be adjacent to Nuclear threat so do not plan for an of the current possible arguments; they will be irrelevant in the face of national security designation.
 
 ---
 
