@@ -2,6 +2,22 @@
 
 ---
 
+# Control of AI policy will be seized by governments across the West in a Coordinated Maneuver
+
+AI Labs and issues regarding ai developments will come under the managememt of new Departments/Ministries of Technology.
+
+Congress is keeping mum at @ 1946, but really the outcome will be 1974 and the Reorganization Act.
+
+There will be independent,  separate ai regulatory commissions where Western governments will become the 'HITL' to ai development.
+
+AI will also be the trgger for the next most meaningful anti-trust and delinking perverse incentivization will be the rubric.
+
+The United States Gvernment will be the dominant partner in a private-public partnership which makes AI related issues criminally liable.
+
+The Industry and Bib Tech treated this too cavalierly.
+
+---
+
 # The Zeitgeist Stand-off of This Era
 
 ![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/The_3Ps_Paradox.png)
