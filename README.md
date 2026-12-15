@@ -16,6 +16,8 @@ The United States Gvernment will be the dominant partner in a private-public par
 
 The Industry and Big Tech treated this too cavalierly.
 
+My prediction: there will be military-grade auditing of every concerning ai from inception effective that moment, so AI labs should be guaranteeing the provenance of documentation at the military-grade level, rather than civil claims liability-consequential-level.
+
 ---
 
 # The Zeitgeist Stand-off of This Era
