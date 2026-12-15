@@ -14,7 +14,7 @@ AI will also be the trgger for the next most meaningful anti-trust and delinking
 
 The United States Gvernment will be the dominant partner in a private-public partnership which makes AI related issues criminally liable.
 
-The Industry and Bib Tech treated this too cavalierly.
+The Industry and Big Tech treated this too cavalierly.
 
 ---
 
