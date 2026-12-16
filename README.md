@@ -2,6 +2,10 @@
 
 ---
 
+# The Zeitgeist Stand-off Updated
+
+![](The_3Ps_Paradox_Updated.png)
+
 # Control of AI policy will be seized by governments across the West in a Coordinated Maneuver
 
 AI Labs and issues regarding ai developments will come under the management of new Departments/Ministries of Technology.
