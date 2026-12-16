@@ -1,12 +1,3 @@
-> I have just realized I graduated from this entire operation: the registers, potential industry machinations, whether the institution ever talks to me or not (although you are always welcome, no hard feelings my friends, I know I have given some of you grief), all the strategic design over ambition...all of it is now noise. Last month, I broke containment, today I became a Peer.
-
----
-# A Thought
-
-Maybe I should just codify my methodology and sell it to the industry, instead of looking for me everywhere while having structurally banished me. eh. It is quite interesting to observe how valuable the work is found, while having been ostracized. I do not say this facetiously, although certainly I say it self-consciously. eh.
-
----
-
 # The Zeitgeist Stand-off Updated
 
 ![](The_3Ps_Paradox_Updated.png)
