@@ -6,8 +6,9 @@ Ponder the following for a moment. I knew we would get here, which is why the "l
 
 ![](Loss_Bearing_As_Anti-Mag-Insurance-Capture.png)
 
+---
 
-# Design, Defection, and the Digital Commons: A Story About What Humans From Antiquity Understood About Incentivizing The Political Economy of Responsibility
+## Design, Defection, and the Digital Commons: A Story About What Humans From Antiquity Understood About Incentivizing The Political Economy of Responsibility
 
 In the recent past, while visiting Somalia, I noticed something very peculiar.
 
