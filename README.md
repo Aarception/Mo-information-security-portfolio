@@ -1,3 +1,9 @@
+## I would like to make a statement to Women
+
+Please do not be offended by the reference to Maiden. I have not taken a value position through the use of the reference. I have only restated the terms of features in a system found relevant as it is assigned as a comparative instrument for identifying something instructive about the world's foremost legally developed system, that of Uncle Sam.
+
+A noteworthy point: 1.) The concept of the Maiden is found so unpalatable that it was strategically identified as a pillar of stability, something which leaves more room for interpretation.
+
 # The Algorithmic Digital World Is The Somalia of Commerce, but Somalia Has Xeer As Constitutional Fail-Safe, What Does The Algorithmic World Have?
 
 ### Somalia is awash in camels; there are many camels, a lot of camels. Camels are so plentiful they can become the vehicle for  risk-optimization.
