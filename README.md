@@ -1,3 +1,11 @@
+# From Em-dashes to Colons...Next semi-Colon?
+
+I make note of the observation that LLMs have quietly replaced the widespread use of Em-Dashes with Colons. 
+
+
+
+---
+
 On second thought — the preceeding statememt is retroactively permanently deferred.
 
 ---
