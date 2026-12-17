@@ -3,11 +3,11 @@
 ### Somalia is awash in camels; there are many camels, a lot of camels. Camels are so plentiful they can become the vehicle for  risk-optimization.
 
 ### So along with the 100-camel Dia blood-price (market value: ±$100,000), Xeer produced the additional requirements:
-   1. Productive Capacity
+   1. Continuing Productive Capacity
       1. A Stud (Baarqab) or lactating She-camels (Hal or Hasha Irmaan)
    2. Non-fungible Commitment
       1. The Maiden, extended as obligation w/o dowry & future value
-   3. Structural Guarantee
+   3. Structural Social Guarantee
       1. Samafal, extenuating durable restoration
 
 And this brought the wanton, boundless proliferation of risk-optimization under control, and in some cases, to a standstill. 
