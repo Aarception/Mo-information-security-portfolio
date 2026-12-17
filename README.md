@@ -1,6 +1,17 @@
 # The Algorithmic Digital World Is The Somalia of Commerce, but Somalia Has Xeer As Constitutional Fail-Safe, What Does The Algorithmic World Have?
 
-I would like to say to the institution, let bygones be bygones. I have no grievance toward you at all nor even about the program. My apologies for involving Coursera and CareerCircle reflected that. There is no resolution to be sought, because I closed that chapter in relation to engagement. What exists is knowledge which is relevant to issues of public interest. I will not advice or suggest how the institution responds to or interacts with that knowledge, but only point out the context of the state change in which that knowledge is now sequestered.
+### Somalia is awash in camels; there are many camels, a lot of camels. Camels are so plentiful they can become the vehicle for  risk-optimization.
+
+### So Xeer produced:
+   1. Productive Capacity
+      1. A Stud (Baarqab) or She-camels (Hal or Hasha Irmaan)
+   2. Non-fungible Commitment
+      1. The Maiden, extended w/ dowry & value
+   3. Structural Guarantee
+      1. Samafal, extenuating durable restoration 
+
+
+---
 
 ---
 
