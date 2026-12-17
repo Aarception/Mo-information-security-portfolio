@@ -1,4 +1,5 @@
-> Reason & Dialogue
+> Reason & Dialogue: I erased the previous points because it could be perceived as institution-specific, when it is ensconced generally in the digital industry.
+> 
 ---
 
 
