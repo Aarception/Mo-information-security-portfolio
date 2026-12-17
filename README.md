@@ -15,9 +15,7 @@ And this brought the wanton, boundless proliferation of risk-optimization under 
 
 ---
 
----
 
-On second thought — the preceeding statememt is retroactively permanently deferred.
 
 ---
 
