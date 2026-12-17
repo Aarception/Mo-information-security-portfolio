@@ -1,4 +1,4 @@
-# DRAFT LEGISLATIVE FRAMEWORK
+# The Digital World Is The Somalia of Commerce, but Somalia Has Xeer As Constitutional Fail-Safe, What Does The Digital World Have?
 
 I would like to say to the institution, let bygones be bygones. I have no grievance toward you at all nor even about the program. My apologies for involving Coursera and CareerCircle reflected that. There is no resolution to be sought, because I closed that chapter in relation to engagement. What exists is knowledge which is relevant to issues of public interest. I will not advice or suggest how the institution responds to or interacts with that knowledge, but only point out the context of the state change in which that knowledge is now sequestered.
 
