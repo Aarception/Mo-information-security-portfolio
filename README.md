@@ -1,8 +1,4 @@
-# From Em-dashes to Colons...Next semi-Colon?
-
-I make note of the observation that LLMs have quietly replaced the widespread use of Em-Dashes with Colons. 
-
-
+# DRAFT LEGISLATIVE FRAMEWORK
 
 ---
 
@@ -10,7 +6,7 @@ On second thought — the preceeding statememt is retroactively permanently defe
 
 ---
 
-# Next: What Happens In The Mag-group Insurance if the Dia Blood-Price Becomes Subject To Optimization & Factored, i.e. targeted, political, Extenuating, and/or Disproportionately negligent loss Occurs?
+## Next: What Happens In The Mag-group Insurance if the Dia Blood-Price Becomes Subject To Optimization & Factored, i.e. targeted, political, Extenuating, and/or Disproportionately negligent loss Occurs?
 
 Ponder the following for a moment. I knew we would get here, which is why the "load-bearing" feature was delayed:
 
