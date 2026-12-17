@@ -4,7 +4,7 @@
 
 ### So Xeer produced:
    1. Productive Capacity
-      1. A Stud (Baarqab) or She-camels (Hal or Hasha Irmaan)
+      1. A Stud (Baarqab) or lactating She-camels (Hal or Hasha Irmaan)
    2. Non-fungible Commitment
       1. The Maiden, extended w/ dowry & value
    3. Structural Guarantee
