@@ -8,7 +8,9 @@
    2. Non-fungible Commitment
       1. The Maiden, extended as obligation w/o dowry & future value
    3. Structural Guarantee
-      1. Samafal, extenuating durable restoration 
+      1. Samafal, extenuating durable restoration
+
+And this brought the wanton, boundless proliferation of risk-optimization under control, and in some cases, to a standstill. 
 
 
 ---
