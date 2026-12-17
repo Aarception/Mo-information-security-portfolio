@@ -6,7 +6,7 @@ Ponder the following for a moment. I knew we would get here, which is why the "l
 
 ![](Loss_Bearing_As_Anti-Mag-Insurance-Capture.png)
 
-What does that mean if targeted on the basis of their clan identity? What causes a Mag-group system to declare will not accept compensation? Why is it noteworthy event locally which has local elites on edge? Why are 'murderers weary' of crossing paths with those Mag-groups? What are they weary about? 
+What does that mean if targeted on the basis of their clan identity? What causes a Mag-group system to declare will not accept compensation or normal terms of insurance participation? Why is it noteworthy event locally which has local elites on edge? Why are 'murderers weary' of crossing paths with those Mag-groups? What are they weary about? 
 
 ---
 
