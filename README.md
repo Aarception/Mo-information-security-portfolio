@@ -23,6 +23,10 @@ Understanding this complexity is Good for Capital, and Good for the Social Good.
 | workforce routing  |   opportunity and access to livelihood|
 | data custodianship  |  property held in trust, destroyed |
 
+I have not escalated, not because of 'industry pressure,' but because I want that risk-optimization curtailed, constrained, and checked by law and legislation.
+
+So everything that has been optimized, has been making the case for controlling the excesses of that optimization.
+
 ---
  # I have decided to fully devote the Dataset to Regulation and Legislation
 
