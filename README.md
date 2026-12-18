@@ -1,3 +1,11 @@
+# My Censored Safety vs. Security Data Is Still Missing From Institutional-held Data
+
+I am to assume it is permanently censored.
+
+It leaves me with a sobering reflection.
+
+If risk-optimization has such a deleterious chokehold over decision-making so as to extinguish any possible competition for influence institutionally-internal, then the corporate entity may be unfairly and impossibly inconvenienced by being directed with inquiry given that structural infrastructure may be the consequential final decision-making factor.
+
 ## I would like to make a statement to Women
 
 Please do not be offended by the reference to Maiden. I have not taken a value position through the use of the reference. I have only restated the terms of features in a system found relevant as it is assigned as a comparative instrument for identifying something instructive about the world's foremost legally developed system, that of Uncle Sam.
