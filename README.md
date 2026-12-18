@@ -1,4 +1,4 @@
-# Let's not beat around the bush
+# Clarification
 
 Institution, you are already knee-deep in liability. And it is a unique kind of liability that refuses the usual litigating pathways for dissolving.
 
