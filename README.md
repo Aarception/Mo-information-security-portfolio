@@ -12,6 +12,10 @@
 
 ### If an algorithim made that decision, than algorithms are not infallible and that decision should receive a HITL review and be  subject to remediation on account of an extraordinary concern of the Public Interest.
 
+### I would also like to say to the institution, this is not you. We have different points of view on a substantive matter and that is alright, but this is not you and adjustment on this issue, albeit challenging, is within the power and even wisdom of the institution you are.
+
+### I am not someone to censor, I am someone to receive back for dialogue.
+
 # The 3,000-Year-Old Law That Could Tame AI
 
  ###  Gabriele Mazzini,
