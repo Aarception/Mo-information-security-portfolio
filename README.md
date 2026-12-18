@@ -1,6 +1,6 @@
 # Satya Nadella
 
-Anyone engaged observation of Algorithmic current events cannot help but identify Satya Nadella as the Doge of the Big Tech Signeoria and it is unsurprising to me.
+Any engaged observation of Algorithmic current events cannot help but identify Satya Nadella as the Doge of the Big Tech Signeoria and it is unsurprising to me.
 
 Satya Nadella is not Mother Theresa, he is a businessman who has decidedly profit-motivated objective on practically any subject under the sun, which is perfectly legitimate and even expected given that he is the chief executive of Microsoft.
 
