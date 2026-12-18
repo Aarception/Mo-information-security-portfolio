@@ -19,7 +19,7 @@ Understanding this complexity is Good for Capital, and Good for the Social Good.
 | candidate experience | process and expectation |
 | candidate rights    |  service and equal treatment |
 | safety vs security|    expression and conscience |
-| securitization   |     threat lassification of governance inquiry |
+| securitization   |     governance inquiry threat classification |
 | workforce routing  |   opportunity and access to livelihood|
 | data custodianship  |  property held in trust, destroyed |
 
