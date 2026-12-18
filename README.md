@@ -6,10 +6,10 @@ If that misunderstanding has been the culprit impeding rational deliberation, th
 
 I came with an inquiry about a Credential. Liability-Consequentalism has impeded resolution. 
 
-The topic of internal inquiry: Credential
+The topic of internal inquiry: Credential. 
 The topic of external inquiry: Risk-Optimization.
 
-The credential issue seem to bring in EdTech. The Risk-Optimizations seems to implicate all of digital business-model.
+The credential issue seemed to bring in EdTech. The Risk-Optimization seems to implicate all of digital business-model.
 
 Understanding this complexity is Good for Capital, and Good for the Social Good.
 
