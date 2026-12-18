@@ -27,6 +27,8 @@ I have not escalated, not because of 'industry pressure,' but because I want tha
 
 So everything that has been optimized, has been making the case for controlling the excesses of that optimization.
 
+And the institution's stunning inability to control or moderate it is what made the need to control it a paramount conceptualization.
+
 ---
  # I have decided to fully devote the Dataset to Regulation and Legislation
 
