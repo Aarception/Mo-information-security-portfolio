@@ -13,7 +13,17 @@ The credential issue seemed to bring in EdTech. The Risk-Optimization seems to i
 
 Understanding this complexity is Good for Capital, and Good for the Social Good.
 
-# Later I will # I have decided to fully devote the Dataset to Regulation and Legislation
+| concern     |      impact |
+|-|-|
+| candidate experience | process and expectation |
+| candidate rights    |  entitlement and equal treatment |
+| safety vs security|    expression and conscience |
+| securitization   |     classification of a person as threat |
+| workforce routing  |   access to livelihood|
+| data custodianship  |  property held in trust, destroyed |
+
+---
+ # I have decided to fully devote the Dataset to Regulation and Legislation
 
 What I am going to do going forward is to go through the Datatset with a microscope and a fine-toothed comb,  multiple layers over, employing and soliciting all possible help from academic and professional experts, to identify every possible latent insight or relevance.
 
