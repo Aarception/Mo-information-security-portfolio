@@ -1,4 +1,19 @@
-# I have decided to fully devote the Dataset to Regulation and Legislation
+# Why There Has Not Yet Been External Escalation
+
+Sure enough, the Institution may be under the impression that 'Industry pressure' is why there has yet to be escalation.
+
+If that misunderstanding has been the culprit impeding rational deliberation, that misunderstanding is misplaced.
+
+I came with an inquiry about a Credential. Liability-Consequentalism has impeded resolution. 
+
+The topic of internal inquiry: Credential
+The topic of external inquiry: Risk-Optimization.
+
+The credential issue seem to bring in EdTech. The Risk-Optimizations seems to implicate all of digital business-model.
+
+Understanding this complexity is Good for Capital, and Good for the Social Good.
+
+# Later I will # I have decided to fully devote the Dataset to Regulation and Legislation
 
 What I am going to do going forward is to go through the Datatset with a microscope and a fine-toothed comb,  multiple layers over, employing and soliciting all possible help from academic and professional experts, to identify every possible latent insight or relevance.
 
