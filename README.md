@@ -43,7 +43,7 @@ real-time patches for every emerging
 anxiety, we guarantee our own 
 disappointment.
 ~~~
-## ***Imagine a farmer who brings a bull into a public park and leaves it untethered. Instead of grazing on the lawn, the animal gets agitated by the bustle and charges intoa picnic, leaving several people critically injured. The farmer throws up his hands: “It’s not my fault! I cannot control what the animal decides to do on its own.”***
+## ***Imagine a farmer who brings a bull into a public park and leaves it untethered. Instead of grazing on the lawn, the animal gets agitated by the bustle and charges into a picnic, leaving several people critically injured. The farmer throws up his hands: “It’s not my fault! I cannot control what the animal decides to do on its own.”***
 ~~~
 We would not regard that explanation as an 
 adequate answer to the question of 
