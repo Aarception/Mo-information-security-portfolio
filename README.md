@@ -17,10 +17,10 @@ Understanding this complexity is Good for Capital, and Good for the Social Good.
 |-|-|
 | credential reliance | consumer protection |
 | candidate experience | process and expectation |
-| candidate rights    |  entitlement and equal treatment |
+| candidate rights    |  service and equal treatment |
 | safety vs security|    expression and conscience |
-| securitization   |     classification of a person as threat |
-| workforce routing  |   access to livelihood|
+| securitization   |     threat lassification of governance inquiry |
+| workforce routing  |   opportunity and access to livelihood|
 | data custodianship  |  property held in trust, destroyed |
 
 ---
