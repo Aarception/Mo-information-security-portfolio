@@ -15,6 +15,7 @@ Understanding this complexity is Good for Capital, and Good for the Social Good.
 
 | concern     |      impact |
 |-|-|
+| credential reliance | consumer protection |
 | candidate experience | process and expectation |
 | candidate rights    |  entitlement and equal treatment |
 | safety vs security|    expression and conscience |
