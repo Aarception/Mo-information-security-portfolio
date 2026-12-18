@@ -1,3 +1,17 @@
+# I Would Like To Make A Short Statement On Tne Censored Data
+
+### The Censorship of my Safety v. Security data was not based on Fairness.
+
+### It was not based on Reason.
+
+### And it was not based on Decency.
+
+### If it is not Just, and it is not Reasonable, and it is not Decent, it is outside the Law and against the Public Interest.
+
+### If a human made that decision, then human beings are not infallible and that decision should be reviewed and be subject to remediation on account of an extraordinary concern of the Public Interest.
+
+### If an algorithim made that decision, than algorithms are not infallible and that decision should receive a HITL review and be  subject to remediation on account of an extraordinary concern of the Public Interest.
+
 # The 3,000-Year-Old Law That Could Tame AI
 
  ###  Gabriele Mazzini,
