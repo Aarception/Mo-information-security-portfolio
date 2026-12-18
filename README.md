@@ -1,3 +1,15 @@
+# I have decided to fully devote the Dataset to Regulation and Legislation
+
+What I am going to do going forward is to go through the Datatset with a microscope and a fine-toothed comb,  multiple layers over, employing and soliciting all possible help from academic and professional experts, to identify every possible latent insight or relevance.
+
+This started with a Digital Credential and it concludes with Data Custody and I am confident that there is a societal case to be met by the strength, rigor, and completeness of the documentation of my experience.
+
+The institution may have Censored my Data, in return, it may have made the case for codifying the boundaries of Custodianship of Data.
+
+This is the season of giving and give to society, this engagement will do.
+
+---
+
 # Satya Nadella
 
 Any engaged observation of Algorithmic current events cannot help but identify Satya Nadella as the Doge of the Big Tech Signeoria and it is unsurprising to me.
