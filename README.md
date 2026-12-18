@@ -2,7 +2,7 @@
 
 What I am going to do going forward is to go through the Datatset with a microscope and a fine-toothed comb,  multiple layers over, employing and soliciting all possible help from academic and professional experts, to identify every possible latent insight or relevance.
 
-This started with a Digital Credential and it concludes with Data Custody and I am confident that there is a societal case to be met by the strength, rigor, and completeness of the documentation of my experience.
+This started with a Digital Credential and it concludes with Data Custody and I am confident that there is a societal case to be made by the strength, rigor, and completeness of the documentation of my experience.
 
 The institution may have Censored my Data, in return, it may have made the case for codifying the boundaries of Custodianship of Data.
 
