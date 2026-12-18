@@ -1,4 +1,18 @@
-# Why There Has Not Yet Been External Escalation
+# Let's not beat around the bush
+
+Institution, you are already knee-deep in liability. And it is a unique kind of liability that refuses the usual litigating pathways for dissolving.
+
+Once prior, I said the Institution made an error on March 17, because it came defend against outcome, while making the case for inducement.
+
+I will now finally say the institution has made an error since then, because it came for containment of a customer service dispute, while constructing the case for a constitutional systems review.
+
+Until the moment of escalation, I am open for honest and direct engagement and dialogue, with complete and garanteed confidentiality and out of record.
+
+And that is offered not because of anything else, but because I consciously work on and choose to be fair, decent, and trustworthy.
+
+---
+
+Why There Has Not Yet Been External Escalation
 
 Sure enough, the Institution may be under the impression that 'Industry pressure' is why there has yet to be escalation.
 
