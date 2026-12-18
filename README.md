@@ -1,3 +1,19 @@
+# Satya Nadella
+
+Anyone engaged observation of Algorithmic current events cannot help but identify Satya Nadella as the Doge of the Big Tech Signeoria and it is unsurprising to me.
+
+Satya Nadella is not Mother Theresa, he is a businessman who has decidedly profit-motivated objective on practically any subject under the sun, which is perfectly legitimate and even expected given that he is the chief executive of Microsoft.
+
+But Satya Nadella is a human who happens to be a businessman. He is not a businessman, full stop with a period. Businessman is his occupation, but he is a human. Even when you observe him pushing back publicly on great various many things of public debate, you cannot help but like the man. You implicitly trust that he is fair and understands can be rough and tumble, but that in itself does not make an adversary of anyone who has a different input or concern. 
+
+I once read about one of his regrets during the trajectory to his current role, wherein he negatively impacted one of his juniors, under his management. Although, I would have liked to seen what he may have tried to account for that regret as chief so as to contribute to a different experience for others in that scenerio going forward, nevertheless, the idea that he could remember that event, share it publicly, and critique a perceived failure under his official role was unrecedented. It was the first time I had ever come across an executive at that level, much less a chief executive, ever share such an account of that nature, personal or otherwise.
+
+The Slgorithmic World's unlikeability problem does not have to look far for different inspiration.
+
+Just look at Satya Nadella, and Bill Gates.
+
+---
+
 # I Would Like To Make A Short Statement On Tne Censored Data
 
 ### The Censorship of my Safety v. Security data was not based on Fairness.
