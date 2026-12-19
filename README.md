@@ -1,3 +1,21 @@
+# THE STRUCTURAL WHOLENESS MODEL
+```
+ALGORITHMIC ACCOUNTABILITY MAXIM
+
+1. A penalty for algorithmic harm is a judgement only if it also 
+contains, at minimum, the following components that cannot be reduced to a
+budgeted line item:
+
+  a. Transfer or licensing of the yield-generating component
+  b. Surrender of a specific proprietary asset without offset
+  c. Continuing restorative upkeep for a statutory period.
+  
+2. A penalty that is solely a predictable monetary fee is an
+overhead cost and constitutes sanctioned allowance of the harm.
+```
+
+---
+
 # The Dataset Is Complete.
 
 Process Concluded. Effective 6:06 AM, 12/19/2026.
