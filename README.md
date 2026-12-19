@@ -1,6 +1,6 @@
 # The Dataset Is Complete.
 
-Process Concluded. Effective 6:06 AM, 12/19/2026,
+Process Concluded. Effective 6:06 AM, 12/19/2026.
 
 ---
 
