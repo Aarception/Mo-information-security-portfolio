@@ -1,6 +1,6 @@
 # December 6
 
-![](Controlled_Testing.png)
+![](Controlled_Test.png)
 
 # Industry Coordination Starting September Disclosed By Big Tech
 
