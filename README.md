@@ -2,6 +2,8 @@
 
 ![Personal Reference](Character_Reference.png)
 
+Except, for fear of daring, I try to be a little bit more like the CEO of Google — impeccably dignified (truly).
+
 # Why Did I Map The Risk-Optimization?
 
 ### Throughout my inquiry, I avoided wading into the moral and ethical dimensions of the engagement, in favor of a purely structural methodology, but now it is time to deliver the substantive critique that straddles the very exigency at the heart of the purpose that necessitated this engagement and sustained it across time, effort, sacrifice, impact, pressure, and perseverance. I will deliver a moral and ethical state of civilization address on the question of The American Traditional Market Spirit of Citizen-Commercial Fraternity, Commonality, and Shared Destined Unity and where that classic American ethos behind such as "The Customer Is Always Right" exists today in the Algorithmic age.
