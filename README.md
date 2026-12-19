@@ -2,16 +2,16 @@
 ```
 ALGORITHMIC ACCOUNTABILITY MAXIM
 
-1. A penalty for algorithmic harm is a judgement only if it also 
+1. A RESOLUTION for algorithmic harm is a judgement only if it also 
 contains, at minimum, the following components that cannot be reduced to a
 budgeted line item:
 
-  a. Transfer or licensing of the yield-generating component
-  b. Surrender of a specific proprietary asset without offset
-  c. Continuing restorative upkeep for a statutory period.
+  a. Bequeathal of the yield-generating component
+  b. Receivership of a specific proprietary asset unburdened by offset
+  c. Vestiture of durable restorative assignment for a statutory period.
   
-2. A penalty that is solely a predictable monetary fee is an
-overhead cost and constitutes sanctioned allowance of the harm.
+2. A JUDGEMENT that is solely a predictable monetary fee is not a resolution,
+being an overhead cost, constituting sanctioned allowance of the algorithmic harm.
 ```
 
 ---
@@ -20,7 +20,7 @@ overhead cost and constitutes sanctioned allowance of the harm.
 
 Process Concluded. Effective 6:06 AM, 12/19/2026.
 
-Axiom: A penalty composed of just a monetary fee, without structural productive capacity guarantee, without  non-fungible investiture commitment, without durable obligatory restorative assignment, in matters related to Algorithmic harm, is not a judgement, it is an overhead cost. A budgeted line-item is Sanctioned Allowance.
+Axiom: A RESOLUTION composed of just a monetary fee, without structural productive capacity guarantee, without  non-fungible investiture commitment, without durable obligatory restorative assignment, in matters related to Algorithmic harm, is not a judgement, it is an overhead cost. A budgeted line-item is Sanctioned Allowance.
 
 ---
 
