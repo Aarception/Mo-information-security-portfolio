@@ -1,3 +1,7 @@
+# December 6
+
+![](Controlled_Testing.png)
+
 # Industry Coordination Starting September Disclosed By Big Tech
 
 `Joint statement: In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and` ***support the coordinated response needed to detect and disrupt future operations of this kind as early as possible.*** 
