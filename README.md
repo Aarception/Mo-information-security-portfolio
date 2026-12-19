@@ -2,7 +2,7 @@
 
 Process Concluded. Effective 6:06 AM, 12/19/2026.
 
-Axiom: A penalty composed of just a monetary fee, without structural productive capacity guarantee, without  non-fungible investiture commitment, without durable obligatory restorative assignment, in matters related to Algorithmic harm, is a budgeted line-item, overhead cost. Overhead cost is not a Judgement, it is Sanctioned Allowance.
+Axiom: A penalty composed of just a monetary fee, without structural productive capacity guarantee, without  non-fungible investiture commitment, without durable obligatory restorative assignment, in matters related to Algorithmic harm, is not a judgement, it is overhead cost. A budgeted line-item is effectually Sanctioned Allowance.
 
 ---
 
