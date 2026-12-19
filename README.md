@@ -33,7 +33,7 @@ We reviewed a marketing report for a single day—August 27, 2026—
 in September 2026, when we first detected
 
 
-Disrupting such networks will take coordinated work among governments, technology companies, and civil society. For our part, ***we are committed to sharing threat intelligence with *** the relevant state and civil bodies and ***technology platforms so we can each investigate and take action against these actors***, and better defend against their tactics.
+Disrupting such networks will take coordinated work among governments, technology companies, and civil society. For our part, ***we are committed to sharing threat intelligence with*** the relevant state and civil bodies and ***technology platforms so we can each investigate and take action against these actors***, and better defend against their tactics.
 
 https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia#how-meta-platforms-were-used-in-the-operation
 
