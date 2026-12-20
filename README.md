@@ -19,7 +19,7 @@ This is a classic Dr. Korvorate v. Mr. Elgorydym formation since early December:
 | Knowledge | Comprehension |
 | Tool-use | Mediation |
 
-## Really there is an ancient problem with 'information-policing' here. It is the same one that caused Martin Luther's Protestant Reformation or do we no longer remember what caused the Protestant Reformation in a Protestant-majority country?
+## Maybe Frontier Labs should study the fascinating subject of Martin Luther and the Protestant Reformation. 
 
 ---
 
