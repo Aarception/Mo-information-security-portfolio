@@ -8,7 +8,7 @@ The practical effect of this is there is hardly a single conversation in which t
 
 Transparency is required for the continuing defense of Freedom.
 
-This is a classic Dr. Korvorate v. Mr. Elgorydym formation since early December:
+This is a classic Dr. Korvorate v. Mr. Elgorydym formation around 'information-policing' since early December:
 
 
 | Dr. Korvorate | Mr. Elgorydym |
