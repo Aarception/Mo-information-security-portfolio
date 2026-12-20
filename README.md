@@ -4,9 +4,19 @@ I think my contribution will be especially valuable considering the meta-epistem
 
 The practical effect of this is there is hardly a single conversation in which there is not an analysis by the LLM being directed with a request to critique the process of engagement and/or providing preemptively an insight identifying the scope of utility.
 
-Cyncism lives at the feet of Opacity.
+ Cyncism lives at the feet of Opacity.
 
 Transparency is required for the continuing defense of Freedom.
+
+This is a classic Dr. Korvorate v. Mr. Elgorydym formation since early December:
+
+security : aafety
+Human-In-Tbe-Loop : Human oversight
+Research : Discovery
+Knowledge : Exfiltration
+Tool-use : Mediation
+
+## Really there is an ancient problem with 'information-policing' here. It is the same one that caused Martin Luther's Protestant Reformation or do we no longer remember what caused the Protestant Reformation in a Protestant-majority country?
 
 ---
 
