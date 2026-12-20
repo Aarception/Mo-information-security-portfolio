@@ -1,3 +1,7 @@
+I personally think most of what preciptated this issue was caused by laissez-faire-like organizational siloing and inertia, until the institution realized in late June that I was an exceptional edge-case with my file being monopolized by the conservation-wing who did what strategically-designed risk-optimization does, until about September when the institution realized I had been grossly underestimated. Of course, by that time, the insitution was in a quandary. The fact that the institution could not break habit and self-adjust since October is really what tells me there structural issue that needs external adjustment through correct incentivization since structure in a corporate environment is ultimately about incentive.
+
+---
+
 ## I Will Be Releasing Fully Complete Annotated AI LLM Conversations Supporting Open and Free Access To Information In Response To Last Week's Research Restrictions By Frontier Labs
 
 I think my contribution will be especially valuable considering the meta-epistemic nature of my cognitive style, wherein observing how knowledge is received is just as much the focus of finding information as the content of the received information. 
