@@ -4,7 +4,7 @@ I accomplished something meaningful and beneficial to society and I did it witho
 
 It is not only what is accomplished that matters, but how it is accomplished is just as important.
 
-Thid is the allegory to extract from this entire engagement.
+This is the allegory to extract from this entire engagement.
 
 If you are an American corporation or business entity, profit-motivation is beautiful, go out there and knock your hustle off participating as competitively as possible in the Free Market, you are fulfilling the promise, vitality, and enduring legacy of Free Enterprise; but do it without detrimentally impacting a single American soul in the process.
 
