@@ -15,8 +15,8 @@ This is a classic Dr. Korvorate v. Mr. Elgorydym formation since early December:
 |-|-|
 | Security | Safety |
 | Human-In-The-Loop | Human oversight |
-| Research | Reconnaissance |
-| Knowledge | Exfiltration |
+| Research | Experiment |
+| Knowledge | Comprehension |
 | Tool-use | Mediation |
 
 ## Really there is an ancient problem with 'information-policing' here. It is the same one that caused Martin Luther's Protestant Reformation or do we no longer remember what caused the Protestant Reformation in a Protestant-majority country?
