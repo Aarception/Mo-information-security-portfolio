@@ -1,3 +1,9 @@
+# This fine Sunday morning, I woke up feeling proud of myself
+
+I accomplished something meaningful and beneficial to sodietyb and I did it without losing my soul or condeming the souls of the many good and wonderful people there at the institution or anywhere else.
+
+It is not only what is accomplished that matters, but how it is accomplshed is just as important.
+
 # Yes, Good For Capital.
 
 ![](Liability_Consquentialism_3rd_Party_Observation.png)
