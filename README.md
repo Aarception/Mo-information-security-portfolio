@@ -1,4 +1,4 @@
-# I Will Be Releasing Fully Complete Annotated AI LLM Conversations Supporting Open and Free Access To Information In Response To Last Week's Research Restrictions By Frontier Labs
+## I Will Be Releasing Fully Complete Annotated AI LLM Conversations Supporting Open and Free Access To Information In Response To Last Week's Research Restrictions By Frontier Labs
 
 I think my contribution will be especially valuable considering the meta-epistemic nature of my cognitive style, wherein observing how knowledge is received is just as much the focus of finding information as the content of the received information. 
 
@@ -24,7 +24,7 @@ This is a classic Dr. Korvorate v. Mr. Elgorydym formation since early December:
 ---
 
 
-# This fine Sunday morning, I woke up feeling proud of myself
+## This fine Sunday morning, I woke up feeling proud of myself
 
 I accomplished something meaningful and beneficial to society and I did it without losing my soul or condeming the souls of the many good and wonderful people there at the institution or anywhere else.
 
