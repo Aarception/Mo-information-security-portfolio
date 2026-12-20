@@ -1,3 +1,7 @@
+# Yes, Good For Capital.
+
+![](Liability_Consquentialism_3rd_Party_Observation.png)
+
 # Character Reference 
 
 ![Personal Reference](Character_Reference.png)
