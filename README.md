@@ -10,11 +10,14 @@ Transparency is required for the continuing defense of Freedom.
 
 This is a classic Dr. Korvorate v. Mr. Elgorydym formation since early December:
 
-security : aafety
-Human-In-Tbe-Loop : Human oversight
-Research : Discovery
-Knowledge : Exfiltration
-Tool-use : Mediation
+
+| Dr. Korvorate | Mr. Elgorydym |
+|-|-|
+| Security | Safety |
+| Human-In-The-Loop | Human oversight |
+| Research | Reconnaissance |
+| Knowledge | Exfiltration |
+| Tool-use | Mediation |
 
 ## Really there is an ancient problem with 'information-policing' here. It is the same one that caused Martin Luther's Protestant Reformation or do we no longer remember what caused the Protestant Reformation in a Protestant-majority country?
 
