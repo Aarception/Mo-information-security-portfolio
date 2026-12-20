@@ -2,7 +2,7 @@
 
 I think my contribution will be especially valuable considering the meta-epistemic nature of my cognitive style, wherein observing how knowledge is received is just as much the focus of finding information as the content of the received information. 
 
-The practical effect of this is there is hardly a single conversation in which there is not an analysis by the LLM being directed with a request for analysis on the process of engagement or providing preemptively an insight identifying the scope of utility.
+The practical effect of this is there is hardly a single conversation in which there is not an analysis by the LLM being directed with a request to critique the process of engagement and/or providing preemptively an insight identifying the scope of utility.
 
 Cyncism lives at the feet of Opacity.
 
