@@ -2,7 +2,17 @@
 
 I accomplished something meaningful and beneficial to society and I did it without losing my soul or condeming the souls of the many good and wonderful people there at the institution or anywhere else.
 
-It is not only what is accomplished that matters, but how it is accomplshed is just as important.
+It is not only what is accomplished that matters, but how it is accomplished is just as important.
+
+Thid is the allegory to extract from this entire engagement.
+
+If you are an American corporation or business entity, profit-motivation is beautiful, go out there and knock your hustle off participating as competitively as possible in the Free Market, you are fulfilling the promise, vitality, and enduring legacy of Free Enterprise; but do it without detrimentally impacting a single American soul in the process.
+
+A single American soul detrimentally impacted is one too many.
+
+This is Good for Capital and is Good for the Social Good.
+
+---
 
 # Yes, Good For Capital.
 
