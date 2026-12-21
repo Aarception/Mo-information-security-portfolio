@@ -1,3 +1,5 @@
+![](Convergence.jpg)
+
 # The First Major and Self-Evident Insight Withdrawn From The Completed Dataset: Tech Entities Need Mandated Ethical Ombudsmen
 
 This insight is just lying across on top of the issue, begging to be identified.
