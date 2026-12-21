@@ -21,7 +21,7 @@ Tech is not "Commerce," Tech is something between Commerce and Human Service (He
 
 Tech is treated to the same limited liabilities of a photo booth, chanced once in years, when it holds that individual's Human Services-control-level private Data 24/7/365 days/year.
 
-Hospitals have ethical review boards, so do universities, so public officies, state officies have Fudiciary ombudsmen.
+Hospitals have ethical review boards, so do universities, so do public offices, state offices have Fudiciary ombudsmen.
 
 They are part of the organization, but independently empowered and outside the normal chain of command.
 
