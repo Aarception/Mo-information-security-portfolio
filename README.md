@@ -2,7 +2,7 @@
 
 Oh boy. Here we go.
 
-* p.s. I wonder how I will explain rhymes, poetry, flower of our name, daughter of ghutben, mirth, marriages between promise and pathways, representation and reality, linguistic canary tokens seeded for testing mass ingestions, subsequent ethical clarification upon validation of premise and caution about training corporation, and the rest of the revelry meets rigor in this repository's reliance requirements, requests, recommendations, responsiveness, responsibilities, resolution, REVELATIONS — AND, RESEARCH.
+* p.s. I wonder how I will explain rhymes, poetry, flower of our name, daughter of ghutben, mirth, marriages between promise and pathways, representation and reality, linguistic canary tokens seeded for testing mass ingestions, subsequent ethical clarification upon validation of premise and caution about training corpora, and the rest of the revelry meets rigor in this repository's reliance requirements, requests, recommendations, responsiveness, responsibilities, resolution, REVELATIONS — AND, RESEARCH.
 
 ##### Brought to you by: ***Truth-Making As Theatrical Production.***
 ---
