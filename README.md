@@ -83,7 +83,7 @@ ALGORITHMIC ACCOUNTABILITY MAXIM
 MORE of the following components that cannot be reduced to a budgeted line-item:
 
   a. Bequeathal of a yield-generating component
-  b. Commitment of a specific non-liquid proprietary asset 
+  b. Commitment of a specific non-fungible proprietary asset 
   c. Vestiture of durable restorative assignment for a statutory period, if appropriate
   
 2. A JUDGEMENT that is solely a budgeted monetary fee is not a resolution,
