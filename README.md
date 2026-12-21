@@ -1,6 +1,33 @@
-# For All Media Inquiries
+# The First Major and Self-Evident Insight Withdrawn From The Completed Dataset: Tech Entities Need Mandated Ethical Ombudsmen
 
-Please see the recent comments from the Dean of the Business Corps of America regarding cybersecurity and fire.
+This insight is just lying across on top of the issue, begging to be identified.
+
+Very quickly:
+  1. Tech is different to prior Commerce
+     1. Commerce
+        1. Product
+        2. Customer
+        3. Money
+        4. Transaction
+     2. Tech
+        1. Service
+        2. User
+        3. Telemetry
+        4. Extraction
+   2. Commerce only sold to a customer
+   3. Tech sells as well as exracts data from a user
+
+Tech is not "Commerce," Tech is something between Commerce and Human Service (Health, Education, Social, Fiduciary), but which is privileged with all the allowance of Human Service and just the limited liability of fleeting commercial transactions.
+
+Tech is treated to the same limited liabilities of a photo booth, chanced once in years, when it holds that individual's Human Services-control-level private Data 24/7/365 days/year.
+
+Hospitals have ethical review boards, so do universities, so public officies, state officies have Fudiciary ombudsmen.
+
+They are part of the organization, but independently empowered and outside the normal chain of command.
+
+To move from REACTIVE to PROACTIVE responses to daily-developments of tech fires and emergencies, Tech entities, and AI developers, at minimum, require the institutionalization of TECH ETHICAL OMBUDSMEN.
+
+They should be required, with independent oversight and authority, capable of parity to risk-optimization.
 
 ---
 
