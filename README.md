@@ -59,7 +59,7 @@ Execept the Dataset is synthesis and only remarks when patterns become validated
 
 Meanwhile, the institution has implemented the next state of strategic design, which the Dataset will not comment since that is out of scope.
 
-All of this results from a lack of ethical controls which would prevent both the industry and the industry from unnecessary breakdowns in trust.
+All of this results from a lack of ethical controls which would prevent both the industry and the individual from unnecessary breakdowns in trust.
 ---
 
 # The Dataset Has Been Discovered By Media
