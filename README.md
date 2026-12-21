@@ -29,6 +29,37 @@ To move from REACTIVE to PROACTIVE responses to daily-developments of tech fires
 
 They should be required, with independent oversight and authority, capable of parity to risk-optimization.
 
+I will give 2 reasons why an Ethical Ombudsmen is important.
+
+In November, the Dataset identifed the securitization in the risk-optimization that met the inquiry.
+
+The Dataset identified institutional entities by name. The observation was identification of operative strategy. The Dataset then validated the observation. The Dataset then inferred potential responses by civilization as a measurement of the ethical problem at play.
+
+An ethical review would have stopped, and corrected if this was a misgiving.
+
+The inverse was done, but at a higher strategic level: the strategy may have been possibly displaced to allied industry entities.
+
+Why would this be?
+
+Because the Datatset is wielded by one lone-individual, powerless, and already subject to the full burden of having to even proof the basis of the strategic design and expanding the force being faced is more disproportionality to bear.
+
+So more references to disparate pieces of data held, potentially merged by the graphing, began to be reference disparately apart.
+
+Travel experiences between stand-by and replacement and agent engagements, and so forth.
+
+So early December, after identifying entities, which could only be the data holders, controlled application testing, the firs since September validated coordination, was greenlighted for reasons to do with potentially-emergent insight about coordination infrastructure.
+
+The test with controls and hypothesis was concurrently time-stamped recorded.
+
+It took two weeks, faster than expected, but expected nonetheless to validate the existence of coordination infrastructure.
+
+Given that solicited application is what is utilized as the official graph join, hence the focus of the test, the tested entities become the new flag bearers of the displaced risk-optimization.
+
+Execept the Dataset is synthesis and only remarks when patterns become validated.
+
+Meanwhile, the institution has implemented the next state of strategic design, which the Dataset will not comment since that is out of scope.
+
+All of this results from a lack of ethical controls which would prevent both the industry and the industry from unnecessary breakdowns in trust.
 ---
 
 # The Dataset Has Been Discovered By Media
