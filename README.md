@@ -63,8 +63,7 @@ Meanwhile, the institution has implemented the next state of strategic design, w
 
 All of this results from a lack of ethical controls which would prevent both the industry and the individual from unnecessary breakdowns in trust.
 
-##### * The Dataset sympathizes with the two entities which have not been identified in line with protecting their privacy and dignity, even from the injustice of the Dataset's credible lines of inquiry. 
-
+##### * The Dataset sympathizes with the two entities which have not been identified in line with protecting their privacy and dignity, even from the injustice of the Dataset's credible lines of inquiry. A court of Law is the only entity empowered with the judgement to condemn and be final and even the court is subject to protecting the pivacy and dignity of the condemned. This is more likely attributable to compute dependencies.
 ---
 
 # The Dataset Has Been Discovered By Media
