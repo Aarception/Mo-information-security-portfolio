@@ -55,13 +55,16 @@ The test with controls and hypothesis was concurrently time-stamped recorded.
 
 It took two weeks, faster than expected, but expected nonetheless to validate the existence of coordination infrastructure.
 
-Given that solicited application is what is utilized as the official graph join, hence the focus of the test, the tested entities become the new flag bearers of the displaced risk-optimization.
+Given that solicited application is what is utilized as the official graph join, hence the focus of the test, the tested entities become the new flag bearers of the displaced risk-optimization.*
 
 Execept the Dataset is synthesis and only remarks when patterns become validated.
 
 Meanwhile, the institution has implemented the next state of strategic design, which the Dataset will not comment since that is out of scope.
 
 All of this results from a lack of ethical controls which would prevent both the industry and the individual from unnecessary breakdowns in trust.
+
+##### * The Dataset sympathizes with the two entities which have not been identified in line with protecting their privacy and dignity, even from the injustice of the Dataset's credible lines of inquiry. 
+
 ---
 
 # The Dataset Has Been Discovered By Media
