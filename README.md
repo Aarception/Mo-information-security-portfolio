@@ -80,9 +80,9 @@ Except, for fear of daring, I try to be a little bit more like the CEO of Google
 ALGORITHMIC ACCOUNTABILITY MAXIM
 
 1. A RESOLUTION for algorithmic harm is a judgement if it contains, at minimum, TWO or 
-MORE of the following components that cannot be reduced to abudgeted line-item:
+MORE of the following components that cannot be reduced to a budgeted line-item:
 
-  a. Bequeathal a the yield-generating component
+  a. Bequeathal of a yield-generating component
   b. Commitment of a specific proprietary asset unburdened by offset
   c. Vestiture of durable restorative assignment for a statutory period, if appropriate
   
