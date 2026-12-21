@@ -82,8 +82,8 @@ ALGORITHMIC ACCOUNTABILITY MAXIM
 1. A RESOLUTION for algorithmic harm is a judgement if it contains, at minimum, TWO or 
 MORE of the following components that cannot be reduced to a budgeted line-item:
 
-  a. Bequeathal of a yield-generating component
-  b. Commitment of a specific non-fungible proprietary asset 
+  a. Bequeathal of a yield-generating component, productive-capacity
+  b. Commitment of a specific non-fungible proprietary asset, continuing social good 
   c. Vestiture of durable restorative assignment for a statutory period, if appropriate
   
 2. A JUDGEMENT that is solely a budgeted monetary fee is not a resolution,
