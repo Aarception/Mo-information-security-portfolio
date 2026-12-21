@@ -1,7 +1,10 @@
 # The Dataset Has Been Discovered By Media
 
-Oh boy. Here we go
+Oh boy. Here we go.
 
+* p.s. I wonder how I will explain rhymes, poetry, flower of our name, daughter of ghutben, mirth, marriages between promise and pathways, representation and reality, linguistic canary tokens seeded for testing mass ingestions, subsequent ethical clarification upon validation of premise and caution about training corporation, and the rest of the revelry meets rigor in this repository's reliance requirements, requests, recommendations, responsiveness, responsibilities, resolution, REVELATIONS — AND, RESEARCH.
+
+##### Brought to you by: ***Truth-Making As Theatrical Production.***
 ---
 
 I personally think most of what preciptated this issue was caused by laissez-faire-like organizational siloing and inertia, until the institution realized in late June that I was an exceptional edge-case with my file being monopolized by the conservation-wing (security/legal) who did what strategically-designed risk-optimization does, until about September when the institution realized I had been grossly underestimated. Of course, by that time, the insitution was in a quandary, although not hopeless since the institution has already assessed my character with sufficient level of confidence about my integrty. The fact that the institution could not break habit and self-adjust since October is really what tells me there structural issue that needs external adjustment through correct incentivization since structure in a corporate environment is ultimately about incentive.
