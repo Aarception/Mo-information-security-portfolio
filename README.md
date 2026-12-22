@@ -11,6 +11,21 @@ In fairness, there are things I have never mentioned in the public repositories 
   1. I think objective 3rd party reviewers will find the generosity of my interpretations extraordinary, which means there should be drastically different expectations.
   2. Whether this is alarmist or not, I think there will be scandal and the basis for that alarm is something that has beem communicated in detail to other parties.
 
+Add on:
+
+Does this make me happy? Am I gleeful? That requires bitterness. I only feel somber. I have shared with an observer that one of the principal reasons that prevened escalation was avoiding divisiveness from social wedge issues that will be surely seized upon. All of this was unnecessary. It could have been handled with a little dialogue. The lesson is so profound it inspires the SCANDAL-DIALOGUE PARADOX:
+
+   - Dialogue
+     - Cheap & Positive
+       - Not Optimized
+   - Scandal
+     - Expensive & Negative
+       - Optimized
+      
+THIS IS A MARKET INEFFICIENCY.
+
+That solves the existence of this problem.
+
 ---
 
 # The Canary Tokens of My Linguistic Fingerprints Have Had A Cambrian Explosion The Past Week
