@@ -1,3 +1,11 @@
+No, I am afraid I am going to do it today. It does not concern anyone, but me. Only my thoughts, my experience, my documentation, and my observations will be utilized. Not a single institutional-side word from private correspondence will be utilized. not that there were any except for support staff with perfunctory engagement. 
+
+I am going to do it because not doing it has ceded the right to defend myself and clear the air. I have had to put up with "financially motivated," then "bad actor," and now, after everything, "influencer campign."
+
+Well, let the facts speak.
+
+---
+
 TODAY
 
 It is time to present the period between April 7, 2026 and July 9, 2026; the ATS Period that animates everything at the heart of this engagement.
