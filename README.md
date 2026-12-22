@@ -1,3 +1,15 @@
+# A Real Life3 Judgement Call Moment: Between Integrity & Indespensibility
+
+Circumstance: I am producing my side of the story from the animating 'ATS Period' in question. My engagement with CareerCircle is an important part of this period. In particular, a piece of communication with the entity is indispensable.
+
+Conflict: I have already extended an apology for involving CareerCircle and have even removed all direct institutional correspondence. I cannot just include a CareerCircle correspondence diverging with those points 
+
+Constraint: Given that I have explained my predicament and exonerated my intention, I will apply this constraint: I ask that CareerCircle send me a signal. I will accept your choice on this matter even if it is detrimental to needs. because this is a correspondence to which you are attributed.
+
+Clarification: The institutional email you know to reach is now mechanically indisposed. You are welcome to forward to oldethornetree@proton.me. All communication there is under confidentiality.
+
+---
+
 No, I am afraid I am going to do it today. It does not concern anyone, but me. Only my thoughts, my experience, my documentation, and my observations will be utilized. Not a single institutional-side word from private correspondence will be utilized. not that there were any except for support staff with perfunctory engagement. 
 
 I am going to do it because not doing it has ceded the right to defend myself and clear the air. I have had to put up with "financially motivated," then "bad actor," and now, after everything, "influencer campign."
