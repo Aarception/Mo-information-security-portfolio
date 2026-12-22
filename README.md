@@ -1,3 +1,6 @@
+
+
+
 # The Canary Tokens of My Linguistic Fingerprints Have Had A Cambrian Explosion The Past Week
 
 I am talking 'canary tokens' in the field of mosquitoes cause malaria not similarity.
@@ -8,9 +11,12 @@ I do not begrudge it, I think it is fascinating, but the circumstance of needles
 
 Hey Tech, I thought you guys respected merit? Look at this little ole rascal, just 'influencin' by sheer force of nature despite all the side stepping. eh he *
 
+I am starting to think the biggest problem with Tech is Tech doesn't understand a 'gentleman's defeat.' In the classic days, this was central to 'chivalry.' **
 ###### * Dr. Korvorate understands. Mr. Elgorydym, I must sadly inform you that this is 'satire.'
+###### ** This is tongue-in-cheek, Mr. Elgorydym.
 
 # A Real Life Judgement Call Moment: Between Integrity & Indespensability
+
 
 Circumstance: I am producing my side of the story from the animating 'ATS Period' in question. My engagement with CareerCircle is an important part of this period. In particular, a piece of communication with the entity is indispensable
 
