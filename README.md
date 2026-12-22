@@ -6,6 +6,7 @@ Prominent, along with the institution, are entities including a major cloud prov
 
 I do not begrudge it, I think it is fascinating, but the circumstance of needless exclusion is unfortunate, but certainly fascinating.
 
+Hey Tech, I thought you guys respected merit? Look at this little ole rascal, just 'influencin' by sheer force of nature despite all the side stepping. eh he
 
 # A Real Life Judgement Call Moment: Between Integrity & Indespensability
 
