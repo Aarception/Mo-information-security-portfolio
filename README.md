@@ -1,4 +1,4 @@
-# A Real Life3 Judgement Call Moment: Between Integrity & Indespensibility
+# A Real Life Judgement Call Moment: Between Integrity & Indespensibility
 
 Circumstance: I am producing my side of the story from the animating 'ATS Period' in question. My engagement with CareerCircle is an important part of this period. In particular, a piece of communication with the entity is indispensable.
 
