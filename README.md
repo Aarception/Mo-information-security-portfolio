@@ -1,6 +1,6 @@
-# A Real Life Judgement Call Moment: Between Integrity & Indespensibility
+# A Real Life Judgement Call Moment: Between Integrity & Indespensability
 
-Circumstance: I am producing my side of the story from the animating 'ATS Period' in question. My engagement with CareerCircle is an important part of this period. In particular, a piece of communication with the entity is indispensable.
+Circumstance: I am producing my side of the story from the animating 'ATS Period' in question. My engagement with CareerCircle is an important part of this period. In particular, a piece of communication with the entity is indispensable
 
 Conflict: I have already extended an apology for involving CareerCircle and have even removed all direct institutional correspondence. I cannot just include a CareerCircle correspondence diverging with those points 
 
