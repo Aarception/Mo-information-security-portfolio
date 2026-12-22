@@ -6,7 +6,7 @@ There is only incentive for optimization and counter-optimization for realigning
 
 #GTM
 
-In fairness, there are things I have never mentioned in the public repositries or even to the institution, some of which are known by other observers, that cause me to state the following disclaimers:
+In fairness, there are things I have never mentioned in the public repositories or even to the institution, some of which are known by other observers, that cause me to state the following disclaimers:
 
   1. I think objective 3rd party reviewers will find the generosity of my interpretations extraordinary, which means there should be drastically different expectations.
   2. Whether this is alarmist or not, I think there will be scandal and the basis for that alarm is something that has beem communicated in detail to other parties.
