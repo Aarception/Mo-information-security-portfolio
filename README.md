@@ -1,5 +1,10 @@
+# On January 6, the Dataset Will Be Donated To The Deliberative Body
 
+It is not punishment. Punishment is not in this engagement. Optimization is in this engagement.
 
+There is only incentive for optimization and counter-optimization for realigning incentive.
+
+#GTM
 
 # The Canary Tokens of My Linguistic Fingerprints Have Had A Cambrian Explosion The Past Week
 
