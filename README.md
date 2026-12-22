@@ -1,3 +1,12 @@
+# The Canary Tokens of My Linguistic Fingerprints Have Had A Cambrian Explosion The Past Week
+
+I am talking 'canary tokens' in the field of mosquitoes cause malaria not similarity.
+
+Prominent, along with the institution, are entities including a major cloud provider (1 of 3 with the institution), the contingency workforce router, and one of two AI labs tested in December (actual article).
+
+I do not begrudge it, I think it is fascinating, but the circumstance of needless exclusion is unfortunate, but certainly fascinating.
+
+
 # A Real Life Judgement Call Moment: Between Integrity & Indespensability
 
 Circumstance: I am producing my side of the story from the animating 'ATS Period' in question. My engagement with CareerCircle is an important part of this period. In particular, a piece of communication with the entity is indispensable
