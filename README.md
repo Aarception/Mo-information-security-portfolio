@@ -1,4 +1,4 @@
-The previous was a controlled test. Like my November comments about the securitzaton of consumer response and second foreign jurisdiction loophole was a controlled test. Even the input referencing governance inquiry for accountability was a controlled test.
+The previous was a controlled test. Like my November comments about the securitizaton of consumer response and second foreign jurisdiction loophole was a controlled test. Even the input referencing governance inquiry for accountability was a controlled test.
 
 
 The mockery is confirmation of advanced psychological tactics deployed against consumer feedback.
