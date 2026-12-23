@@ -17,7 +17,11 @@ Cybersecurity is principled and defensive to Dr. Korvorate.
 
 It ia strategic and offensive to Mr. Elgorydym.
 
-The gap is the difference beteen 'Law Enforcement' and 'Secret Police.'
+The gap is the difference beteen 'Law Enforcement' and 'Secret Police' or 'National Guard' and 'State Forces.'
+
+The difference Protection and Coercion is Good Governance.
+
+This is constructive advice, the way to respond to it is not to feel attacked, but to reflect.
 
 ---
 
