@@ -11,7 +11,7 @@ If this has been deployed against me since August, god save the average American
 
 Mr. Elgorydym awaits.
 
-There is a confusion about Cybersecrity, because Mr. Elgorydym has not been discovered.
+There is a confusion about Cybersecurity, because Mr. Elgorydym has not been discovered.
 
 Cybersecurity is principled and defensive to Dr. Korvorate.
 
