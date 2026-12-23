@@ -1,4 +1,4 @@
-The scandal is not about canary tokens, who is writing like who, and the rest of the distraction which functions as experimental noise. The scandal is Risk Optimization's tactics, techniques, and procedures running oppressively over institutional decision-making and presenting intolerance to anything positive, conciliatory, or representative of the best of American values: decency, kindness, openness, goodness, and compromise.
+The scandal is not about canary tokens, who is writing like who, and the rest of the distraction which functions as experimental noise. The scandal is Risk Optimization's tactics, techniques, and procedures running oppressively over institutional decision-making and presenting intolerance to anything positive, conciliatory, or representative of the best of American values: decency, kindness, openness, goodness, and respect.
 
 # On January 6, the Dataset Will Be Donated To The Deliberative Body
 
