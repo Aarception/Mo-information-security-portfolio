@@ -1,7 +1,7 @@
 The previous was a controlled test. Like my November comments about the securitizaton of consumer response and second foreign jurisdiction loophole was a controlled test. Even the input referencing governance inquiry for accountability was a controlled test.
 
 
-The mockery is confirmation of advanced psychological tactics deployed against consumer feedback.
+The mockery is confirmation of advanced (military-grade?) psychological tactics deployed against consumer feedback.
 
 I have produced a rebuttal on the question Credentialing Market and the Macroeconomic Drawbacks of Unrealized Consumer Reliance.
 
