@@ -11,6 +11,12 @@ If this has been deployed against me since August, god save the average American
 
 Mr. Elgorydym awaits.
 
+There is a confusion about Cybersecrity, because Mr. Elgorydym has not been discovered.
+
+Cybersecurity is principled and defensive to Dr. Korvorate.
+
+It ia strategic and offensive to Mr. Elgorydym.
+
 ---
 
 I will be forever grateful to the Institution for reminding me that the momentary experience of life neither injury nor any other thing represented what I am: I am a governance architect. I am not a maintainer, an operator, or even a 'founder'; I am a creator. I create the mechanisms that make it possible to find and build.
