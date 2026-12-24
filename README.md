@@ -1,4 +1,23 @@
-Thank you, Cherry Blossom.
+#### I am not an AI critic
+
+Often it so happens that rigid categorization blurs the complexity and even usefullness of nuance. I believe and am a staunch defender of free market capitalism. I think it is the greatest engine for prosperity that can exist.
+
+Here are recent examples where where what is good for Capital was connected to what is good for the social good. I believe that connection can be deepened and fully realized.
+
+>December 5, 2026, Security: Joint statement from OpenAI and Anthropic on recent advances in cryptography
+
+>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.
+
+>https://openai.com/index/joint-statement-recent-advances-cryptography
+
+
+>Since May, teams on the ground in the Democratic Republic of the Congo (DRC) have been combating a rare strain of Ebolavirus called Bundibugyo (BDBV). Every day, relais communautaires knock on doors of homes, offer counsel, learn of recoveries and deaths, and refer anyone with suspicious symptoms to get care.
+
+>In an outbreak like this one, a health worker's notebook is often the first and most complete record of when a person got sick, who they touch, and where they went before they knew they were infected. In the BDBV outbreak, almost half of the nearly 8,000 confirmed cases have died. How quickly someone is found—before their condition turns critical and while they can still be treated—often determines whether they survive.
+
+>Once a vaccine becomes available, that same contact information will tell responders exactly where it needs to go. A faster, more accurate picture of who was exposed means people can be found and protected before they ever fall ill. But the speed of this response is limited by how quickly the data can be passed along the chain from the notebooks of health workers, to the labs confirming diagnoses, and to the ministries and funders deciding where resources go next
+
+>https://www.anthropic.com/features/ebola-response
 
 ---
 
