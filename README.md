@@ -38,6 +38,12 @@ This is business and not illegitimate, but that is how the factory works.
 
 Notice Apple does not waste time with this operation and AI, but sources from Microsoft who entered because of the original mistake that allowed the non-IPHONE competitor to get out of its hands.
 
+For everyone else since, production is not the point. Data is the point, to sell it to producers 
+
+This is why Average American lives have not only not improved, but are regressing. Why incomes have stagnated.
+
+Because nothing is being produced.
+
 ---
 
 I might as well just tell the industry that there is a speaking register was already quietly confirmed before I introduced the distraction of canary tokens and linguistic fingerprints.
