@@ -10,55 +10,6 @@ My concerns are scoped and bunded:
 2. Complimentary
     1. I returned consumer feedback which failed to reach conclusion because a partner just ceased engagement and I would like a better, more universal productive experience so that experience does not have to be repeated
 
-   
----
-
-Bad Cop / Good Cop Is Being Played
-
-One gets IPO, then assumes bad cop to make space for the compatriot
-
-There is no AI singularity anytime soon. Right now it is just fancy recursive mathematics.
-
-The bread and butter is Data. 
-
-Entire tech since the development of Search Engine is starts and ends with Data.
-
-Only Microsoft and Apple are producers. Those products are IPhone, Mac, and Windows products.
-
-Micosoft did not succeed in producing the none Iphone counterpart in the phone infustry (Android).
-
-Android was open sourced because it is not the product, it is the mechanism, same as search, same as present AI. The product is being the conduit between producers and buyers.
-
-Advertising is the object. 
-
-This is why Tech is awash in IPOs.
-
-Because of the promise of HOW MUCH Data can be collected.
-
-Data is not just the collection target.
-
-Data is the SUBSIDIZER.
-
-Data subsidizes a bubble.
-
-A real bubble.
-
-Which is why the highest acq1uisitions are Cybersecurity firms.
-
-Cybersecurity's wax is defence, but its gold is enforcement.
-
-The protection of the resource of Data from those being collected from.
-
-This is business and not illegitimate, but that is how the factory works.
-
-Notice Apple does not waste time with this operation and AI, but sources from Microsoft who entered because of the original mistake that allowed the non-IPHONE competitor to get out of its hands.
-
-For everyone else since, production is not the point. Data is the point, to sell it to producers 
-
-This is why Average American lives have not only not improved, but are regressing. Why incomes have stagnated.
-
-Because nothing is being produced.
-
 ---
 
 I might as well just tell the industry that there is a speaking register was already quietly confirmed before I introduced the distraction of canary tokens and linguistic fingerprints.
