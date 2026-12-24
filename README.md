@@ -2,8 +2,8 @@ My concerns are scoped and bunded:
 
  1. Mandatory
      1. I relied on a credential and I want that reliance universally remediated so a future anyone does not have to repeat my experience
-     2. I have relayed credible inquiries regarding the issue of private data as a result of the prior points which have not received an answer and I would like to validate the minimum level of integrity in data handling to contribute to universal confidence
- 2. Complimentary
+     2. I have relayed credible inquiries regarding the issue of private data as a result of the prior points which have not received an answer and I would like to validate the minimum level of integrity in data handling to contribute to universal confidence in the user-oriented causal impact of that data regardless of the public ownership/obligation debates
+     3. 2. Complimentary
     1. I returned consumer feedback which failed to reach conclusion because a partner just ceased engagement and I would like a better, more universal productive experience so that experience does not have to be repeated
 
    
