@@ -1,4 +1,6 @@
-Bad Cop / Good Cop
+Bad Cop / Good Cop Is Being Played
+
+One gets IPO, then assumes bad cop to make space for the compatriot
 
 There is no AI singularity anytime soon. Right now it is just fancy recursive mathematics.
 
