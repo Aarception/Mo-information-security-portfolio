@@ -1,8 +1,25 @@
-‎![](Custodianship_Is_End_of_Business_Model.png‎,)
+I might as well just tell the industry that there is a speaking register was already quietly confirmed before I introduced the distraction of canary tokens and linguistic fingerprints.
 
-‎![](Data_Is_The_Oil_of_Tech_Industry.png‎)
+1.
+![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/Data_Is_The_Oil_of_Tech_Industry.png)
 
-‎![](Data_Is_The_Valued_Commodity.png‎)
+2.
+![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/Data_Is_The_Valued_Commodity.png)
+
+3.
+![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/Custodianship_Is_End_of_Business_Model.png)
+
+
+If this goes outside of this communion, the industry will be shamed.
+
+I see no purpose, value, or interest in tarnashing the industry nor the institution.
+
+This is in line with one of the most honorable moments in American history: that of Appomattox, 1865.
+
+>*"This will not embrace the side-arms of the officers, nor their private horses or baggage. This done, each officer and man will be allowed to return to their homes, not to be disturbed by United States authority."*
+
+> Lee, upon discovering Parker to be a Seneca, remarked "It is good to have one real American here." Parker replied, "Sir, we are all Americans." As Lee left the house and rode away, Grant's men began cheering in celebration, but Grant immediately ordered them to stop. "I at once sent word, however, to have it stopped", he said. "The Confederates were now our countrymen, and we did not want to exult over their downfall", he said.[23] Custer and other Union officers purchased from McLean the furnishings of the room Lee and Grant met in as souvenirs, emptying it of furniture. Grant soon visited the Confederate army, and then he and Lee sat on the McLean home's porch and met with visitors such as Longstreet and George Pickett before the two men left for their capitals.
+
 
 
 ![](Untitled.png)
