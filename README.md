@@ -1,3 +1,13 @@
+My concerns are scoped and bunded:
+
+  - Mandatoy
+  - - I relied on a credential and I want that reliance universally remediated so a future does not have to repeat my experience
+  - Complimentary
+  - - I returned consumer feedback which failed to reach conclusion because a partner just ceased engagement and I would like a better, more universal productive experience so that experience does not have to be repeated
+  - - I have relayed credible inquiries regarding the issue of private data as a result of the prior points which have not received an answer and I would like to validate the minimum level of integrity in data handling to contribute to universal onfidence
+   
+---
+
 Bad Cop / Good Cop Is Being Played
 
 One gets IPO, then assumes bad cop to make space for the compatriot
