@@ -1,3 +1,67 @@
+# Numbers and Hemistiches
+
+I have sometimes been posting numbers with letters because of dropped instrument quirk1.
+
+But on a more fascinating role, in the past year, as a hobby no less, I helped consolidate an "algorithm" for Somali poetry. Poetry is to the Somali language what verbal communication is to most languages. As a result, despite the fact historically the language did not have a standardized script, even old, orally passed down classical poems, mayhaps produced in the remote outback, are so developed they naturally conform to the structure of the algorithm. 
+
+Very briefly:
+
+  1. A line is 2 hemistiches, separated by a ceasura
+  2. The 1st hemistiche is 12 Mora, the 2nd is 8 hemistiche
+  3. A line is 20 Mora, give or take sometimes 21 due to dipthongs
+  4. Mora is a sound unit measured strictly in vowels
+  5. 1 vowel = 1 mora, Long vowels = 2 mora
+  6. dipthongs are 2 mora, ow, oy, aw, ay
+  7. Every vowel start has an onset, a glottal stop
+  8. Every word boundary between two vowels gets rid of the first vowel
+  9. Alliteration must be the center word of a hemistiche, at least 2 per line
+  10. There should be the same choice alliteration in a poem
+
+Lets see this poem, from search lead
+
+~~~
+-Tunka Eyl Taleex iyo Nugaal, Tumurre meeshiisa
+-Taallada Hargeysiyo Burciyo, Tahadka Buuhoodle
+-Tariinaha Jabbuutiyo intii, Taango laga gaaro
+-Togga Adari tuulada Wardheer, Tur iyo Laasoole
+-Tayim iyo Mareeraale iyo, webiga teedkiisa
+-Tubta Xamar tafaha Jawhar iyo, tayga Beledweyne
+-Toobiga Wajeer loo mariyo, tuluska Baardheere
+-Tuus iyo Quraanyey Garraha, labada tooxood ah
+-Tunni iyo Abgaal iyo Hawiye, Tuurcaddiyo Booran
+-Marreexaanka Tuuraha degoo, Togo ku maalaaya
+-Majeerteenka taagtiyo Hartiga, turuqa waaweyn leh
+-Iidoorka wada taajiriyo, tiirka Habar Yoonis
+-Ogaadeenka tamashleynayoo, tirada loo daayey
+-Intaas aan turaab iyo dhul iyo, tol iyo meel sheegay
+-Tixaha gabay anaa Yuusufow, taarashka u sidae
+-Dadkuna ii tixgeli meeshan iyo, toban jirkaygiiye
+-Anigoon toddoba gaarin baan, taani ku ahaaye!
+
+—Cabdi Maxamad Aw Magan (Galayax).
+https://www.facebook.com/abwaan.axmed.94/posts/-tunka-eyl-taleex-iyo-nugaal-tumurre-meeshiisa-taallada-hargeysiyo-burciyo-tahad/1259412928308837/
+~~~
+
+Let us look at the first 2 lines:
+
+~~~
+ -tUnkA EYl tAlEEx IyO  nUgAAl, tUmUrrE mEEshIIsA
+ --1--2 4-- -5-7-- 8-9 -10-12-, -1-2--3 -5---7--8
+ -tAAllAdA hArgEYsIyO bUrcIy0,  tAhAdkA buuhoodle
+ --2---3-4 -5--7--8-9 10-11-12, -1-2--3 -5--7---8
+
+12 Mora, 1st hemistiches of both lines, 8 Mora, 2nd hemistiches of both lines
+20 Mora per line, with T alliteration, Tunka:Tumurre 1st line, Taallada: Tahadka 2nd line
+Taleex and iyo in 1st line are not merged, but Hargeysiyo and Burciyo are merged because HargeysA and BurcO end with vowels so BurcO Iyo become BurcIyo
+
+~~~
+
+I wonder why I relayed this?
+
+I don't think it is in the public interest to have some of what has been said about me or how I have been treated go in the public record.
+
+---
+
 The single most consequential observation I have made is:
 
 `Why is it that Mr. Elgorydym can immediately field a workforce of human and non-human agents, but Dr. Korvorate cannot deputize a single delegate or delegate a deputation in the interest of the enterprise or industry?`
