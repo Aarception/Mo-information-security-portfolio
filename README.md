@@ -1,4 +1,6 @@
+Signs of American Market Efficiency
 
+![](Custom.jpg)
 My concerns are scoped and bounded:
 
  1. Mandatory
