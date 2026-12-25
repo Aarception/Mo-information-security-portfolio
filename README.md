@@ -7,7 +7,7 @@ But on a more fascinating note, I have in the past year, as a hobby no less, hel
 Very briefly:
 
   1. A line is 2 hemistiches, separated by a ceasura
-  2. The 1st hemistiche is 12 Mora, the 2nd is 8 hemistiche
+  2. The 1st hemistiche is 12 Mora, the 2nd is 8  Mora
   3. A line is 20 Mora, give or take sometimes 21 due to dipthongs
   4. Mora is a sound unit measured strictly in vowels
   5. 1 vowel = 1 mora, Long vowels = 2 mora
