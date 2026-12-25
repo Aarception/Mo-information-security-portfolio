@@ -60,7 +60,7 @@ etc etc etc
 
 I wonder why I relayed this?
 
-I don't think it is in the public interest to have some of what has been said about me or how I have been treated go in the public record.
+I don't think it is in the best interest of the public to have some of what has been said about me or how I have been treated go in the public record.
 
 ---
 
