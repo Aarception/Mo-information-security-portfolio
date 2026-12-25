@@ -11,7 +11,7 @@ Very briefly:
   3. A line is 20 Mora, give or take sometimes 21 due to dipthongs
   4. Mora is a sound unit measured strictly in vowels
   5. 1 vowel = 1 mora, Long vowels = 2 mora
-  6. dipthongs are 2 mora, ow, oy, aw, ay
+  6. dipthongs are 2 mora, ow, oy, aw, ay, ey
   7. Every vowel start has an onset, a glottal stop
   8. Every word boundary between two vowels gets rid of the first vowel
   9. Alliteration must be the center word of a hemistiche, at least 2 per line
