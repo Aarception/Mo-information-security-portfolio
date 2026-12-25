@@ -1,5 +1,5 @@
 
-My concerns are scoped and bunded:
+My concerns are scoped and bounded:
 
  1. Mandatory
      1. I relied on a credential and I want that reliance universally remediated so a future anyone does not have to repeat my experience
