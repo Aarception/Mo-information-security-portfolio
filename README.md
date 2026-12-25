@@ -2,7 +2,7 @@
 
 I have sometimes been posting numbers with letters because of dropped instrument quirk1.
 
-But on a more fascinating role, in the past year, as a hobby no less, I helped consolidate an "algorithm" for Somali poetry. Poetry is to the Somali language what verbal communication is to most languages. As a result, despite the fact historically the language did not have a standardized script, even old, orally passed down classical poems, mayhaps produced in the remote outback, are so developed they naturally conform to the structure of the algorithm. 
+But on a more fascinating note, I have in the past year, as a hobby no less, helped consolidate an "algorithm" for Somali poetry. Poetry is to the Somali language what verbal communication is to most languages. As a result, despite the fact historically the language did not have a standardized script, even old, orally passed down classical poems, mayhaps produced in the remote outback, are so developed they naturally conform to the structure of the algorithm. 
 
 Very briefly:
 
