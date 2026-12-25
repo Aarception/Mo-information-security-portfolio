@@ -54,6 +54,8 @@ Let us look at the first 2 lines:
 20 Mora per line, with T alliteration, Tunka:Tumurre 1st line, Taallada: Tahadka 2nd line
 Taleex and iyo in 1st line are not merged, but Hargeysiyo and Burciyo are merged because HargeysA and BurcO end with vowels so BurcO Iyo become BurcIyo
 
+etc etc etc
+
 ~~~
 
 I wonder why I relayed this?
