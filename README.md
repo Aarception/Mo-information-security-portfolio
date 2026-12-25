@@ -3,6 +3,7 @@ The single most consequential observation I have made is:
 `Why is it that Mr. Elgorydym can immediately field a workforce of human and non-human agents, but Dr. Korvorate cannot deputize a single delegate or delegate a deputation in the interest of the enterprise or industry?`
 
 No delegation to protect the enterprise's interest, but a force to protect the incentive for liability-consequentialism.
+
 ---
 
 #### I am not an AI critic
