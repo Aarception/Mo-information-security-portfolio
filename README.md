@@ -1,3 +1,9 @@
+# The Purpose To AI Is Health Data
+
+Oh. My. God.
+
+---
+
 ## American Culture should have pushed back when Tech introduced casual wear 
 
 It was also a major signal of the formation of Dr Korvorate and Mr. Elgorydym split, the break with custom, the divergence on the commons, etc.
