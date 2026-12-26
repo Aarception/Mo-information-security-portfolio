@@ -9,6 +9,8 @@ In this 1919 Oxford-publishd Journal of African Society article on Somali litera
 
 The issue concerns the last line:
 
+> 7.gệd rarán fúl bân lahâ gēda Marréhâne
+
 ~~~
 diacritics: ē = ee
 
