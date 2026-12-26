@@ -70,7 +70,7 @@ Should instead be:
 
 Very simply, one mora (a single 'o' vowel) moved across the hemistiche boundary.
 
-It has to be that way to be otherwise the poem would have to be scrapped for being a mechanical impossibility that breaks with the algorithm drawn from the rest of its poetry peers.
+It has to be that way otherwise the poem would have to be scrapped for being a mechanical impossibility that breaks with the algorithm drawn from the rest of its poetry peers.
 
 But here it did not have to be scrapped, the mora count in totality did not have to change, it did not even require changing the poem.
 
