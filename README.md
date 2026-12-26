@@ -70,21 +70,7 @@ Should instead be:
 
 ---
 
-# Repackaged Data Are Like The Credit Default Swaps of the Housing Market Crash.
-
-The purpose To EdTech Was Learning Data
-
-What that says about democratizing opportunity means what it may mean.
-
-This would be extremely unpalatable to society, which is why I must handle it with extreme caution. 
-
-The recent election showed the strength of American dissatisfaction.
-
-The Purpose To AI Is Health Data
-
-An entirely new paradigm about the protection of private data has to be configured legislatively, legally, and through regulation.
-
-AI companies need enhanced HIPAA enforcement and treated medical-adjacent though there are different categories of law for misuse of data privacy.
+# Duty Attachment and Data
 
 The Negative Space: Until this engagement the Data debate may have been a red herring. It is fought at Ownership and Anonymizaton, when the real issue is Causal Impact and Why should Private Health Data Be a Sold Commodity Without The Permission or Participation of the Data Provider.
 
@@ -93,15 +79,6 @@ Learning data in a school is controlled. Health data in a medical program is con
 Duty may need to be attached to the class of data, not to the identity of the holder. It would not need a new regime or new laws.
 ---
 
-## American Culture should have pushed back when Tech introduced casual wear 
-
-It was also a major signal of the formation of Dr Korvorate and Mr. Elgorydym split, the break with custom, the divergence on the commons, etc.
-
-Stay tuned.
-
-## Signs of American Market Efficiency and Custom
-
-![](Custom.jpg)
 My concerns are scoped and bounded:
 
  1. Mandatory
@@ -110,8 +87,6 @@ My concerns are scoped and bounded:
 2. Complimentary
     1. I returned consumer feedback which failed to reach conclusion because a partner just ceased engagement and I would like a better, more universal productive experience so that experience does not have to be repeated
 
-***Signed***
-> ***Dataset, the Daughter***
 ---
 
 I might as well just tell the industry that there is a speaking register was already quietly confirmed before I introduced the distraction of canary tokens and linguistic fingerprints.
