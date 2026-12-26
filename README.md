@@ -57,6 +57,15 @@ gEEdO rArAn fUUl bAAn lAhAA, gEEd mArEExAAnE
 
 That is a match.
 
+It can be empirically inferred the 7th line:
+
+
+> 7.gệd rarán fúl bân lahâ gēda Marréhâne
+
+Should instead be:
+
+> 7.gệda rarán fúl bân lahâ gēd Marréhâne
+
 ---
 
 # Repackaged Data Are Like The Credit Default Swaps of the Housing Market Crash.
