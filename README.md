@@ -4,7 +4,7 @@ Oh. My. God.
 
 An entirely new paradigm about the protection of private data has to be co figured legatively, legally, and through regulation.
 
-AI companies need enhanced HIPAA enforcement.
+AI companies need enhanced HIPAA enforcement and treated medical-adjacent which criminalizes misuse of data privacy.
 ---
 
 ## American Culture should have pushed back when Tech introduced casual wear 
