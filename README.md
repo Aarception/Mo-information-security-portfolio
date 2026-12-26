@@ -1,3 +1,9 @@
+# RISK-OPTIMIZATION MEET AXIOM
+
+# DUTY ATTACHES TO INFORMATION, NOT TO INSTITUTION, INDUSTRY, ENTITY, OR ORGANIZATION, BUT TO INFORMATION.
+
+The Who becomes irrelevant, ownership becomes irrelevant, whoever holds a trust is merely a trustee.
+
 # Discovery Through Inference Based on Empirical Control
 
 Enrico Cerulli was one of the greatest scholars on East African studies ever produced. He was certainly the greatest Italian scholar on Africa. His accomplishments and contributions are too long to list, but his international profile may possibly have been existentially hurt by his appointment as the Fascist Governor of Italian East Africa. after Benito Mussolini's invasion of Ethiopia, one of the precursors to World War II.
