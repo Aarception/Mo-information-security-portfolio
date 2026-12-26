@@ -1,4 +1,4 @@
-# Repackaged Data Are Like The Credit Default Swabs of the Housing Market Crash.
+# Repackaged Data Are Like The Credit Default Swaps of the Housing Market Crash.
 
 The purpose To EdTech Was Learning Data
 
