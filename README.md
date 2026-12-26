@@ -16,6 +16,9 @@ AI companies need enhanced HIPAA enforcement and treated medical-adjacent though
 
 Until the Data debate may have been a red herring. It is fought at Ownership and Anonymizaton, when the real issue is Causal Impact and Why should Private Health Data Be a Sold Commodity Without The Permission or Participation of the Data Provider.
 
+Learning data in a school is controlled. Health data in a medical program is controlled. The same classes of data in an AI system is not.
+
+Duty should attach to the class of data, not to the identity of the holder. It doesn't need a new regime or new laws.
 ---
 
 ## American Culture should have pushed back when Tech introduced casual wear 
