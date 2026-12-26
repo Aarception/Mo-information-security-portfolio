@@ -1,4 +1,6 @@
-# Th Purpose To EdTech Was Learning Data
+# Repackaged Data Are Like The Credit Default Swabs of the Housing Market Crash.
+
+The purpose To EdTech Was Learning Data
 
 What that says about democratizing opportunity means what it may mean.
 
