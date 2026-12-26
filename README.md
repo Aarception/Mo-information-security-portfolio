@@ -68,6 +68,14 @@ Should instead be:
 
 > 7.gệda rarán fúl bân lahâ gēd Marréhâne
 
+Very simply, one mora (a single 'o' vowel) moved across the hemistiche boundary.
+
+It has to be that way to be otherwise the poem would have to be scrapped for being a mechanical impossibility that breaks with the algorithm drawn from the rest of its poetry peers.
+
+But here it did not have to be scrapped, the mora count in totality did not have to change, it did not even require changing the poem.
+
+That is the prime definition of "bounded scope."
+
 ---
 
 # Duty Attachment and Data
