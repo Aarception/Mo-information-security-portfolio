@@ -2,6 +2,9 @@
 
 Oh. My. God.
 
+An entirely new paradigm about the protection of private data has to be co figured legatively, legally, and through regulation.
+
+AI need enhanced HIPAA enforcement.
 ---
 
 ## American Culture should have pushed back when Tech introduced casual wear 
