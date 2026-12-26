@@ -1,3 +1,11 @@
+# Th Purpose To EdTech Was Learning Data
+
+What that says about democratizing opportunity means what it may mean.
+
+This would be extremely unpalatable to society, which is why I must handle it with extreme caution. 
+
+The election we just had showed the strength of American dissatisfaction.
+
 # The Purpose To AI Is Health Data
 
 Oh. My. God.
