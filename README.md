@@ -1,3 +1,62 @@
+# Discovery Through Inference Based on Empirical Control
+
+Enrico Cerulli was one of the greatest scholars on East African studies ever produced. He was certainly the greatest Italian scholar on Africa. His accomplishments and contributions are too long to list, but his international profile may possibly have been existentially hurt by his appointment as the Fascist Governor of Italian East Africa. after Benito Mussolini's invasion of Ethiopia, one of the precursors to World War II.
+
+In this 1919 Oxford-publishd Journal of African Society article on Somali literary arts there is an animating segment that seems to have drawn some localized online discussions that I would wish to focus on for unrelated reasons; namely, to apply the algorithm discovered from Somali poetry.
+
+The issue concerns the last line:
+
+~~~
+diacritics: ē = ee
+
+Geed raran fuul baan lahaa, Geedo Mareexaane
+
+I can climb the highest Tree, the Trees of Marehan
+
+~~~
+
+Let's apply the algorithm
+
+~~~
+
+gEEd rArAn fUUl bAAn lAhAA, gEEdO mArEExAAnE
+-2-- -3-4- -6-- -8-- -9-11, -2--3 -4-6--8--9
+
+~~~
+
+There is something wrong with Cerulli's record of the line.
+
+The 1st hemistiche is 11 Mora, and the 2nd is 9.
+
+The algorithm has established the 1st hemistiche should be 12 Mora, and 8 in the 2nd hemistiche.
+
+Let's try to switch Geed (tree) with Geedo (trees)
+
+
+~~~
+diacritics: ē = ee
+
+Geedo raran fuul baan lahaa, Geed Mareexaane
+
+I can climb the highest Trees, the Tree of Marehan
+
+~~~
+And now let's re-apply the algorithm
+
+~~~
+
+gEEdO rArAn fUUl bAAn lAhAA, gEEd mArEExAAnE
+-2--3 -4-5- -7-- -9-- -1-12, -2-- -3-5--7--8
+
+~~~
+
+12 Mora in 1st hemistiche, 8 mora in 2nd hemistiche.
+
+That is a match.
+
+
+![](Discovery.png) [Source](https://books.google.com/books?id=aiIzC9SvROYC&newbks=1&newbks_redir=0&printsec=frontcover&pg=PA223&dq=trees&hl=en&ovdme=1#v=onepage&q=trees&f=false)
+
 # Repackaged Data Are Like The Credit Default Swaps of the Housing Market Crash.
 
 The purpose To EdTech Was Learning Data
