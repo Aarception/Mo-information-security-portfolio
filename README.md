@@ -12,7 +12,7 @@ The Purpose To AI Is Health Data
 
 An entirely new paradigm about the protection of private data has to be configured legislatively, legally, and through regulation.
 
-AI companies need enhanced HIPAA enforcement and treated medical-adjacent which criminalizes misuse of data privacy.
+AI companies need enhanced HIPAA enforcement and treated medical-adjacent though there are different categories of law for misuse of data privacy.
 
 ---
 
