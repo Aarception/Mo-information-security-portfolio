@@ -14,6 +14,8 @@ An entirely new paradigm about the protection of private data has to be configur
 
 AI companies need enhanced HIPAA enforcement and treated medical-adjacent though there are different categories of law for misuse of data privacy.
 
+Until the Data debate may have been a red herring. It is fought at Ownership and Anonymizaton, when the real issue is Causal Impact and Why should Private Health Data Be a Sold Commodity Without The Permission or Participation of the Data Provider.
+
 ---
 
 ## American Culture should have pushed back when Tech introduced casual wear 
