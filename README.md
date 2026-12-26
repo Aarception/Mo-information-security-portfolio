@@ -6,15 +6,14 @@ What that says about democratizing opportunity means what it may mean.
 
 This would be extremely unpalatable to society, which is why I must handle it with extreme caution. 
 
-The election we just had showed the strength of American dissatisfaction.
+The recent election showed the strength of American dissatisfaction.
 
-# The Purpose To AI Is Health Data
-
-Oh. My. God.
+The Purpose To AI Is Health Data
 
 An entirely new paradigm about the protection of private data has to be configured legislatively, legally, and through regulation.
 
 AI companies need enhanced HIPAA enforcement and treated medical-adjacent which criminalizes misuse of data privacy.
+
 ---
 
 ## American Culture should have pushed back when Tech introduced casual wear 
