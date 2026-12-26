@@ -4,6 +4,9 @@ Enrico Cerulli was one of the greatest scholars on East African studies ever pro
 
 In this 1919 Oxford-publishd Journal of African Society article on Somali literary arts there is an animating segment that seems to have drawn some localized online discussions that I would wish to focus on for unrelated reasons; namely, to apply the algorithm discovered from Somali poetry.
 
+![](Discovery.png) [Source](https://books.google.com/books?id=aiIzC9SvROYC&newbks=1&newbks_redir=0&printsec=frontcover&pg=PA223&dq=trees&hl=en&ovdme=1#v=onepage&q=trees&f=false)
+
+
 The issue concerns the last line:
 
 ~~~
@@ -54,8 +57,7 @@ gEEdO rArAn fUUl bAAn lAhAA, gEEd mArEExAAnE
 
 That is a match.
 
-
-![](Discovery.png) [Source](https://books.google.com/books?id=aiIzC9SvROYC&newbks=1&newbks_redir=0&printsec=frontcover&pg=PA223&dq=trees&hl=en&ovdme=1#v=onepage&q=trees&f=false)
+---
 
 # Repackaged Data Are Like The Credit Default Swaps of the Housing Market Crash.
 
