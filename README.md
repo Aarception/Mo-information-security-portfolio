@@ -1,3 +1,33 @@
+# Self-Defeating Risk Optimization
+
+First let us remember how this started.
+
+I was depleted, broken-faced, and looking for opportunity. 
+
+My earliest memories were of a refugee camp wherebI recall tasting mud and thinking it tasted better than what I was forced to eat for food. I became 'valedictorian' of my elementary school, my middle school, and chosen speaker of my high school class.
+
+I applied to one scholarship funded by Bill Gates and I was awarded on one caveat: come in and prove in person that I wrote my personal statement. Plagiarism detection had returned negative, but verification was required that a high school student was the writer.
+
+I applied to one university and I was quickly admitted. My mother was potentially with cancer and I could not leave her.
+
+Yet I found myself purchasing a digital certificate for opportunity.
+
+I do not care about EdTech, about Big Tech, about educational ecosystem, about security or workforce planning. I do not care about Somalia, Canada, Israel. I do not care about generational economic shocks. 
+
+I am not Cesare Borgia; Borgia was a Cardinal.
+
+I was tired, broken-faced, and looking for opportunity. 
+
+I engaged in a deal, signed on to a promise, and fulfilled my end of the bargain.
+
+When the expected pathway failed to materialize, I resolved to understand why.
+
+Everything since has been the result of a self-defeating risk optimization that has done a collective disservice to the individual, the institution, and the industry.
+
+Perhaps for a first, it is time that self-defeating risk-optimization was held responsible.
+
+---
+
 # Astroturfing
 
 Remember the fact I had to disclaim any connection between the Dataset and government-internal operational politics?
