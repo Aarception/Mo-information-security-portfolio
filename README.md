@@ -1,3 +1,13 @@
+# Observation
+
+I have noticed in the last 3 weeks, after I started writing about Somali poetry, as a metaphore for the peculiarity of my linguistic affinty, and more importantly as positively-inclined notice that my ability to credibly verify my veracity should not be underestimated, I have noticed a proliferation of short AI-made views with factory-line type of bulk naming schemes, English-language kwyword stuffing everything under thw sun concernng that subject, all being few seconds long, all claiming to recite poety which is not being recited, and in many cases not even speaking the language but approximating.
+
+They are all dated in December, 2026.
+
+This is similar to prior observation that subjects talked about are shortly followed by updates on knowledge bases like Wikipedia, but in those circumstances, not inaccurate.
+
+---
+
 The prior post has been removed. That was not fair.
 
 This is why this issue with data is so passionately felt. It is a deeply internalized segment of one's identiity.
