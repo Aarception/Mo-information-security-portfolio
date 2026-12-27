@@ -4,6 +4,8 @@
 
 On some days there were 3-4 publications per day, which was not observed until the controlled test.
 
+There is a strong research agenda is the disclosure.
+
 Although there were no other 'Africa' references, the blog posts were intimately relevant.
 
 
