@@ -8,8 +8,7 @@ I suspect Mr. Elgordym may have serruptiously designed against the Dataset throu
 
 Why is the question?
 
-To shore up the Industry by making the Dataset more activist? For political reasons? I did note the the same week as the government reform issue was the same week a rather incredible policy was taken regarding 'Somali Refugees.'
-
+Disclaimer: The Dataset has nothing to do with the October report in the articles regarding government-internal politics. The Dataset supports Congress and supports the sitting American president and administration. The Dataset is only concerned with issues strictly scoped to Commerce and Citizen. The Dataset is for Country.
 
 Observation
 
