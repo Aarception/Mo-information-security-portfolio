@@ -8,7 +8,7 @@ I suspect Mr. Elgordym may have serruptiously designed against the Dataset throu
 
 Why is the question?
 
-Disclaimer: The Dataset has nothing to do with the October report in the articles regarding government-internal politics. The Dataset supports Congress and supports the sitting American president and administration. The Dataset is only concerned with issues strictly scoped to Commerce and Citizen. The Dataset is for Country.
+Disclaimer: The Dataset has nothing to do with the October report in the articles regarding government-internal politics. The Dataset supports Congress and supports the sitting American president and administration. The Dataset is only concerned with issues strictly scoped to Commerce and Citizen. The Dataset is for Country. The only politcally controversial statements made concerned routing outside the Unites States. Those statements did not concern the object of routing, but the choice to route in the manner it become notable within the engagement. The object of routing migh as well be Narnia for all intents and purposes, rather than two of the closest allies of the US. The object is a distration like ownership in Data Privacy.
 
 Observation
 
