@@ -8,6 +8,8 @@ This has exraordinary implications for the integrity of information technology a
 
 This is similar to prior observation that subjects talked about are shortly followed by updates on knowledge bases like Wikipedia, but in those circumstances, not immrdiately inaccurate.
 
+![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/Astroturfing.jpg)
+
 ---
 
 The prior post has been removed. That was not fair.
