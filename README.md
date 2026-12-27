@@ -1,3 +1,17 @@
+# Regarding The Article About Government concerning the Work of Senators Hassan & Lankford
+
+Neither I nor the Dataset have anything to do with it.
+
+When I refused to comment with a 'No Comment,' that literally meant no comment, because we have nothng to do with it and nor does the Dataset take or have any political position partisan or otherwise.
+
+The Dataset supports and has faith in the government and agents of the United States at any single moment, acoss political parties or policies.
+
+The Dataset applies the constraint of universality in totality to the American people as beneficiries of the stated points of resolution.
+
+I did not think this was necessary until my latest review.
+
+---
+
 ## I am a prolific signal sourcer and as can be imagined, I have had my own ways of inferring the tenor in the instituional grapevine to make the following inference:
 
 - This issue is closely followed by segments of the workforce in securty and ai/research institution-internal
