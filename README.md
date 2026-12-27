@@ -1,4 +1,17 @@
-# Observation
+# Astroturfing
+
+Remember the fact I had to disclaim any connection between the Dataset and government-internal operational politics?
+
+The Dataset similarly has nothing to do with the EU AI Act writer's article and nor these AI disinformation videos.
+
+I suspect Mr. Elgordym may have serruptiously designed against the Dataset through asruturf.
+
+Why is the question?
+
+To shore up the Industry by making the Dataset more activist? For political reasons? I did note the the same week as the government reform issue was the same week a rather incredible policy was taken regarding 'Somali Refugees.'
+
+
+Observation
 
 I have noticed in the last 3 weeks, after I started writing about Somali poetry, as a metaphore for the peculiarity of my linguistic affinty, and more importantly as positively-inclined notice that my ability to credibly verify my veracity should not be underestimated, I have noticed a proliferation of short AI-made videos on YouTube with factory-line type of bulk naming schemes, and English-language kwyword stuffing everything under the sun concernng that subject, all being few seconds long, all claiming to recite poety which is not being recited, and in many cases not even speaking the language but approximating.
 
