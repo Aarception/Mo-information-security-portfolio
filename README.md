@@ -1,13 +1,8 @@
-![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/After_Application_Alignment_Statements_Jumped_150%25.png)
+The prior post has been removed. That was not fair.
 
-150% jump in alignment research blogging following start of test, beginning with a joint announcement the following day.
+This is why this issue with data is so passionately felt. It is a deeply internalized segment of one's identiity.
 
-On some days there were 3-4 publications per day, which was not observed until the controlled test.
-
-There is a strong research agenda is the disclosure.
-
-Although there were no other 'Africa' references, the blog posts were intimately relevant.
-
+Just the fact that one has concerns about its integrity is a signal that there is a serious breakdown in Trust here.
 
 # Regarding The Article About Government concerning the Work of Senators Hassan & Lankford
 
