@@ -4,7 +4,9 @@ I have noticed in the last 3 weeks, after I started writing about Somali poetry,
 
 They are all dated in December, 2026.
 
-This is similar to prior observation that subjects talked about are shortly followed by updates on knowledge bases like Wikipedia, but in those circumstances, not inaccurate.
+This has exraordinary implications for the integrity of information technology as a general matter.
+
+This is similar to prior observation that subjects talked about are shortly followed by updates on knowledge bases like Wikipedia, but in those circumstances, not immrdiately inaccurate.
 
 ---
 
