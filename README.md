@@ -1,3 +1,12 @@
+![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/After_Application_Alignment_Statements_Jumped_150%25.png)
+
+150% jump in alignment research blogging following start of test, beginning with a joint announcement the following day.
+
+On some days there were 3-4 publications per day, which was not observed until the controlled test.
+
+Although there were no other 'Africa' references, the blog posts were intimately relevant.
+
+
 # Regarding The Article About Government concerning the Work of Senators Hassan & Lankford
 
 Neither I nor the Dataset have anything to do with it.
