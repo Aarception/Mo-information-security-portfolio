@@ -18,15 +18,15 @@ Addressed To:
 
 I have already lost hope that resolution is possible. It is time to call on civilization.
 
-Risk-Optimization should be protected from American consumer reliance: including American veterans,from American minorities, from rural Americans, from Jewish-Americans, from conservative Americans, from the entirety of American consumer reliance.
+American consumer reliance, including that of American veterans, American minorities, rural Americans, Jewish-Americans, conservative Americans, disabled Americans, and the rest of America should be protected from rigid Risk-Optimization.
 
-American consumer reliance is what was met by risk-optimization.
+I call for an end to risk-optimization that is detrimental to the American commerce.
 
-I call for an end to risk-optimization in the face of American consumer reliance.
+This Good for Capital, and is Good for the Social Good.
 
-This is Good for Capital, and is Good for the Social Good.
+###### * For trust to be redeemed, sincerity has to be established. I have retroactively changed the data to avoid the impropriety of unintended suggestion.
 
-###### * For trust to be redeemed, sincerity has to be established. I have retroactively changed the data to avoid the impropriety of anything unintended.
+---
 
 # Self-Defeating Risk Optimization
 
