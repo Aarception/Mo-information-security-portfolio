@@ -9,3 +9,7 @@ I started with a petition: you made a deal with me; I end with the predicate and
 From Credential To Clientele: A Compliance Mandate Story
 
 Next: Data Privacy and the Deliberative Body
+
+I was never going to accept a settlement. I am the guy who would take the $20 his parents gave him for school lunch, change it for dollar bills, and give it to the disaffected asking for help on the way to school.
+
+What I wanted was the integrity of the promise redeemed, for everyone: and I was willing to accept a simple reach out by the institution that recognized that everything can be subject to improvement.
