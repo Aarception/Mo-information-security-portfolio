@@ -1,4 +1,4 @@
-> Truth-Making By Theatrical Production
+> Truth-Making By Theatrical Production: Repository Will Be Frozen In This State Until January 06, Unless Agreement
 
 # I have Produced An Account of The Matter, From Inception to the Interim, 250 Copies
 
