@@ -12,7 +12,7 @@ I applied to one university and I was quickly admitted. My mother was potentiall
 
 Yet I found myself purchasing a digital certificate for opportunity.
 
-I do not care about EdTech, about Big Tech, about educational ecosystem, about security or workforce planning. I do not care about Somalia, Canada, Israel. I do not care about generational economic shocks. 
+I am not concerned with Tech, about Big Tech, about educational ecosystem, about security or workforce planning. I am not concerned with Somalia, Canada, Israel. I am not concerned with generational economic shocks. 
 
 I am not an actvist; that requires a political policy agenda.
 
@@ -20,7 +20,7 @@ I was tired, broken-faced, and looking for opportunity.
 
 I engaged in a deal, signed on to a promise, and fulfilled my end of the bargain.
 
-When the expected pathway failed to materialize, I resolved to understand why.
+When the expected pathway failed to materialize, I resolved to understand why. 
 
 Everything since has been the result of a self-defeating risk optimization that has done a collective disservice to the individual, the institution, and the industry.
 
