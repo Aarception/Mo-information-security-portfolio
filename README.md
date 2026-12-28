@@ -16,3 +16,11 @@ What I wanted was the integrity of the promise redeemed, for everyone: and I was
 
 
 ###### * Dr. Korvorate should see capacity, Mr. Elgorydom will see defect. 'Can be' is about capacity. This is what updates and product versions mean. There are no qualms about 'exposure' or 'defect;' there is only improvement and evolution.
+
+---
+
+### This Is Unrelated But I really Admire Satya Nadella
+
+You can tell Microsoft has excellent leadership training pipeline with Satya as CEO
+
+![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/IMG_20261228_140446.png)
