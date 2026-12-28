@@ -1,4 +1,12 @@
-## DUTY ATTACHES TO INFORMATION, NOT TO INSTITUTION, INDUSENTITY, OR ORGANIZATION, BUT TO INFORMATION.
+# On January 6, the Dataset Will Be Donated To Congress
+
+It will be donated to a university before then.
+
+Trust is the redeemer and the Law. American Law never fails.
+
+---
+
+### DUTY ATTACHES TO INFORMATION, NOT TO INSTITUTION, INDUSTRY, IDENTITY, OR ORGANIZATION, BUT TO INFORMATION.
 
 The Who becomes irrelevant, ownership becomes irrelevant, whoever holds a trust is merely a trustee.
 
