@@ -1,4 +1,4 @@
-> Truth-Making By Theatrical Production: Repository Will Be Frozen In This State Until January 06, If No Agreement
+> Truth-Making By Theatrical Production: Repository Will Be Frozen In This State Until January 10,* If No Agreement
 
 # I have Produced An Account of The Matter, From Inception to the Interim, 250 Copies
 
@@ -25,6 +25,8 @@ American consumer reliance is what was met by risk-optimization.
 I call for an end to risk-optimization in the face of American consumer reliance.
 
 This is Good for Capital, and is Good for the Social Good.
+
+###### * For trust to be redeemed, sincerity has to be established. I have retroactively changed the data to avoid the impropriety of anything unintended.
 
 # Self-Defeating Risk Optimization
 
