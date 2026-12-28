@@ -14,7 +14,7 @@ Yet I found myself purchasing a digital certificate for opportunity.
 
 I do not care about EdTech, about Big Tech, about educational ecosystem, about security or workforce planning. I do not care about Somalia, Canada, Israel. I do not care about generational economic shocks. 
 
-I am not Cesare Borgia; Borgia was a Cardinal.
+I am not an actvist; that requires a political policy agenda.
 
 I was tired, broken-faced, and looking for opportunity. 
 
