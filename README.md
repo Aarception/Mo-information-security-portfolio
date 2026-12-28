@@ -23,4 +23,6 @@ What I wanted was the integrity of the promise redeemed, for everyone: and I was
 
 You can tell Microsoft has excellent leadership training pipeline with Satya as CEO
 
+I don't have regrets, because I am the sum of my experiences, but if I did, it would be that I did not ever apply to Microsoft or get the chance to come under his management. 
+
 ![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/IMG_20261228_140446.png)
