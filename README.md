@@ -18,9 +18,9 @@ Addressed To:
 
 I have already lost hope that resolution is possible. It is time to call on civilization.
 
-American consumer reliance, including that of American veterans, American minorities, rural Americans, Jewish-Americans, conservative Americans, disabled Americans, and the rest of America should be protected from rigid Risk-Optimization.
+American consumer reliance, including that of American veterans, American minorities, rural Americans, Jewish-Americans, conservative Americans, disabled Americans, and the rest of America should be protected from rigid risk-optimization.
 
-I call for an end to risk-optimization that is detrimental to the American commerce.
+I call for an end to risk-optimization that is detrimental to American commerce.
 
 This Good for Capital, and is Good for the Social Good.
 
