@@ -1,3 +1,21 @@
+# I have Produced An Account of The Matter, From Inception to the Interim, 250 Copies
+
+Addressed To:
+
+ 1. 120 Educational Institutions of the United States
+ 2. 18 Religious Institutions
+ 3. 10 Senators, including my two Senators
+ 4. 30 Representatives
+ 5. 20 new-elected
+ 6. 8 Major Civil Rights Organizations
+ 7. 16 National Cultural Organizations
+ 8. Legal Defense Funds
+ 9. DOJ Civil Rights Division
+ 10. My State Attorney-General
+     
+
+I have already lost hope that resolution is possible. It is time to call on civilization.
+
 # Self-Defeating Risk Optimization
 
 First let us remember how this started.
