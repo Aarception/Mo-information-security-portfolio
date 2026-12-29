@@ -1,5 +1,7 @@
 # Open Communication
 
+![](Parley.png)
+
 I am open to communication with the Institution, Industry, or any other Entity. 
 
 I am always to talk without condition or qualification as a statement of fact.
