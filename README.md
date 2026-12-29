@@ -8,9 +8,10 @@ I am always to talk without condition or qualification as a statement of fact.
 
 Maybe it will lead to redemption which is the greatest salvation on earth.
 
-# I Watched A Documentary On The Little Rock Nine & A Question Presented Itself Between Duty & Love In Faithfully Executing Public Responsibility.
 
 In the meantime, since a state change is upon us, my phone, personal laptop (which I do not use for work on this issue), and other communication devices are being screened. This is a disclosure.
+
+# I Watched A Documentary On The Little Rock Nine & A Question Presented Itself Between Duty & Love In Faithfully Executing Public Responsibility.
 
 
 ![](America_Is_Great_Because_Duty_Prevails.jpg)
