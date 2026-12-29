@@ -1,4 +1,10 @@
+# I think enterprise workforce plannng and cybersecurity will be become as regulated as credit scoring companies after my story
 
+The protection of American citizens from all loopholes will be the target starting with the number one loophole: duty attaches to information.
+
+The truth is my resilency should not mask the treatment I have received at the hands of the institution. That treatment was produced by selection, decisons made and acted upon. 
+
+To foreclose that entire set of choices, loopholes must be closed.
 
 # Criticism Made The West, Not Art, Culture, or Religion
 ## The Latter Evolved Through Critcism
@@ -11,7 +17,7 @@ This is exhibited even in how LLMs are trained to respond to questions about bas
 
 There is something more than autopoiesis at work here. If you look at the way an 'inner clique' is outwardly structure in the big Digital wealth ecosystem, this is not so much your Country Club as opposed to oligarchy meets dictate.
 
-Criticism made the West. The ability to criticize the Church, the King, the Lord, the culture, the machine, the edict. The ability to criticize society and current events IS the sum of what is represented as Western Culture.
+Criticism made the West. The ability to criticize the Church, the King, t Lord, the culture, the machine, the edict. The ability to criticize society and current events IS the sum of what is represented as Western Culture.
 
 The Bill of Rights, Free enterprise, democracy, opportunity all result from criticism that was successfully levied and none more so in the last 200 years than in the United States of America.
 
