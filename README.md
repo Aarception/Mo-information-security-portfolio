@@ -13,6 +13,12 @@ In the meantime, since a state change is upon us, my phone, personal laptop (whi
 
 Starting January 1st, my Congresswoman will be the focus of my energy as part of the work guaranteeing the integrity of American consumer reliance.
 
+My Congresswoman has a long experience with these issues.
+
+> In early 2003, Pramila Jayapal, as Executive Director of Hate Free Zone Campaign of Washington, organized a pro bono legal effort against the administration that won a class action, federal ruling on behalf of Somali immigrants. The case began with four Somali men in Seattle facing immediate deportation, but the judge certified it as a class-action suit permanently preventing the deportation of more than 2,700 people nationwide. 
+
+https://www.seattlepi.com/news/article/deportation-of-somalis-is-illegal-judge-rules-1105274.php
+
 # I Watched A Documentary On The Little Rock Nine & A Question Presented Itself Between Duty & Love In Faithfully Executing Public Responsibility.
 
 
