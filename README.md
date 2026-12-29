@@ -11,7 +11,7 @@ Yet, they did their duty to Country, constitution, and to citizen. They fulfille
 
 ![](Duty_To_Country_&_Constitution_&_Citizen.jpg)
 
-Duty made America the even of the world. Love is out of scope when it comes to fulfilling one's responsibility, especially to an oath of public office.
+Duty made America the envy of the world. Love is out of scope when it comes to fulfilling one's responsibility, especially to an oath of public office.
 
 It mattera not whether the Police Officer loves me, as long as they fulfill their duty before the Law.
 
