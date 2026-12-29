@@ -4,7 +4,7 @@ Mr. Korvorate is Influence, Elgorydym Is Impact.
 
 Mr. Korvorate complies with external obligations and takes the steps to begin processing a Data Subject Access Request.
 
-Elgorydym enforces an internal risk management hold and indefinitely freezes the same process preventing completition.
+Elgorydym enforces an internal risk management hold and indefinitely freezes the same process preventing completion.
 
 So the obligation to process was honored, but the enforcement was to terminate the resolution of that obligation.
 
