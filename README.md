@@ -8,6 +8,10 @@ Elgorydym enforces an internal risk management hold and indefinitely freezes the
 
 So the obligation to process was honored, but the enforcement was to terminate the resolution of that obligation.
 
+Mr. Korvorate is a professional, fiduciary gentleman.
+
+Elgorydym is capable of anything, including retaliation, doxing, and industry reprisal.
+
 | Presented — Dr. Korvorate | Operated — Mr. Elgorydym |
 |---|---|
 | Responsibility | Liability |
