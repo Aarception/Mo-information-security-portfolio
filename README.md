@@ -14,7 +14,7 @@ Elgorydym is capable of anything, including retaliation, doxing, data misuse, an
 
 Mr. Korvorate values equal opportunity applications.
 
-Elgorydym picks and chooses among prtected classes for privilege.
+Elgorydym picks and chooses among protected classes for posting privilege.
 
 Mr. Korvorate stands by adopted principles.
 
