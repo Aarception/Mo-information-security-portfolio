@@ -1,3 +1,11 @@
+Note:  I definitely think there is a 3rd, societally and cultrally powerful hand in the picture besides the institution's vast alliance and me in this engagement. This powerful hands strikes me as protective of my position.
+
+First the RS, and now OX following mentions. 
+
+This is a huge deal.
+
+---
+
 # A Digital Corporation Is 2 Persons: Mr. Korvorate & Elgorydym
 
 Mr. Korvorate is Influence, Elgorydym Is Impact.
