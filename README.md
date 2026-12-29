@@ -1,7 +1,28 @@
-I would like to state this for the future.
+# I Watched A Documentary On The Little Rock Nine & A Question Presented Itself Between Duty & Love In Faithfully Executing Public Responsibility
 
-My concerns are specific, ongoing, and extraordinary.
 
-They are also representative, but disparate and unique.
+![](America_Is_Great_Because_Duty_Prevails.jpg)
 
-They cannot be retroactively 'contextualzed' by succeeding developments or actons.
+As I watched the young, federalized, National Guardsmen escort the students, I realized they all looked like the side in opposition to their charge. Considering they were in their state, some of them could very well have acquaintances and relatives in those crowds. Some of them could even be from Little Rock and may have personal affinity for that opposing camp.
+
+![](Duty_Made_America_Great_&_Faithful_Execution.jpg)
+
+Yet, they did their duty to Country, constitution, and to citizen. They fulfilled their oath of office.
+
+![](Duty_To_Country_&_Constitution_&_Citizen.jpg)
+
+Duty made America the even of the world. Love is out of scope when it comes to fulfilling one's responsibility, especially to an oath of public office.
+
+It mattera not whether the Police Officer loves me, as long as they fulfill their duty before the Law.
+
+![](Duty_Comes_First_Regardless_of_Love_or_Interest.jpg)
+
+It helps if the Guardian loves the Orphan, but it is Duty which is the requirement to fulfilling their responsibility to guardianship.
+
+Duty made America Great.
+
+It is Duty which is existential to Country, constituton, and citizen — regardless of personal interest or love.
+
+Duty will keep America Great.
+
+![](Ike_Didn't_Have_To_Love_Them_It_Was_Duty.jpg)
