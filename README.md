@@ -1,3 +1,25 @@
+# Criticism Made The West, Not Art, Culture, or Religion
+## The Latter Evolved Through Critcism
+
+One of the most stunning phenemenons I came across in this process is the authoritarian desire exhibiting through control of 'correct' information.
+
+This is exhibited even in how LLMs are trained to respond to questions about basic integrity-constrained evaluations.
+
+There is something more than autopoiesis at work here. If you look at the way an 'inner clique' is outwardly structure in the big Digital wealth ecosystem, this is not so much your Country Club as opposed to oligarchy meets dictate.
+
+Criticism made the West. The ability to criticize the Church, the King, the Lord, the culture, the machine, the edict. The ability to criticize society and current events IS the sum of what is represented as Western Culture.
+
+The Bill of Rights, Free enterprise, democracy, opportunity all result from criticism that was successfully levied and none more so in the last 200 years than in the United States of America.
+
+That is how the cotton gin, jeans, trains, modern constitutional democracy, the light bulb, cars, airplanes, the internet, and personal computers all came to be developed here in the United States.
+
+They were the products of a philosophy of challenge and criticism, not oligarchy and dictate.
+
+Perhaps it is time to explore if Tech has drifted or is drifting from the essence of Western philosophy and how to respond and realign that challenge.
+
+---
+
+
 Note:  I definitely think there is a 3rd, societally and culturally powerful hand in the picture besides the institution's vast alliance and I in this engagement. This powerful hand strikes me as protective of the positions espoused here.
 
 First the RS, and now OX following mentions. 
