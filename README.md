@@ -18,7 +18,7 @@ So the obligation to process was honored, but the enforcement was to terminate t
 
 Mr. Korvorate is a professional, fiduciary gentleman.
 
-Elgorydym is capable of anything, including retaliation, doxing, data misuse, and industry reprisal.
+Elgorydym is capable of anything, including retaliation, doxing, data misuse, and industry reprisal, of course, possibly routed outside U.S jurisdiction as a possible circumvention.
 
 Mr. Korvorate values equal opportunity applications.
 
