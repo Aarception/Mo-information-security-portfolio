@@ -1,5 +1,9 @@
+
+
 # Criticism Made The West, Not Art, Culture, or Religion
 ## The Latter Evolved Through Critcism
+
+![Art](Artistic.png)[Source](https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/)
 
 One of the most stunning phenemenons I came across in this process is the authoritarian desire exhibiting through control of 'correct' information.
 
