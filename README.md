@@ -20,6 +20,10 @@ Mr. Korvorate stands by adopted principles.
 
 Elgorydym backs what is currently politically empowered.
 
+If you meet a human representative, it will always be Mr. Korvorate: genuinely wonderful human beings, kind, decent, even empathetic.
+
+Every decisiom comes from Elgorydym: cold, disproportionate, punishing, and automated. Always automated.
+
 | Presented — Dr. Korvorate | Operated — Mr. Elgorydym |
 |---|---|
 | Responsibility | Liability |
