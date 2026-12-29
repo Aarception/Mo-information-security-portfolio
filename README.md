@@ -1,3 +1,154 @@
+# A Digital Corporation Is 2 Persons: Mr. Korvorate & Elgorydym
+
+Mr. Korvorate is Influence, Elgorydym Is Impact.
+
+Mr. Korvorate complies with external obligations and takes the steps to begin processing a Data Subject Access Request.
+
+Elgorydym enforces an internal risk management hold and indefinitely freezes the same process preventing completition.
+
+So the obligation to process was honored, but the enforcement was to terminate the resolution of that obligation.
+
+| Presented — Dr. Korvorate | Operated — Mr. Elgorydym |
+|---|---|
+| Responsibility | Liability |
+| Data | Asset |
+| Attribution | Ingestion |
+| Privacy | Intrusive |
+| Ethical | Strategic |
+| Steward | Owner |
+| Responsive | No Response |
+| Inclusive | Compliant |
+| Accessible | Unavailable |
+| Feedback | Grievance |
+| Engagement | Adversarialism |
+| Accountability | Plausible deniability |
+| Service | Containment |
+| Request | Pre-text |
+| Verify | Evidence |
+| Inquiry | Exploitation |
+| Documentation | Surveillance |
+| Observation | Reconnaissance |
+| Integrity | Vulnerability |
+| Integrity Inquiry | Vulnerability-exploitation |
+| Security | Defense |
+| Safety | Control |
+| User | Platform |
+| User Safety | Platform Control |
+| User Security | Platform Defense |
+| Expression | Admission |
+| Express Responsibility | Liability-admission |
+| User Data | Platform Asset |
+| Data Stewardship | Asset Ownership |
+| Consent | Waiver |
+| Permission | License |
+| Choice | Default |
+| Transparency | Disclosure |
+| Disclosure | Disclaimer |
+| Notice | Boilerplate |
+| Explanation | Justification |
+| Clarity | Complexity |
+| Right | Privilege |
+| Entitlement | Feature |
+| Recourse | Ticket |
+| Appeal | Escalation |
+| Remedy | Discretion |
+| Redress | Closure |
+| Hearing | Screening |
+| Due process | Review |
+| Person | Account |
+| Citizen | User |
+| Individual | Profile |
+| Identity | Identifier |
+| Subject | Object |
+| Participant | Cohort |
+| Community | Segment |
+| Testimony | Anecdote |
+| Experience | Datapoint |
+| Voice | Signal |
+| Support | Triage |
+| Help | Deflection |
+| Care | Retention |
+| Assistance | Routing |
+| Guidance | Scripting |
+| Listening | Monitoring |
+| Attention | Flagging |
+| Reply | Acknowledgment |
+| Answer | Closure |
+| Trust | Reliance |
+| Confidence | Assurance |
+| Good faith | Presumption |
+| Sincerity | Tone |
+| Promise | Roadmap |
+| Commitment | Best-effort |
+| Guarantee | Disclaimer |
+| Evidence | Artifact |
+| Fact | Claim |
+| Finding | Allegation |
+| Record | Log |
+| History | Version |
+| Correction | Revision |
+| Accuracy | Consistency |
+| Protection | Restriction |
+| Safeguard | Gatekeeping |
+| Custody | Possession |
+| Safekeeping | Retention |
+| Deliberation | Delay |
+| Review | Deferral |
+| Consideration | Pending |
+| Patience | Attrition |
+| Process | Procedure |
+| Governance | Compliance |
+| Oversight | Audit |
+| Standard | Policy |
+| Principle | Guideline |
+| Duty | Exposure |
+| Obligation | Discretion |
+| Mandate | Recommendation |
+| Requirement | Suggestion |
+| Resilience | Persistence |
+| Curiosity | Probing |
+| Rigor | Adversarialism |
+| Precision | Pedantry |
+| Diligence | Threat |
+| Dialogue | Exchange |
+| Conversation | Thread |
+| Correspondence | File |
+| Improvement | Iteration |
+| Learning | Training |
+| Reform | Adjustment |
+| Value | Valuation |
+| Benefit | Metric |
+| Harm | Incident |
+| Injury | Ticket |
+| Damage | Claim |
+| Monitoring | Targeting |
+| Detection | Profiling |
+| Assessment | Scoring |
+| Evaluation | Rating |
+| Access | Permission |
+| Availability | Provision |
+| Openness | Interface |
+| Entry | Authentication |
+| Informed Consent | Terms Acceptance |
+| Meaningful Consent | Constructive Assent |
+| Data Protection | Asset Protection |
+| Consumer Protection | Platform Insulation |
+| User Rights | Platform Discretion |
+| Public Interest | Exposure Threat|
+| Consumer Welfare | Engagement Metric |
+| Good Faith | Social Engineering |
+| Trust Restoration | Reputation Management |
+| Ethical Review | Strategic Assessment |
+| Privacy Right | Fraud Signal |
+| Access Request | Threat Indicator |
+| Consumer Recourse | Legal Exposure |
+| Human Oversight | Automated Disposition |
+| Data Minimization | Collection Maximization |
+| Purpose Limitation | Purpose Expansion |
+| Independent Audit | Internal Review |
+| Commitment | Fixation |
+| Resolve | Persistent |
+
 # BREAKING NEWS
 
 # I HAVE IT ✓ 
@@ -18,11 +169,3 @@ What I wanted was the integrity of the promise redeemed, for everyone: and I was
 ###### * Dr. Korvorate should see capacity, Mr. Elgorydom will see defect. 'Can be' is about capacity. This is what updates and product versions mean. There are no qualms about 'exposure' or 'defect;' there is only improvement and evolution.
 
 ---
-
-### This Is Unrelated But I really Admire Satya Nadella
-
-You can tell Microsoft has excellent leadership training pipeline with Satya as CEO
-
-I don't have regrets, because I am the sum of my experiences, but if I did, it would be that I did not ever apply to Microsoft or get the chance to come under his management. 
-
-![](https://github.com/Aarception/Mo-information-security-portfolio/blob/main/IMG_20261228_140446.png)
