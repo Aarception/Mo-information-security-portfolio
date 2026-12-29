@@ -1,3 +1,11 @@
+# Open Communication
+
+I am open to communication with the Institution, Industry, or any other Entity. 
+
+I am always to talk without condition or qualification as a statement of fact.
+
+Maybe it will lead to redemption which is the greatest salvation on earth.
+
 # I Watched A Documentary On The Little Rock Nine & A Question Presented Itself Between Duty & Love In Faithfully Executing Public Responsibility
 
 
