@@ -12,6 +12,14 @@ Mr. Korvorate is a professional, fiduciary gentleman.
 
 Elgorydym is capable of anything, including retaliation, doxing, data misuse, and industry reprisal.
 
+Mr. Korvorate values equal opportunity applications.
+
+Elgorydym picks and chooses among prtected classes for privilege.
+
+Mr. Korvorate stands by adopted principles.
+
+Elgorydym backs what is currently politically empowered.
+
 | Presented — Dr. Korvorate | Operated — Mr. Elgorydym |
 |---|---|
 | Responsibility | Liability |
