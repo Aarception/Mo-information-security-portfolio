@@ -1,4 +1,4 @@
-Note:  I definitely think there is a 3rd, societally and culturally powerful hand in the picture besides the institution's vast alliance and I in this engagement. This powerful hands strikes me as protective of my position.
+Note:  I definitely think there is a 3rd, societally and culturally powerful hand in the picture besides the institution's vast alliance and I in this engagement. This powerful hand strikes me as protective of the positions espoused here.
 
 First the RS, and now OX following mentions. 
 
