@@ -4,4 +4,4 @@ I will no longer provide commentary given where this is headed and how controver
 
 Who ever brought in the power of politcal lobbying and foreign policy in to US consumer reliance, knew what they were doing against the American consumer.
 
-A representative will begin engaging sympathetic media.
+Actually I will hold off on this like before. These response to these issues must be measured and responsible.
