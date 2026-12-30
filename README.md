@@ -13,8 +13,6 @@ I am always to talk without condition or qualification as a statement of fact.
 Maybe it will lead to redemption which is the greatest salvation on earth.
 
 
-In the meantime, since a state change is upon us, my phone, personal laptop (which I do not use for work on this issue), and other communication devices are being screened. This is a disclosure.
-
 Starting January 1st, my Congresswoman will be the focus of my energy as part of the work guaranteeing the integrity of American consumer reliance.
 
 My Congresswoman has a long experience with these issues.
