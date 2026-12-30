@@ -2,6 +2,8 @@
 
 ![](Observation.png)
 
+Like all the steps prior, I encourage deescalation. 
+
 # Open Communication
 
 ![](Parley.png)
