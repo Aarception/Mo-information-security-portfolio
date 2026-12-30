@@ -1,7 +1,6 @@
-Rule # I categorically and strictly rule out the use of unverifiable methods as instruments of communication.
+I have until January 1st before turning my focus to the deliberative body.
 
-I will no longer provide commentary given where this is headed and how controversial it will be.
+There are concerns of a nature here that are serious.
 
-Who ever brought in the power of politcal lobbying and foreign policy in to US consumer reliance, knew what they were doing against the American consumer.
+If a mistake has been made or an unintended error, I am a moderate pragmatist who believes in redemption and construcive engagement. I am willing responsibly resolve this issues and even if required, look beyond them.
 
-Actually I will hold off on this like before. These response to these issues must be measured and responsible.
