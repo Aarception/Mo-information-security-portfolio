@@ -3,3 +3,5 @@ My goal was not to bring liability or exposure to anyone or entity. My goal was 
 In the process,there has been a yield which s valuable beyond the original engagement.
 
 The market is always self-correcting, even if there is momentary anti-competitive, market inefficiency.
+
+Note: I have already said, as far as I know, I do not feel targeted because of race, religion, or representation. The only relevant variable is that I, as an American, engaged in a deal with an American company and after consumer feedback in that capacity, met with what the American consumer would face in the same process. My identity is inert, my role in that capacity is the relevance. 
