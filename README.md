@@ -1,7 +1,7 @@
-I have until January 1st before turning my focus to the deliberative body.
+I have talked enough so let me say this:
 
-There are concerns of a nature here that are serious.
+You feel observed. You too9k extraordinary steps. You felt more observed. Your founder came back. You took even more extraordinary steps.I
 
-If a mistake has been made or an unintended error, I am a moderate pragmatist who believes in redemption and construcive engagement. I am willing to responsibly resolve these issues and even if required, look beyond them.
+I made an honorable deal which I feel was a price whose cost was already budgeted. I decided I was not going to accept that.
 
-I am producing a diagram which I think will be extraordinary.
+Everything else aside, this is the engagement in a nutshell.
