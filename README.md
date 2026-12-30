@@ -1,6 +1,6 @@
 I have talked enough so let me say this:
 
-You feel observed. You too9k extraordinary steps. You felt more observed. Your founder came back. You took even more extraordinary steps.I
+You feel observed. You took extraordinary steps. You felt more observed. Your founder came back. You took even more extraordinary steps.I
 
 I made an honorable deal which I feel was a price whose cost was already budgeted. I decided I was not going to accept that.
 
