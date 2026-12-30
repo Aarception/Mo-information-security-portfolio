@@ -1,3 +1,7 @@
+# Observation
+
+![](Observation.png)
+
 # Open Communication
 
 ![](Parley.png)
