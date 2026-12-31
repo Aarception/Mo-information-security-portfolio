@@ -8,14 +8,14 @@ Note: I have already said, as far as I know, I do not feel targeted because of r
 
 ---
 
-I know my above message is not liked. I have to be made to seem irrational, or manipulative, or politicized.
+Do you know why the Industry has rallied?
 
-Using the day when joint statements about cryptography were coordinated, I said on that day "Trust is the Redeemer even if the Law fails" using Somalia's state failure as an example of the importance of "Trust", which was an allegory for Big Tech. It had nothing to do with anything else and even the national commentator had no political importance or reference. Like the 20 day business/calander situation, it became an important interpretation reference.
+Because the mighty institution has been humbled.
 
-To show how far a head I am on this, how about Monday and 2nd Monitors Monitoring? Which was the monitor and which was monitoring?
+A poor, troubled refugee has run laps around it.
 
-You have grossly underestimated me. 
+Here you go Goliath, feet tied. Here you go Goliath, ankles tied. Here you go Goliath, knees tied.
 
-I am Apollo out on excursion and you thought I was a supplicant looking to enter Olympus.
+In the olde American meritocracy, we called this "exceptional merit," but I suppose in these more oligarchic, not-so-meritocratic days we do not.
 
-That was the first mistake.
+No wonder China is neck and neck with with the US in recent developments.
