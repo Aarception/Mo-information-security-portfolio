@@ -8,18 +8,8 @@ Note: I have already said, as far as I know, I do not feel targeted because of r
 
 ---
 
-Do you know why the Industry has rallied?
+If you can find someone that is more respectful and thoughful than I am, will withdraw from the engagement with an apology.
 
-Because the mighty institution has been humbled.
+I have been part of a party among whom a reward for behavior or conduct was being bestowed and not been the honored.
 
-A poor, troubled refugee has run laps around it.
-
-Here you go Goliath, feet tied. Here you go Goliath, ankles tied. Here you go Goliath, knees tied.
-
-In the olde American meritocracy, we called this "exceptional merit," but I suppose in these more oligarchic, not-so-meritocratic days we do not.
-
-No wonder China is neck and neck with the US in recent developments.
-
-Mr. Korvorate will chuckle, Elgorydym will squint.
-
-Since Mr. Korvorate has long abdicated, I suppose I should expect Elgorydym's backlash.
+Even in such a circumstance as this where, at this point hostility would be saturating, I do not reference your name out of respect.
