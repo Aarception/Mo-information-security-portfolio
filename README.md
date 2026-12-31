@@ -8,8 +8,16 @@ Note: I have already said, as far as I know, I do not feel targeted because of r
 
 ---
 
-If you can find someone that is more respectful and thoughful than I am, will withdraw from the engagement with an apology.
+Dear Institution,
 
-I have never been part of a party among whom a reward for behavior or conduct was being bestowed and not been the honored.
+You made an optimization choice that is of relevance to me.
 
-Even in such a circumstance as this where, at this point hostility would be saturating, I do not reference your name out of respect.
+I decided it was based on the wrong figure and resolved to prove it.
+
+Market efficiency demands a recalculation, but non-mercantile variables permeated and have presented an impediment to market-based recalculation.
+
+Start at that point, everything else has been bad sportsmanship.
+
+Sincerely,
+
+Your Most Humble Measurement
