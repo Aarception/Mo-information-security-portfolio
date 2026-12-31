@@ -25,3 +25,5 @@ Your Most Humble Measurement
 ---
 
 Really on a more personal note about what was damaged here, do you know what it took to say 'I will never apply or associate with you?' It took extenuating damage to the respect and desire for working for you. That is what results from weaponizing ambition and opportunity. Truly I have lost interest even applying with you and it is not about grief, which is how Elgorodym would degrade the signal here; it is about damaged Trust and Trust is a terrible thing for any public entity to lose.
+
+Which is why I am very cautious about how to handle the July register issue. That issue as it stands is terribly powerful in the potential impact to the basic premise of public trust regarding opportunity prospecting, which is taken for granted. When I say I am pragmatic. it means I am practical. Even if the observation cannot be explained, I have been open to overlooking it as long as practical steps are taken that prevent such occurrences in the future. 
