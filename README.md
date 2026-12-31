@@ -10,6 +10,6 @@ Note: I have already said, as far as I know, I do not feel targeted because of r
 
 If you can find someone that is more respectful and thoughful than I am, will withdraw from the engagement with an apology.
 
-I have been part of a party among whom a reward for behavior or conduct was being bestowed and not been the honored.
+I have never been part of a party among whom a reward for behavior or conduct was being bestowed and not been the honored.
 
 Even in such a circumstance as this where, at this point hostility would be saturating, I do not reference your name out of respect.
