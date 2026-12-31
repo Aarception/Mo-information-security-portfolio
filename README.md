@@ -1,6 +1,6 @@
 My goal was not to bring liability or exposure to anyone or entity. My goal was to have a hand in the valuation of a deal I was party.
 
-In the process,there has been a yield which s valuable beyond the original engagement.
+In the process, there has been a yield which is valuable beyond the original engagement.
 
 The market is always self-correcting, even if there is momentary anti-competitive, market inefficiency.
 
@@ -18,4 +18,8 @@ Here you go Goliath, feet tied. Here you go Goliath, ankles tied. Here you go Go
 
 In the olde American meritocracy, we called this "exceptional merit," but I suppose in these more oligarchic, not-so-meritocratic days we do not.
 
-No wonder China is neck and neck with with the US in recent developments.
+No wonder China is neck and neck with the US in recent developments.
+
+Mr. Korvorate will chuckle, Elgorydym will squint.
+
+Since Mr. Korvorate has long abdicated, I suppose I should expect Elgorydym's backlash.
