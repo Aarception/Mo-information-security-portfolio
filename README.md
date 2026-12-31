@@ -21,3 +21,7 @@ Starting at that point, everything else has been bad sportsmanship.
 Sincerely,
 
 Your Most Humble Measurement
+
+---
+
+Really on a more personal note about what was damaged here, do you know what it took to say 'I will never apply or associate with you?' It took extenuating damage to the respect and desire for working for you. That is what results from weaponizing ambition and opportunity. Truly I have lost interest even applying with you and it is not about grief, which is how Elgorodym would degrade the signal here; it is about damaged Trust and Trust is a terrible thing for any public entity to lose.
