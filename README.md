@@ -16,7 +16,7 @@ I decided it was based on the wrong figure and resolved to prove it.
 
 Market efficiency demands a recalculation, but non-mercantile variables permeated and have presented an impediment to market-based recalculation.
 
-Start at that point, everything else has been bad sportsmanship.
+Starting at that point, everything else has been bad sportsmanship.
 
 Sincerely,
 
