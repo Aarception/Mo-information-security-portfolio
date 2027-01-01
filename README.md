@@ -2,7 +2,10 @@ My Goal This Year: Reconciliation & Advancing Trust.
 
 In line with an honest engagement at reconciliation and advancing trust, if I was motivated by acrimony and conflict, I would not be sharing the following as an example of how bad trust has frayed:
 
+![](Courage.png)
 
+1. The premise underpinning the frayed trust has not been shared in that observation. They exist in direct mechanisms.
+2. Those concerns are shared to contribute to understanding and a recognition of the extraordinary, singularly extraordinary place this has come to and the extraordinary level of sensitivity required in remediation.
 
 ---
 
