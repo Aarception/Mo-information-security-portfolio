@@ -1,3 +1,7 @@
+My Goal This Year: Reconciliation & Advancing Trust.
+
+---
+
 # CULTURAL SYSTEMS SECURITY ENGINEER *
 
 The religious Right is going to come out against AI, or for strong regulation of AI. The religious Right will even come to lead push for quasi-nationalization of AI labs, meaning not ownership but decision-making.
