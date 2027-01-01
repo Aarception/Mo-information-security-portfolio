@@ -2,4 +2,6 @@ The religious Right is going to come out against AI, or for strong regulation of
 
 This year the Dam will break.
 
+It will start with a definitive statement by the Pope.
+
 Seismic political shifts will take place on this issue.
