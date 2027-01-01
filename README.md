@@ -1,5 +1,9 @@
 My Goal This Year: Reconciliation & Advancing Trust.
 
+In line with an honest engagement at reconciliation and advancing trust, if I was motivated by acrimony and conflict, I would not be sharing the following as an example of how bad trust has frayed:
+
+
+
 ---
 
 # CULTURAL SYSTEMS SECURITY ENGINEER *
