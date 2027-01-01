@@ -14,5 +14,4 @@ As the year draws to a close, I would like to extend an apology to any entity or
 
 It is 9 pm PT and I am looking at that clock with resignation regarding the state change on January 1st. This issue will not make anyone happy. It is something I have been trying to avoid and it is something the Institution has chosen not to avoid. It implications far beyond the precipitating issue. It touches consumer reliance, trust, equal opportunity, fiduciary obligations, the integrity of labor economics, the protection of civil liberties, surveillance, data handling and sharing, and things only a legal representative can state.
 
-
-I wonder if "Great job, nice bucket catch" is still up or has it been erased? 
+There are things in the Dataset I have not even once touched publicly.
