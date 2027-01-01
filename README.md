@@ -4,4 +4,4 @@ This year the Dam will break.
 
 It will start with a definitive statement by the Pope.
 
-Seismic political shifts will take place on this issue.
+Seismic political shifts will take place on this issue. It will coalesce into one of the most bipartisan issues in American life.
