@@ -1,22 +1,14 @@
-My Goal This Year: Reconciliation & Advancing Trust.
 
-In line with an honest engagement at reconciliation and advancing trust, if I was motivated by acrimony and conflict, I would not be sharing the following as an example of how bad trust has frayed:
+Last week, I posted the following image with the source to its creater, Google Deepmind:
 
-![](Courage.png)
+![](Artistic.png)
 
-1. The premise underpinning the frayed trust has not been shared in that observation. They exist in direct mechanisms.
-2. Those concerns are shared to contribute to understanding and a recognition of the extraordinary, singularly extraordinary place this has come to and the extraordinary level of sensitivity required in remediation.
+Suprimposed on the image is a cartagraphic presentation of mine, together which I labeled Artistic.png.
 
----
+The map is mine, the image is Google's which was referenced accordingly.
 
-# CULTURAL SYSTEMS SECURITY ENGINEER *
+Soma have taken to calling this IP theft.
 
-The religious Right is going to come out against AI, or for strong regulation of AI. The religious Right will even come to lead push for quasi-nationalization of AI labs, meaning not ownership but decision-making.
+How can that be when it was never claimed?
 
-This year the Dam will break.
-
-It will start with a definitive statement by the Pope.
-
-Seismic political shifts will take place on this issue. It will coalesce into one of the most bipartisan issues in American life.
-
-##### * ***One of the most important organizational roles in technological commerce of the 21st Century and beyond. First identified here. I predict they will come to be of great value for coming in handy and saving the organization from many of the machine's incalculable liabilities.***
+This has been brought to you by plausible-deniability.
